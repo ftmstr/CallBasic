@@ -1,0 +1,33 @@
+{
+  "status": "DOCUMENTARY_BASELINE",
+  "initial_automation": "DISABLED",
+  "role_is_consent": false,
+  "checks": [
+    "role_available",
+    "role_held",
+    "required_permissions",
+    "current_service_session",
+    "owner_consent",
+    "guardian_all_conditions",
+    "audible_and_visible_warning",
+    "cancel_available"
+  ],
+  "recheck_points": [
+    "setup",
+    "role_result",
+    "resume",
+    "call_event",
+    "before_warning",
+    "before_answer",
+    "before_sensitive_access"
+  ],
+  "on_denial": "NORMAL_CALL_ONLY; do not repeatedly pressure; explain and offer settings only on user request",
+  "on_revocation": "stop new automation, invalidate pending decisions and counters, stop restricted reads; do not terminate existing call or suppress normal manual UI",
+  "race": "no atomic cancellation guarantee; critical open; no product acceptance",
+  "role_regrant": "fresh validation and explicit re-enable; no automatic resumption",
+  "post_notifications": "check channel and visual/audible warning; permission alone insufficient",
+  "fsi": "check effective access API34+; denial not permission bypass",
+  "call_log": "role and permission plus platform allowlist; stop immediately on role loss",
+  "no_legacy_fallback": true,
+  "product": "NOT_RUN"
+}

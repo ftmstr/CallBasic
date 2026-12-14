@@ -1,0 +1,82 @@
+{
+  "status": "NOT_VERIFIED",
+  "acceptance_gate": "BLOCKED",
+  "policy_required": true,
+  "costs": [
+    {
+      "category": "monthly_server",
+      "target": "0 TL",
+      "actual": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "category": "annual_server",
+      "target": "0 TL",
+      "actual": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "category": "api",
+      "target": "0 TL",
+      "actual": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "category": "database",
+      "target": "0 TL external",
+      "actual": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "category": "storage",
+      "target": "0 TL external",
+      "actual": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "category": "license",
+      "target": "0 TL recurring",
+      "actual": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "category": "CI_CD",
+      "target": "development separate; actual unknown",
+      "actual": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "category": "distribution",
+      "target": "one-time/optional separate; actual unknown",
+      "actual": null,
+      "status": "NOT_VERIFIED"
+    }
+  ],
+  "required_counts": {
+    "private_server": 0,
+    "paid_api": 0,
+    "cloud_database": 0,
+    "subscription": 0
+  },
+  "monthly_target_tl": 0,
+  "annual_target_tl": 0,
+  "offline_target_percent": 100,
+  "offline_actual_percent": null,
+  "dependency_audit": "NOT_RUN",
+  "license_audit": "NOT_RUN",
+  "physical_offline_test": "NOT_RUN",
+  "new_paid_services_used": false,
+  "exception": "operator service/device costs separate; no ad approval; no required external validation; if evidence unavailable automation stays blocked",
+  "policy_refs": [
+    {
+      "name": "EMBASIC_ZERO_COST_MASTER_POLICY_V1.0.md",
+      "id": "1FKEj1jTwJj0J-vSMUG6zHxYBuQXsJCw0",
+      "sha256": "2f836755138b479d3b9b26d9c01d79eb1e67dc55594775b3edde860a2893048e"
+    },
+    {
+      "name": "CALLBASIC_ZERO_COST_ADOPTION_V1.0.md",
+      "id": "1ZUqgN5FE6DBKqzmvExLvvQQYUp1MB3iB",
+      "sha256": "7d3544feb803081a00c3a44ea7a42b3fb9718536788bb50680d4c4c1ffb4720d"
+    }
+  ]
+}

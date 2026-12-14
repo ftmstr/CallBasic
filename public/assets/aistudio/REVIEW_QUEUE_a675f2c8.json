@@ -1,0 +1,3521 @@
+[
+  {
+    "review_item_id": "RISK:CB-QA-043",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-043"
+    },
+    "source_record_sha256": "f8cf37c1b7e15bb8a5931c254e5151e08d4bae9d069d4fe18e33db6588c45631",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-049",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-049"
+    },
+    "source_record_sha256": "46afcd70802a374493b6d9afc4781479703de90f6c95c944278323f3144d56cd",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-069",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-069"
+    },
+    "source_record_sha256": "c1be469aadf67b33b78f52082db5b8edacb7c87d790561d34e6f7f8850f69cfc",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-123",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-123"
+    },
+    "source_record_sha256": "39e363fc69732316a8aba2ed662d8eb8ca1097997c8b9569f0fe439a756530ee",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-124",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-124"
+    },
+    "source_record_sha256": "c65eed2bc28730e30f4b295eb22e86c1813649d8ee781182f7c6b34b3a84911b",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-125",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-125"
+    },
+    "source_record_sha256": "27c00cd112011e3e251853552c77e7d1c55ac27963aa021e03fb7136e77ebeb5",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-015",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-015"
+    },
+    "source_record_sha256": "321b6762320ad964f96aa88351b3cdf1aa218bbdec53851d574933f14d3e460f",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-016",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-016"
+    },
+    "source_record_sha256": "ca7c00e30d279c498a3922694dfd33524052208878739d055b635b1bb9d01887",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-017",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-017"
+    },
+    "source_record_sha256": "8cd051488b38e2e9aba8893ee9f8706815aedf47da819e54d23fabbafbbc4842",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-018",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-018"
+    },
+    "source_record_sha256": "7ad6f08e28589fe9068e3e6fe55b2dd0632ddc6217174bd150220c689b9a017d",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-019",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-019"
+    },
+    "source_record_sha256": "5ca6be927832c1c4460efd4d887e85900ce4e786c803c69b4ae86e93d3990a71",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-020",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-020"
+    },
+    "source_record_sha256": "a944c152a064dc64a6692e655049b7972b12e8bc989dca8341d2209e6b81722b",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-021",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-021"
+    },
+    "source_record_sha256": "aab40307e87e1e07830665a7a4f0ba47644ba67a3fd35317a1019413233c8763",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-022",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-022"
+    },
+    "source_record_sha256": "75410c20ff54bb50e14e1c39682c6729c6869948d289cd8ef78ca27f4d0912e3",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-023",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-023"
+    },
+    "source_record_sha256": "0e5f0c3b5a87c4922fcf296cabc2f87a838bb034931b2950ace1768e354a8d0b",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-024",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-024"
+    },
+    "source_record_sha256": "c9f9570ec67a477f07e59b2ff72a15dc2fc1c349f2fd989ff563f16ca0946ead",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-025",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-025"
+    },
+    "source_record_sha256": "0e8e82577f51c2623de150d8354a5108f66f006817bb5413bfd03601c83bf690",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-026",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-026"
+    },
+    "source_record_sha256": "cbcadf703d2845143bf8b697a710c8e769414f800bca89f10a40b2a82a6eac98",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-027",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-027"
+    },
+    "source_record_sha256": "67649d95bdb666c47a7f0991d80eb96531654bb92b1f75770ca72d5fe63c4fc0",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-028",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-028"
+    },
+    "source_record_sha256": "9d8d215a825621394057e1273772d54d6b6a4c9bd6360722dd595cc9fdd5f592",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-029",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-029"
+    },
+    "source_record_sha256": "d72cf97afad31dc98c86808ce0e823c92fc6073742f4e1a91d9c054f6c4c0b63",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-030",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-030"
+    },
+    "source_record_sha256": "b855a05fb61fc71004340db71125e0b342a9d87260b9d24230cb0fb3f2681749",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-031",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-031"
+    },
+    "source_record_sha256": "50ddef46b1bbab4add2d962ace26c51881e96091b91f6df88b28a9ea8b997152",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-ARCH-021-034",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-ARCH-021-034"
+    },
+    "source_record_sha256": "c73ed73794068bd8247134fd0577a671b5c59cf1d294e471159dfdc8e55ee788",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PERF-020-006",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PERF-020-006"
+    },
+    "source_record_sha256": "7ef1dde723ab296cf0bd228bc534935fbc9411c67f1aed20664e3754ac382f72",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PERF-020-007",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PERF-020-007"
+    },
+    "source_record_sha256": "24239400adc0b9c2f0a1b1256d73b3af4ee6de4ec9ffa6ecf613fdb5a0e33717",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PERF-020-008",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PERF-020-008"
+    },
+    "source_record_sha256": "4c64d36a083c23159af4697f0ace726c4dc1f3d7ba2f57363956dc5f5179b43f",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PERF-020-009",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PERF-020-009"
+    },
+    "source_record_sha256": "107fd56e48f79f8e839a1ead10fe9ba9170cbe48a1145a1cbd9830aab41da8ff",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PERF-020-010",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PERF-020-010"
+    },
+    "source_record_sha256": "9f0777204408355c4dd1024fd2dc82c0386ea0cb2f89c9fdee619fa463e0964a",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PRIV-020-001",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PRIV-020-001"
+    },
+    "source_record_sha256": "3d899fbcb14453ae2950a2233d6e1490f272f7cddc6e10df2e7726ec5faf38ec",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PRIV-020-002",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PRIV-020-002"
+    },
+    "source_record_sha256": "70d18cdaa3faf48d84fb8aeb96c77f8ee32b4dd30a5dcac725cbbd85bb3d71b6",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PRIV-020-003",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PRIV-020-003"
+    },
+    "source_record_sha256": "5946ef62de66ffe62f569cbe44b951669cf54823c40486c408c8aea99fa831d1",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PRIV-020-004",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PRIV-020-004"
+    },
+    "source_record_sha256": "11dc70ee6bf7105ded3a1f862d6613e99deab62f63c897a66c149ced292b01ab",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PRIV-020-005",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PRIV-020-005"
+    },
+    "source_record_sha256": "232b4573d916e4464ee40a0ba7a21a6f15928432414f7df3a2e869821879f323",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PRIV-020-006",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PRIV-020-006"
+    },
+    "source_record_sha256": "8d430d02c10c8b5123ecbff52f5048968d964c983a1eb3f6c2dd2683fb75cc15",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PRIV-020-007",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PRIV-020-007"
+    },
+    "source_record_sha256": "698a1b399501e2f2e9550138f33d33408e11219cec7b771fca331e654c147c86",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PRIV-020-008",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PRIV-020-008"
+    },
+    "source_record_sha256": "042dc88248a7096093962169885e3565e265650987c36bba9c7f83ed16a136fa",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-PRIV-020-009",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-PRIV-020-009"
+    },
+    "source_record_sha256": "5cb0562ed54e612257ad3af7f063bbef8b6e94c252887911a0aac8e830a33a27",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-REC-020-001",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-REC-020-001"
+    },
+    "source_record_sha256": "c571c62333b5459f24367ff9e42ae7b7941c88ff811de93f2e9c67b24c621b43",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-REC-020-002",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-REC-020-002"
+    },
+    "source_record_sha256": "be9f2d5013f48d324f94e6a3e218e63a6202c5e9cc695d44e1530da818a28f96",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-REC-020-003",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-REC-020-003"
+    },
+    "source_record_sha256": "9d33d3d5778a6b99be0c35d6a87f69d6da164e8abf99efa04d87b1dea320fcbb",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-REC-020-004",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-REC-020-004"
+    },
+    "source_record_sha256": "b1bbc36402bbb6a35a21c561820167b2db1ae9763f6ba010d323ab93f446c128",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-REC-020-005",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-REC-020-005"
+    },
+    "source_record_sha256": "8fa688cd8e438a4f13a04e6cb248744fc7870d24e66be901bd21d8a839dcd826",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-REC-020-007",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-REC-020-007"
+    },
+    "source_record_sha256": "5bd6c78014b8555944caeb4b583c3a3dbf734108fc99d4f39c01faacaa17006b",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-REC-020-008",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-REC-020-008"
+    },
+    "source_record_sha256": "512b5341688dc4e86a4ecb2e6208799a35d3817e9ac740694f3d047f38f900fe",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-REC-020-009",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-REC-020-009"
+    },
+    "source_record_sha256": "49033a56aeac07f5ca2929de315655ae3c1c615ea154abc8ef3fc50d629b7a5f",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-REC-020-010",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-REC-020-010"
+    },
+    "source_record_sha256": "198309464c49c5181e84769a9925b2b337997254e75b2bedba51fac9f962121d",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-001",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-001"
+    },
+    "source_record_sha256": "b90f7aaffed1ed802960c64ccdc5fceb8a2233d7785380e971da6d849243f697",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-002",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-002"
+    },
+    "source_record_sha256": "7914b6fcf3bb4013353a76566ca2551f42a604a6f9cdc325b26e7522270f3d16",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-003",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-003"
+    },
+    "source_record_sha256": "b775966d0cc750eb3ce199d047b3c6c8aafa339c65a4429766841c986ef5ce8b",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-004",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-004"
+    },
+    "source_record_sha256": "2b8b1dcd693664e4a9e7f4099c5d0a3edf3cbedd57f3f6144b747a1bcc9fdcac",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-005",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-005"
+    },
+    "source_record_sha256": "84bc932de845110b7bbb863fb2962ab66a5444eb8690e6a275783b06737f1269",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-006",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-006"
+    },
+    "source_record_sha256": "6c209b3001e0ae9d2801c2c30fb2ea80f23a353817164bddc533f795b18ac54a",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-007",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-007"
+    },
+    "source_record_sha256": "9276eafa6f72bfb86ed4fa5d90b8f286c4c62189f19d8fdabb720957386ef1b0",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-008",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-008"
+    },
+    "source_record_sha256": "0269ac637488dd1595a061528b790abb0a7f9eaa188d7d011f03c0d4ec42a708",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-009",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-009"
+    },
+    "source_record_sha256": "7e03f57a1d2ff6f35721a95820694c661b886d49351c7aa581a98f7b22697da8",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-010",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-010"
+    },
+    "source_record_sha256": "aec039ec0c2038d747342fc1e2b13096da3ac0351a441c4c339ee13531224241",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-011",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-011"
+    },
+    "source_record_sha256": "ede34d3787891cdc52601ac8a9dd3ff11eb779762224a9f7ca0d4b0e56ecbaf0",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-012",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-012"
+    },
+    "source_record_sha256": "e670399752d0fc2ee8c6376d87c2f1443defc1bdec2fafc49b4a288e1eeabc0d",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-013",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-013"
+    },
+    "source_record_sha256": "afd3054cb601650078138b1df5b3e8a3cba0ab51fab18fdff8e69afefe4873b7",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-014",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-014"
+    },
+    "source_record_sha256": "23881366da1ef9f0a5be72eb10014e6bf748d89671368a2dc2dec65afdf3a4b7",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-015",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-015"
+    },
+    "source_record_sha256": "0739c0bf18e5de1edb5680d4231d4979da2e7be39d3652c5ce6a74f2cf990a7a",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-016",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-016"
+    },
+    "source_record_sha256": "9aaa1bdaea8a007bba8534e8767df84c269b32cb787510b46ee03fb363d3ee6f",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-017",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-017"
+    },
+    "source_record_sha256": "e41d45e25c11955e1c2d830a2f45c97e1010a88357bb1ad2bb27c24d6b7716bf",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-018",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-018"
+    },
+    "source_record_sha256": "7df591c82f29006243836d620f565fcd734f0aa7858c7706426c1dfcd32870d3",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-019",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-019"
+    },
+    "source_record_sha256": "63e6fede5c5abb9bb49d35c9c9a87b684994fec3cdfc00af0dc65fe20385cc64",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-020",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-020"
+    },
+    "source_record_sha256": "eb4f602c947db53f2e89586a1ef4936d81f2b152349a2af5a0b398b3fcf60350",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-021",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-021"
+    },
+    "source_record_sha256": "9fd362ab48aa28fba4e93140abda133fe679efb13d391af18cda88903afd82b3",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-022",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-022"
+    },
+    "source_record_sha256": "cdc5201bd245fee502d70793ff03e6b242915172c5e019c0ae433b2566861ef8",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-023",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-023"
+    },
+    "source_record_sha256": "15b5ab38f3bf8bb2196a1924893137bea813d3223eba2e5dc3a423a10bc7bfa6",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-024",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-024"
+    },
+    "source_record_sha256": "e80e725e9e824c645890cd8c219de6d518a9419d431f2629ef341c83a3c4da38",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-029",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-029"
+    },
+    "source_record_sha256": "e8a0db187ea68c3ca9f1d8295f512d7163dccb3c114f0f8733de5b391430fc82",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-030",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-030"
+    },
+    "source_record_sha256": "5de81934e77d6b210f5020ad0b1804bf28377bf0dcb6fdee0bd0364e969172ac",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-037",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-037"
+    },
+    "source_record_sha256": "2788e95f8e6fb0251d9a53b273082c7f05c2cf5b248b77ea9f289c325c6f66b4",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-038",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-038"
+    },
+    "source_record_sha256": "0e00db1f757431baaef9c9039b47e45b7a088d292a4d3e9072c0c4be1d92aa72",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-041",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-041"
+    },
+    "source_record_sha256": "0924b1471c9b4ac3f315b8d58e57ecd7704c37388c5d0959e1dbcbd1e7f23139",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-042",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-042"
+    },
+    "source_record_sha256": "dad3151f4421c1063a549b790383ed598b828f47ca5ee6673b46924e9cb16072",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-043",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-043"
+    },
+    "source_record_sha256": "7fda70e24eadaf53814bed9dfb199460b981c6c223458a6c82ec71c76280d865",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-044",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-044"
+    },
+    "source_record_sha256": "97e4af09d3c48ef2052e519e328be6e134d6ef44fda735fcf7f66d45bc5fb2a9",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-045",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-045"
+    },
+    "source_record_sha256": "6f64ebc27ccd917128fc321e15549312a65a0dfb57bce391f602f935366ae5cd",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-046",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-046"
+    },
+    "source_record_sha256": "b7ffe319d3e044547935c173f98f88437135621c5d7a66b341810941547a8d74",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-047",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-047"
+    },
+    "source_record_sha256": "a4199c6f84d23845f5c5f02134639001f3886b03a4275181b4f0f591b87edd29",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-048",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-048"
+    },
+    "source_record_sha256": "22c1e2ac27e1e850cdcb1c50f6c3278f448e97258936bac5985838e428bf9425",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-053",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-053"
+    },
+    "source_record_sha256": "34ebc6584cad8b1130d8e616fc89b6e08eec1478813387798fd580462dc760ea",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-054",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-054"
+    },
+    "source_record_sha256": "b1bcb0be018391ebd30eba2249fe9a492ba3c8832117a98c7e7d916d80210a37",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-061",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-061"
+    },
+    "source_record_sha256": "2ad5051a43f1b2471bf4aa8baf1a30fe85822a18c66c8666fb868f18adfce7ea",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-062",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-062"
+    },
+    "source_record_sha256": "75a340cdef84d3dc266171a741bcfafd7a6ec1a8f9ec189ed5553b1c601bb6d3",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-069",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-069"
+    },
+    "source_record_sha256": "7496cc15edaa1efad82050b3c602cc8e4fcafac0088eac7b766afb724a00f1b6",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-070",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-070"
+    },
+    "source_record_sha256": "2fe2f67b4e316deafa6a57d967b69a52db75ff92fb6f80096701973cbbaa552c",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-077",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-077"
+    },
+    "source_record_sha256": "7c3c05f5ef8acf9ed5db0d70894cf03cd4162272e0495373f37abd782429fd9c",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-078",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-078"
+    },
+    "source_record_sha256": "8dabe31e3da410095ec3e94d11d7785a89f30acd3b0829707bf1e33f07a13fde",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-093",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-093"
+    },
+    "source_record_sha256": "0e46c66eddad64e9b3feb22da01372f48cd35c3f3d13403c0e0e1203e6b41ae1",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-094",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-094"
+    },
+    "source_record_sha256": "e7e9aee9cb34a3f9d2626d32682327e3e8cecb4a0f7eac572527513656c20bb7",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-101",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-101"
+    },
+    "source_record_sha256": "c14f7755707a79ae32e128772f233a1b4ececf2dc683919f899e1b1db9044981",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-102",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-102"
+    },
+    "source_record_sha256": "0b2bc11271fb7996f4a5223aeb6db0cb369e0c4f2c23368acc3e225f8f49bd66",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-109",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-109"
+    },
+    "source_record_sha256": "50ab39d2743805831a8ac25d782eb920fd7fe655f3e2fe45f121636dc683ff85",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-110",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-110"
+    },
+    "source_record_sha256": "2c7de6aa11ed15f43bd13070ee0ddd5a7b7ef0d680a7b47280f3cd380fffb975",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-117",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-117"
+    },
+    "source_record_sha256": "6c77b83303ea51c75567a43dcb4bb3d387a32f42617f27f7944f63c0f65cc05a",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-118",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-118"
+    },
+    "source_record_sha256": "804f9af50c0804033a67f95b55b81fc8a48ec1d3a72b80b1fefc670d3a12550a",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-121",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-121"
+    },
+    "source_record_sha256": "370cfc3df08b5402b4b652d761bf5826b283bbbc39e5182504c306a851087b1e",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-122",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-122"
+    },
+    "source_record_sha256": "94071e48cf95da254b960eb4566bb48cd81747fb9c0189086813ffc752f24090",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-123",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-123"
+    },
+    "source_record_sha256": "8bd490d39f7ffbf2b0bd775019e2da11d863ee292a9987e2c1e685f6759a7331",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-124",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-124"
+    },
+    "source_record_sha256": "c68acfd8b0038ec2de3bd2a83e6ca985a85e9485bf47cc08136d188fa9a52568",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-125",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-125"
+    },
+    "source_record_sha256": "b772b6347ca27e30fb20958d07dffd47c7c52637dddc6d1996b4039baf55ef54",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-126",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-126"
+    },
+    "source_record_sha256": "18a0273bb2a85153b844a80fbbb3d4ccf448c2b818b530c65847184faa8e672e",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-127",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-127"
+    },
+    "source_record_sha256": "42d9ff28c60f8ef7d53571a5b6103db785af1124e96e560fde2b1475380cb826",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-128",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-128"
+    },
+    "source_record_sha256": "ea2fe7cb501e67645612e58a5cf9a0aeac9aab10f615b5458ccbdf017de15a63",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-129",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-129"
+    },
+    "source_record_sha256": "7c42942993f6e17cf77e4ad3ca0be524cc6e4cc5013858b57141219d8f7ea27e",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-130",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-130"
+    },
+    "source_record_sha256": "4d8eb8a18f014fe211b71033e2a0b503f2d049ebed8257e12da1bae053be89ca",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-131",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-131"
+    },
+    "source_record_sha256": "7e923061fd8b5fe14dea825914564fdde833abafa78b1df2ccd4d6cdb12b2db7",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-132",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-132"
+    },
+    "source_record_sha256": "68290c3d94e9359380640e074872312f7edc57bc4e6a2d7e47ea8b4c3b5b470b",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-133",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-133"
+    },
+    "source_record_sha256": "e8e952730e75d91ff407a2e4c16eb9b288c2df0848acc4f5714cc7c83f6e31da",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-134",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-134"
+    },
+    "source_record_sha256": "8a4a45fee84a292748d6f6d1853429e394a7f74b5d4c88dc8f78335e8ee18428",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-135",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-135"
+    },
+    "source_record_sha256": "41444a17f71e854105a7df0191e824df1efc63f55aaafc9543acd271ecd4204d",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-136",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-136"
+    },
+    "source_record_sha256": "1c60bafdacd594b61a82443a23b406198fdad80d852645a0168942c4ec8c1e1b",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-137",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-137"
+    },
+    "source_record_sha256": "d1a807fd0dcd89a0eb70f7100cdeb982a598a2867ebda251a79230d6f1f96543",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-138",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-138"
+    },
+    "source_record_sha256": "e794d1da4edc109a8e4ec0de9a737a8269c9b7ad3fc25e928875ad0893f0211d",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-139",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-139"
+    },
+    "source_record_sha256": "b58c226709de9cdca96a130e809b3863a9ec8bcc13e0707dc5e6fe9d5f337712",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-140",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-140"
+    },
+    "source_record_sha256": "daa1b73a2168c93b31b6b753e441594eaf80280a2008a249732af3bdff6e8f39",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-141",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-141"
+    },
+    "source_record_sha256": "2f5a03046a4acdf387f2405aba007edec62fbe1a967596ed83fa7c39ba54ce16",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-142",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-142"
+    },
+    "source_record_sha256": "451982db6ad2d3a3a40a829cff5c4c569ef454e34d3e3a7c4225fa765e323fc3",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-143",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-143"
+    },
+    "source_record_sha256": "dcbfe9eb7819d421305b9b5a0ee62f5d0b4071639191adae88f1e65d45d0ca7f",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-144",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-144"
+    },
+    "source_record_sha256": "5951f64f600dccf849cb387a270ab0533f265c91b2b709eb8c34de82b5bffe1d",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-149",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-149"
+    },
+    "source_record_sha256": "6d440ab05b7664a6f619a7722e4adff3ef8853f7d97142951d883e5160641ae1",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-150",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-150"
+    },
+    "source_record_sha256": "58e57c3c1fdf3c42c220500f5234d84b13ea4ab144a953bc49b69e5c40430028",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-153",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-153"
+    },
+    "source_record_sha256": "9d0a7785c7213d9272c6ea1c26827d2139fa77ef9b6883862937cf1ae0f8948b",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-154",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-154"
+    },
+    "source_record_sha256": "7cb441da2c956f86dd1d24ba0e78baa12ebf1e645273f6bb4c006438ae0d77fc",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-155",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-155"
+    },
+    "source_record_sha256": "91551c31f14ee55c5a7b233c65ef1aa501e59b4a155f5e577d2c3a78c07d77d0",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-156",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-156"
+    },
+    "source_record_sha256": "dd6f215f77631e18c0cc3ec2c9f30244dc56876d63d11c24cb50735b3c00f281",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-157",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-157"
+    },
+    "source_record_sha256": "74ffb6b6865220706133d90d2b5ae6b488ac80109504c665574d115841c47d56",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-158",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-158"
+    },
+    "source_record_sha256": "37d9b755d52e156b4b46767d8dad3554fe88f416f02af96ce7c4a91c3d345045",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-159",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-159"
+    },
+    "source_record_sha256": "492ba0c08d32d5f1f3cc393533a9050f9cb54066a755e03fe9c4fd83bfed42c6",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-160",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-160"
+    },
+    "source_record_sha256": "c473fcdd246130070c1b2147a964a45db1bd4f00f839f7eb818daf4a24a3bcd9",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-165",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-165"
+    },
+    "source_record_sha256": "ea253d64a31e20ba3977576a8690c6e13ebf0537c6ce3d4c225da5e1ebdd1936",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-166",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-166"
+    },
+    "source_record_sha256": "d7797f4fcf9b79bcf5ffacae2853d65e8ec38b6683ee763d95c660a976398838",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-173",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-173"
+    },
+    "source_record_sha256": "3b67e0e5db07ae92a35ba560920a1eb3736566a9bd678e498a49742c333d881a",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-174",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-174"
+    },
+    "source_record_sha256": "761fd041a9b1c5acad050b80825280ed943a88b95f212056c9bdbd115f6965b3",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-181",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-181"
+    },
+    "source_record_sha256": "6a6ae47ea3e7f6c6c3cc0c832c3ab96884bcb3de944ac8545864713bcbc7b1f2",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "RISK:CB-QA-UX-019-182",
+    "kind": "RISK",
+    "source_file": "QUALITY/RECHECK01_CONT04_RISK_SCOPE_REVIEW.json",
+    "source_file_sha256": "413ee001324ca4509cb38e6f6ee4607c5a110640c49e8b6d28de352ec393d57d",
+    "source_selector": {
+      "qa_id": "CB-QA-UX-019-182"
+    },
+    "source_record_sha256": "aa3d36a70b0d6079439c9df95cbe49d25d9e324bed5dd3e7789059e177782038",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "EXPECTED:CB-QA-050",
+    "kind": "EXPECTED",
+    "source_file": "QUALITY/RECHECK01_CONT04_EXPECTED_EVIDENCE_PLAN.json",
+    "source_file_sha256": "1760c8b7288619ffa7d9751a0e128e9dd0efc3f4b316e95c498e0311197b4345",
+    "source_selector": {
+      "qa_id": "CB-QA-050"
+    },
+    "source_record_sha256": "046c5287cabc6018b6c8ec7f9ea1e16be83a73b7a6d1700e86576742c7a427c6",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "EXPECTED:CB-QA-070",
+    "kind": "EXPECTED",
+    "source_file": "QUALITY/RECHECK01_CONT04_EXPECTED_EVIDENCE_PLAN.json",
+    "source_file_sha256": "1760c8b7288619ffa7d9751a0e128e9dd0efc3f4b316e95c498e0311197b4345",
+    "source_selector": {
+      "qa_id": "CB-QA-070"
+    },
+    "source_record_sha256": "7cd881ed85ba672b59e2934d87e803f1da22ede386bfdc0d33502add1c8b91a8",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "EXPECTED:CB-QA-074",
+    "kind": "EXPECTED",
+    "source_file": "QUALITY/RECHECK01_CONT04_EXPECTED_EVIDENCE_PLAN.json",
+    "source_file_sha256": "1760c8b7288619ffa7d9751a0e128e9dd0efc3f4b316e95c498e0311197b4345",
+    "source_selector": {
+      "qa_id": "CB-QA-074"
+    },
+    "source_record_sha256": "99649ad9a3459c2ab79b29c0d725b33d59d19f2649c9a045a2d2b3bb0c097e1b",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "EXPECTED:CB-QA-100",
+    "kind": "EXPECTED",
+    "source_file": "QUALITY/RECHECK01_CONT04_EXPECTED_EVIDENCE_PLAN.json",
+    "source_file_sha256": "1760c8b7288619ffa7d9751a0e128e9dd0efc3f4b316e95c498e0311197b4345",
+    "source_selector": {
+      "qa_id": "CB-QA-100"
+    },
+    "source_record_sha256": "524f7b271049570183a3ccdef37daa0e2fd71bf331927086d55e1f840a87b5a2",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "EXPECTED:CB-QA-110",
+    "kind": "EXPECTED",
+    "source_file": "QUALITY/RECHECK01_CONT04_EXPECTED_EVIDENCE_PLAN.json",
+    "source_file_sha256": "1760c8b7288619ffa7d9751a0e128e9dd0efc3f4b316e95c498e0311197b4345",
+    "source_selector": {
+      "qa_id": "CB-QA-110"
+    },
+    "source_record_sha256": "b4dabed9c0b10b4d2f466fc0233457a29b54f0c63e70142553fbd7641132f99c",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "EXPECTED:CB-QA-123",
+    "kind": "EXPECTED",
+    "source_file": "QUALITY/RECHECK01_CONT04_EXPECTED_EVIDENCE_PLAN.json",
+    "source_file_sha256": "1760c8b7288619ffa7d9751a0e128e9dd0efc3f4b316e95c498e0311197b4345",
+    "source_selector": {
+      "qa_id": "CB-QA-123"
+    },
+    "source_record_sha256": "d9a143f2b5ec1ad341779bd1a667770f1860f82661a8e6b77dac9846e0e53509",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "EXPECTED:CB-QA-124",
+    "kind": "EXPECTED",
+    "source_file": "QUALITY/RECHECK01_CONT04_EXPECTED_EVIDENCE_PLAN.json",
+    "source_file_sha256": "1760c8b7288619ffa7d9751a0e128e9dd0efc3f4b316e95c498e0311197b4345",
+    "source_selector": {
+      "qa_id": "CB-QA-124"
+    },
+    "source_record_sha256": "edfad44ce7d52e15c38cd6cbbb38332f11a8e9cb512f61b53c0d683455535a4f",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "EXPECTED:CB-QA-125",
+    "kind": "EXPECTED",
+    "source_file": "QUALITY/RECHECK01_CONT04_EXPECTED_EVIDENCE_PLAN.json",
+    "source_file_sha256": "1760c8b7288619ffa7d9751a0e128e9dd0efc3f4b316e95c498e0311197b4345",
+    "source_selector": {
+      "qa_id": "CB-QA-125"
+    },
+    "source_record_sha256": "38e8309f533677955423fbe0e5359966e918dc2f28b6f3e6cb4e830c9a28c5f1",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "CATEGORY:UX_GENERAL",
+    "kind": "CATEGORY",
+    "source_file": "SECURITY/RECHECK01_CONT04_DRAFT_CATEGORIES.json",
+    "source_file_sha256": "de5325cd205f03e2c01b45e765bf60de857fd4b3d1d8db616c550953288babb7",
+    "source_selector": {
+      "draft_label": "UX_GENERAL"
+    },
+    "source_record_sha256": "7861cb9694c5d925109602885fff855476a2a1f2a55bb69ab684f9ffd9158341",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "CATEGORY:DEPENDENCY",
+    "kind": "CATEGORY",
+    "source_file": "SECURITY/RECHECK01_CONT04_DRAFT_CATEGORIES.json",
+    "source_file_sha256": "de5325cd205f03e2c01b45e765bf60de857fd4b3d1d8db616c550953288babb7",
+    "source_selector": {
+      "draft_label": "DEPENDENCY"
+    },
+    "source_record_sha256": "eaa019a685216ef763f3be26e1567205398751eebb6bc862b0303f82d39882df",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "CATEGORY:PRIVACY",
+    "kind": "CATEGORY",
+    "source_file": "SECURITY/RECHECK01_CONT04_DRAFT_CATEGORIES.json",
+    "source_file_sha256": "de5325cd205f03e2c01b45e765bf60de857fd4b3d1d8db616c550953288babb7",
+    "source_selector": {
+      "draft_label": "PRIVACY"
+    },
+    "source_record_sha256": "7a2456b129866730d41069391de5f37536a9df8d3bf22ce95aef0d2eabe202fa",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "CATEGORY:RECOVERY",
+    "kind": "CATEGORY",
+    "source_file": "SECURITY/RECHECK01_CONT04_DRAFT_CATEGORIES.json",
+    "source_file_sha256": "de5325cd205f03e2c01b45e765bf60de857fd4b3d1d8db616c550953288babb7",
+    "source_selector": {
+      "draft_label": "RECOVERY"
+    },
+    "source_record_sha256": "b73890302817938ab54d797de7d4c99c09379ed8c8d0ab13b994e4cd73a079d7",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "CATEGORY:PERFORMANCE",
+    "kind": "CATEGORY",
+    "source_file": "SECURITY/RECHECK01_CONT04_DRAFT_CATEGORIES.json",
+    "source_file_sha256": "de5325cd205f03e2c01b45e765bf60de857fd4b3d1d8db616c550953288babb7",
+    "source_selector": {
+      "draft_label": "PERFORMANCE"
+    },
+    "source_record_sha256": "13283887ce1692ba23b4e714c3a5e1a497326745a23cd044f4507456bca91948",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  },
+  {
+    "review_item_id": "CATEGORY:ZERO_COST",
+    "kind": "CATEGORY",
+    "source_file": "SECURITY/RECHECK01_CONT04_DRAFT_CATEGORIES.json",
+    "source_file_sha256": "de5325cd205f03e2c01b45e765bf60de857fd4b3d1d8db616c550953288babb7",
+    "source_selector": {
+      "draft_label": "ZERO_COST"
+    },
+    "source_record_sha256": "a68364997d0517c9023de2424b2ee8968124070a4687060bcca837396bd7c312",
+    "decision_fields": {
+      "reviewer_reference": null,
+      "independence_attestation": null,
+      "review_timestamp": null,
+      "written_rationale": null,
+      "evidence_sha256": null,
+      "decision": null,
+      "approved_risk_id": null,
+      "written_na_reason": null,
+      "observed": null,
+      "test_revision": null,
+      "status": "OPEN_PENDING_INDEPENDENT_REVIEW"
+    }
+  }
+]

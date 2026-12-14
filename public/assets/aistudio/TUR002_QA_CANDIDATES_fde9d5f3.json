@@ -1,0 +1,44 @@
+[
+  {
+    "id": "CB-QA-043",
+    "description": "API31+ modern durum okuma ve önceki sürüm ayrımı",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-044",
+    "description": "API35 Telecom ID reboot sonrası tekrar kullanılamaz",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-045",
+    "description": "Screening 5 saniye süresi uyarı geri sayımı yerine kullanılmaz",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-046",
+    "description": "MISSED_REASON auto missed/short ring belirsizliği sayacı tetiklemez",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-047",
+    "description": "Endpoint istek başarısı aktif hoparlör teyidi olmadan ses artışı yapmaz",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-048",
+    "description": "Sabit ses politikası veya kullanıcı manuel rota seçiminde zorlamaz",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  }
+]

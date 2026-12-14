@@ -1,0 +1,134 @@
+[
+  {
+    "id": "CB-REC-020-01",
+    "event": "fresh_install",
+    "description": "Yeni kurulum",
+    "expected": "Yeni açık onay gerekir",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-02",
+    "event": "cloud_restore",
+    "description": "Bulut geri yükleme",
+    "expected": "Tüm eski izinler geçersiz",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-03",
+    "event": "d2d",
+    "description": "Cihazdan cihaza aktarım",
+    "expected": "Tüm eski izinler geçersiz",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-04",
+    "event": "cross_platform",
+    "description": "Çapraz platform aktarımı",
+    "expected": "Tüm eski izinler geçersiz",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-05",
+    "event": "reinstall",
+    "description": "Kaldır/kur",
+    "expected": "Yeni açık onay gerekir",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-06",
+    "event": "direct_boot",
+    "description": "İlk kilit açılmadan",
+    "expected": "CE okunamaz; normal sistem telefon",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-07",
+    "event": "key_missing",
+    "description": "Anahtar eksik",
+    "expected": "Karantina; plaintext fallback yok",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-08",
+    "event": "key_invalid",
+    "description": "Anahtar geçersiz",
+    "expected": "Karantina; yeniden onay",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-09",
+    "event": "db_corrupt",
+    "description": "DB bütünlük hatası",
+    "expected": "Karantina; sessiz reset yok",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-10",
+    "event": "disk_full",
+    "description": "Disk dolu / commit başarısız",
+    "expected": "Yetki yok; manuel çağrı",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-11",
+    "event": "process_death",
+    "description": "Süreç kaybı",
+    "expected": "Geçici sayaç ve token geçersiz",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "CB-REC-020-12",
+    "event": "revocation_race",
+    "description": "İptal/restore yarışı",
+    "expected": "İptal kazanır; yeni yetki yok",
+    "mode": "NORMAL_CALL_ONLY",
+    "counter_restored": false,
+    "consent_restored": false,
+    "production_authorized": false,
+    "status": "NOT_RUN"
+  }
+]

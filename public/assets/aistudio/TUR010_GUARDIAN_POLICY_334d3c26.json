@@ -1,0 +1,43 @@
+{
+  "scope": "DOCUMENTARY_ONLY_LOCKED",
+  "runtime_enabled": false,
+  "production_counter_enabled": false,
+  "default_enabled": false,
+  "owner_consent": [
+    "Device owner voluntarily opts in; no preselected checkbox or proxy consent by caller/relative",
+    "Explain threshold/window, normal microphone and ambient audibility, speaker/volume, network limitations, no recording, right to revoke",
+    "Separate per-number grant, full account, consent revision; no inheritance after edits, restore, role regain or reboot; revalidate before future eligibility",
+    "Accessible practice demo without actual call; confirm understanding; inability or uncertainty means disabled",
+    "Global off and individual revoke always available; local minimal consent evidence only; no real identifiers in research"
+  ],
+  "warning": {
+    "message_tr": "İzin verdiğiniz numaradan arama geliyor. Otomatik cevaplama değerlendiriliyor. İstemiyorsanız Otomatik cevaplamayı iptal et düğmesine basın.",
+    "no_identity_claim": true,
+    "no_remote_tts": true,
+    "candidate": "bundled local audio; licensing and acoustic test OPEN",
+    "visual": "clear high contrast; normal Answer/Decline distinct; visible active call indication",
+    "cancel_label": "Otomatik cevaplamayı iptal et",
+    "cancel_target_dp_proposed": 64,
+    "time_min_ms_proposed": 5000,
+    "time_start": "max(full audible message completion, visual and cancel ready); continuously accessible thereafter, visual/cancel also accessible during audio",
+    "time_rule": "elapsedRealtime; uninterrupted window >=5000 AND owner-specific verified accessible time; no extension beyond live ringing or original window; if lost abort; 5s alone insufficient",
+    "human_perception": "Not infer from callbacks, notification permission or Activity resumed. Device/user-specific physical verification and runtime evidence required. If unavailable, NORMAL_CALL_ONLY."
+  },
+  "cancel_race": [
+    "Independent cancel action, not Call.reject or disconnect; suppress auto for this call; clear affected sequence",
+    "Manual answer clears all; manual reject clears affected; emergency and other calls invalidate",
+    "Single logical ordering domain; invalidate attempt token on cancel, state change, role/permission/consent loss, route/visibility loss, process death, expiry",
+    "Cancel observed before future commit wins; no claim of cross-process atomicity; final recheck would be required, no automatic call issued today",
+    "Late cancel after an already sent answer request cannot be guaranteed to undo it; never force disconnect, keep visible normal UI, suppress automated audio changes, log minimal local diagnostic, no retry; critical release blocker",
+    "PendingIntent distinct immutable explicit scoped token candidate; no stale token reuse; revalidate active call and epoch; duplicate cancel idempotent",
+    "No lockscreen dismissal, accessibility automation, overlay bypass, DND override, microphone recording or hidden audio"
+  ],
+  "open": [
+    "CB-RISK-001",
+    "CB-RISK-002",
+    "CB-RISK-003",
+    "CB-RISK-004",
+    "CB-RISK-012"
+  ],
+  "result": "NORMAL_CALL_ONLY"
+}

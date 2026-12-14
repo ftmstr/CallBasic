@@ -1,0 +1,282 @@
+[
+  {
+    "id": "CB-QA-ARCH-021-001",
+    "scenario": "Native Kotlin/Compose generation",
+    "expected": "Verify with authorized environment; no positive automation, No actual project generated",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-002",
+    "scenario": "Cloud emulator preview/rebuild",
+    "expected": "Verify with authorized environment; no positive automation, No account session/emulator tested",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-003",
+    "scenario": "Physical install via browser ADB",
+    "expected": "Verify with authorized environment; no positive automation, No physical device connected",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-004",
+    "scenario": "Play internal testing publication",
+    "expected": "Verify with authorized environment; no positive automation, No account or publication tested",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-005",
+    "scenario": "Custom native Telecom service and role",
+    "expected": "Verify with authorized environment; no positive automation, Actual role grant/binding required",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-006",
+    "scenario": "Emulated incoming/outgoing calls",
+    "expected": "Verify with authorized environment; no positive automation, Specific simulator controls not verified",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-007",
+    "scenario": "SIM/IMS/DSDS/carrier calls",
+    "expected": "Verify with authorized environment; no positive automation, Physical device/line required",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-008",
+    "scenario": "Locked screen/FSI and process lifecycle",
+    "expected": "Verify with authorized environment; no positive automation, Native OS and OEM tests required",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-009",
+    "scenario": "Speaker/BT/USB acoustic and volume",
+    "expected": "Verify with authorized environment; no positive automation, Physical routing and acoustic test required",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-010",
+    "scenario": "Gradle terminal, arbitrary plugin, full build logs",
+    "expected": "Verify with authorized environment; no positive automation, Account capability and exact toolchain not verified",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-011",
+    "scenario": "Dependency graph and notices export",
+    "expected": "Verify with authorized environment; no positive automation, No project/lockfile/SBOM",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-012",
+    "scenario": "Native source export and reproduction",
+    "expected": "Verify with authorized environment; no positive automation, Actual export and independent build needed",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-013",
+    "scenario": "minSdk",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-014",
+    "scenario": "targetSdk",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-015",
+    "scenario": "compileSdk",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-016",
+    "scenario": "AGP",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-017",
+    "scenario": "Gradle",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-018",
+    "scenario": "JDK",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-019",
+    "scenario": "Build Tools",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-020",
+    "scenario": "Kotlin/KGP",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-021",
+    "scenario": "Compose BOM",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-022",
+    "scenario": "Compose compiler",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-023",
+    "scenario": "Material3",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-024",
+    "scenario": "Room runtime/compiler",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-025",
+    "scenario": "DataStore preferences",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-026",
+    "scenario": "Coroutines core/android",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-027",
+    "scenario": "SQLite platform",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-028",
+    "scenario": "Keystore",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-029",
+    "scenario": "AndroidX core/activity/lifecycle/navigation",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-030",
+    "scenario": "KSP",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-031",
+    "scenario": "JUnit / AndroidX Test / Compose UI Test",
+    "expected": "Validate exact version/metadata/license and compatibility before selection",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-032",
+    "scenario": "Manual call continuity",
+    "expected": "All supported calls retain manual UI; emergency system path",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-033",
+    "scenario": "Restore/revoke",
+    "expected": "No automatic authorization after restore or revoke",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-034",
+    "scenario": "Dependency network independence",
+    "expected": "No mandatory external runtime dependency; manifest and network audit",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-ARCH-021-035",
+    "scenario": "Reproducible build",
+    "expected": "Independent resolved graph, checksum, notices and logs",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  }
+]

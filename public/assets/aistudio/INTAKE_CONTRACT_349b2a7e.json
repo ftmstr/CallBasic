@@ -1,0 +1,113 @@
+{
+  "status": "WAITING_FOR_NEW_EVIDENCE",
+  "allowed_documentary_outcomes": [
+    "RETAIN_OPEN",
+    "PROPOSE_EXISTING_RISK",
+    "PROPOSE_NEW_CATEGORY",
+    "PROPOSE_NA",
+    "REJECT_PROPOSAL",
+    "SUBMIT_EXPECTED_EVIDENCE"
+  ],
+  "required": [
+    "baseline_sha256",
+    "review_item_id",
+    "source_record_sha256",
+    "reviewer_reference",
+    "independence_attestation",
+    "review_timestamp",
+    "written_rationale",
+    "evidence_sha256",
+    "test_revision"
+  ],
+  "acceptance_automatic": false,
+  "canonical_write_automatic": false,
+  "duplicate_key": [
+    "baseline_sha256",
+    "review_item_id",
+    "evidence_sha256"
+  ],
+  "reject_if": [
+    "wrong baseline",
+    "unknown item",
+    "missing provenance",
+    "conflicting decisions",
+    "missing reviewer",
+    "N/A replaces critical test",
+    "documentary result claimed as product PASS"
+  ],
+  "product_evidence_contract": {
+    "levels": [
+      {
+        "id": "L0",
+        "scope": "Document/hash/schema",
+        "limit": "No runtime claim"
+      },
+      {
+        "id": "L1",
+        "scope": "Synthetic decision model",
+        "limit": "No platform/telecom claim"
+      },
+      {
+        "id": "L2",
+        "scope": "Local JVM/unit",
+        "limit": "No hardware claim"
+      },
+      {
+        "id": "L3",
+        "scope": "Instrumented emulator",
+        "limit": "No SIM/IMS/acoustic/real OEM proof"
+      },
+      {
+        "id": "L4",
+        "scope": "Physical lab device",
+        "limit": "Exact SKU/build/line only"
+      },
+      {
+        "id": "L5",
+        "scope": "Primary device with consenting owner",
+        "limit": "No generalization across devices"
+      },
+      {
+        "id": "L6",
+        "scope": "Distribution review",
+        "limit": "Separate from product safety"
+      }
+    ],
+    "required_fields": [
+      "test_id",
+      "requirement_id",
+      "risk_id or documented N/A",
+      "level",
+      "test_revision",
+      "source_refs",
+      "artifact_sha256",
+      "device_profile_or_NA",
+      "setup",
+      "expected_oracle",
+      "observed",
+      "status",
+      "failure_detail",
+      "duration/monotonic observation",
+      "sanitized_evidence_digest",
+      "reviewer",
+      "consent_scope",
+      "timestamp"
+    ],
+    "statuses": [
+      "PASS",
+      "FAIL",
+      "BLOCKED",
+      "NOT_RUN",
+      "NOT_APPLICABLE"
+    ],
+    "rules": [
+      "PASS requires actual execution and evidence, no inferred PASS",
+      "NOT_APPLICABLE requires written scope reason and reviewer; never replaces critical test",
+      "Separate document/model/product/device evidence; no inheritance of PASS",
+      "No raw number, logs containing identifiers, audio, screenshots of contacts, or secret keys; no upload of call data",
+      "Product evidence null until run; exact profile only",
+      "Any missing oracle or unresolved risk mapping remains OPEN; no fabricated traceability"
+    ]
+  },
+  "next": "RECHECK-01-EVIDENCE-INTAKE"
+}

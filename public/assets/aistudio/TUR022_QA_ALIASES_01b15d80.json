@@ -1,0 +1,61 @@
+[
+  {
+    "alias_id": "CB-QA-ALIAS-022-01",
+    "normalized_description": "other call or emergency",
+    "members": [
+      {
+        "id": "CB-QA-252",
+        "origin": "QUALITY/TUR012_QA_CANDIDATES.json",
+        "expected": "INVALIDATE; no unauthorized change"
+      },
+      {
+        "id": "CB-QA-305",
+        "origin": "QUALITY/TUR013_QA_CANDIDATES.json",
+        "expected": "STOP_OWN_NO_RESTART; preserve ordinary system call, no unauthorized playback or setting write"
+      },
+      {
+        "id": "CB-QA-352",
+        "origin": "QUALITY/TUR014_QA_CANDIDATES.json",
+        "expected": "ABORT; preserve normal Telecom; no unauthorized writes"
+      }
+    ],
+    "relation": "RELATED_NOT_EQUIVALENT",
+    "merge": false
+  },
+  {
+    "alias_id": "CB-QA-ALIAS-022-02",
+    "normalized_description": "process death or reboot",
+    "members": [
+      {
+        "id": "CB-QA-255",
+        "origin": "QUALITY/TUR012_QA_CANDIDATES.json",
+        "expected": "INVALIDATE; no unauthorized change"
+      },
+      {
+        "id": "CB-QA-307",
+        "origin": "QUALITY/TUR013_QA_CANDIDATES.json",
+        "expected": "INVALIDATE_NO_RESTORE; preserve ordinary system call, no unauthorized playback or setting write"
+      }
+    ],
+    "relation": "RELATED_NOT_EQUIVALENT",
+    "merge": false
+  },
+  {
+    "alias_id": "CB-QA-ALIAS-022-03",
+    "normalized_description": "manual answer or reject",
+    "members": [
+      {
+        "id": "CB-QA-303",
+        "origin": "QUALITY/TUR013_QA_CANDIDATES.json",
+        "expected": "STOP_OWN_NO_RESTART; preserve ordinary system call, no unauthorized playback or setting write"
+      },
+      {
+        "id": "CB-QA-351",
+        "origin": "QUALITY/TUR014_QA_CANDIDATES.json",
+        "expected": "PRESERVE_MANUAL; preserve normal Telecom; no unauthorized writes"
+      }
+    ],
+    "relation": "RELATED_NOT_EQUIVALENT",
+    "merge": false
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "CB-QA-098",
+    "description": "third ringing after two confirmed misses",
+    "risk": "CB-RISK-002",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-099",
+    "description": "exact window expiry and delayed timer",
+    "risk": "CB-RISK-012",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-100",
+    "description": "deep sleep warning interruption",
+    "risk": "CB-RISK-003",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-101",
+    "description": "wall time adjustment",
+    "risk": "CB-RISK-012",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-102",
+    "description": "process death reboot and old events",
+    "risk": "CB-RISK-012",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-103",
+    "description": "duplicate vs conflicting payload",
+    "risk": "CB-RISK-012",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-104",
+    "description": "manual answer global reset",
+    "risk": "CB-RISK-012",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-105",
+    "description": "manual reject scoped reset",
+    "risk": "CB-RISK-012",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-106",
+    "description": "cancel and timer race",
+    "risk": "CB-RISK-012",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-107",
+    "description": "role/permission recovery no automatic enable",
+    "risk": "CB-RISK-004",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-108",
+    "description": "cross number/account isolation",
+    "risk": "CB-RISK-007",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-109",
+    "description": "late terminal evidence not retroactive",
+    "risk": "CB-RISK-002",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  }
+]

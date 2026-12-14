@@ -1,0 +1,1876 @@
+[
+  {
+    "qa_id": "CB-QA-075",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Operatör kaynaklı kesin bitiş doğrulanmadı; aday",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-01"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-076",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Ayırım garantisi yok",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-02"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-077",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Süre tek başına ispat değil",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-03"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-078",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla ve sıfırla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-04"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-079",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla ve sıfırla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-05"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-080",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-06"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-081",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla; kullanıcı ayarını değiştirme",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-07"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-082",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla; sistem yolu",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-08"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-083",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-09"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-084",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla; mesaj erişimi yok",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-10"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-085",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Bilinmiyor; dışla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-11"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-086",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-12"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-087",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-13"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-088",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-14"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-089",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-15"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-090",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-16"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-091",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Bekleyen kanıt; sonraki çağrı için geriye dönük izin yok",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-17"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-092",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla ve sıfırla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-18"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-093",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla ve sıfırla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-19"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-094",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Bir kez işle; çift sayım yok",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-20"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-095",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla; çapraz SIM birleştirme yok",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-21"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-096",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Dışla",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-22"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-097",
+    "original_origin": "QUALITY/TUR006_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "limit": "Okumayı durdur; bekleyen kanıt geçersiz",
+      "counter_delta": 0,
+      "decision": "NORMAL_CALL_ONLY"
+    },
+    "reference_records": [
+      {
+        "path": "CALL_ENGINE/TUR006_SCENARIO_EVIDENCE_MATRIX.json",
+        "id": "CB-OUT-006-23"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-002"
+    ],
+    "risk_rationale": "Exact scenario + limitation match; outcome risk is explicitly named in TUR006_OUTCOME_POLICY.json and risk register.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-126",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Number signal only; human/line control and actual missed outcome unproven",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-01"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-127",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "No authenticity evidence",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-02"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-128",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Verification failed",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-03"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-129",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Unrecognized platform evidence",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-04"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-130",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "No independent owner grant",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-05"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-131",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Number not eligible",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-06"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-132",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Display name is not authentication",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-07"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-133",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "No exact canonical equality",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-08"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-134",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Suspend grant and invalidate sequence",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-09"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-135",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Number proof does not establish human identity",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-10"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-136",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Do not merge counters",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-11"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-137",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Per-route support unverified",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-12"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-138",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Transport does not prove verification",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-13"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-139",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Transport does not prove verification",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-14"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-140",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Continuity of verification unknown",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-15"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-141",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Original identity and final call context uncertain",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-16"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-142",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Untrusted claim cannot authorize",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-17"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-143",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Do not infer full association",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-18"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-144",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Session isolation and no resurrection",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-19"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-145",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Invalidate pending evidence; no answer",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-20"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-146",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "No retrospective authorization",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-21"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-147",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Cancel pending automation; no manual call termination",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-22"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-148",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Risk001/002/012 remain open; locked model only",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-23"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-149",
+    "original_origin": "QUALITY/TUR009_QA_CANDIDATES.json",
+    "documentary_expected": {
+      "defense": "Prohibited as mandatory runtime dependency; no transfer",
+      "action": "NORMAL_CALL_ONLY",
+      "production_counter_delta": 0,
+      "auto_answer": false
+    },
+    "reference_records": [
+      {
+        "path": "GUARDIAN/TUR009_THREAT_MATRIX.json",
+        "id": "CB-THREAT-009-24"
+      }
+    ],
+    "proposed_risk_links": [],
+    "risk_rationale": null,
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-001",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-001"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-002",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-002"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-003",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-003"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-004",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-004"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-005",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-005"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-006",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-006"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-007",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-007"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-008",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-008"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-009",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-009"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-010",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-010"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-011",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-011"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-012",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-012"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-013",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-013"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-014",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-014"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-015",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-015"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-016",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-016"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-017",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-017"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-018",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-018"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-019",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-019"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-020",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-020"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-021",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-021"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-022",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-022"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-023",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-023"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-024",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-024"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-025",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-025"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-026",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-026"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-027",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-027"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-028",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-028"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-029",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-029"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-030",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-030"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-031",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-031"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-032",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-032"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-033",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-033"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-034",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-034"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-035",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-035"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-036",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-036"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-037",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-037"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-038",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-038"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-039",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-039"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-040",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-040"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-041",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-041"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-042",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-042"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-043",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-043"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-044",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-044"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-045",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-045"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-046",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-046"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-047",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-047"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-CARRIER-017-048",
+    "original_origin": "QUALITY/TUR017_QA_CANDIDATES.json",
+    "documentary_expected": null,
+    "reference_records": [
+      {
+        "path": "COMPATIBILITY/TUR017_CARRIER_MATRIX.json",
+        "id": "CB-CARRIER-017-048"
+      }
+    ],
+    "proposed_risk_links": [
+      "CB-RISK-007"
+    ],
+    "risk_rationale": "Proposed trace to line/IMS compatibility risk; exact matrix linkage, not original explicit risk field.",
+    "status": "NOT_RUN",
+    "runtime_oracle": "NOT_VERIFIED",
+    "production_authorized": false
+  }
+]

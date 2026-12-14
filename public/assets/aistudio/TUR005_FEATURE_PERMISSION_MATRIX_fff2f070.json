@@ -1,0 +1,98 @@
+[
+  {
+    "id": "CB-FEAT-PERM-01",
+    "feature": "Manuel telefon UI",
+    "required_or_conditional": "ROLE_DIALER; BIND_INCALL_SERVICE",
+    "denial": "Rol yoksa sistem varsayılan telefon uygulaması; CallBasic otomasyonu yok",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-02",
+    "feature": "Giden arama",
+    "required_or_conditional": "CALL_PHONE; ROLE_DIALER",
+    "denial": "Doğrudan arama yok; sistem yolu doğrulanacak",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-03",
+    "feature": "Çağrı durumu / sayaç",
+    "required_or_conditional": "ROLE_DIALER; koşullu READ_PHONE_STATE/READ_CALL_LOG",
+    "denial": "Belirsiz sonuç sayılmaz",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-04",
+    "feature": "Güvenilir numara",
+    "required_or_conditional": "DEVICE_OWNER_CONSENT; isteğe bağlı READ_CONTACTS",
+    "denial": "Elle giriş; izin listesi toplu değil",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-05",
+    "feature": "Uyarı / iptal",
+    "required_or_conditional": "POST_NOTIFICATIONS API33+; koşullu USE_FULL_SCREEN_INTENT",
+    "denial": "Uyarılar ve iptal erişimi teyit edilemezse otomasyon yok",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-06",
+    "feature": "Otomatik cevap",
+    "required_or_conditional": "ROLE_DIALER; DEVICE_OWNER_CONSENT; tüm Guardian şartları",
+    "denial": "Belirsizlik/ret: normal çağrı; legacy yok",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-07",
+    "feature": "Hoparlör ve ses",
+    "required_or_conditional": "Telecom endpoint; koşullu MODIFY_AUDIO_SETTINGS",
+    "denial": "Rota doğrulanmadan artırma yok",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-08",
+    "feature": "Geçmiş / tanılama",
+    "required_or_conditional": "Koşullu READ_CALL_LOG; yerel minimizasyon",
+    "denial": "Rol kaybında erişim sonu; yeni kayıt yok",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-09",
+    "feature": "Arka plan",
+    "required_or_conditional": "Sistem bağlı servis; koşullu FGS türü",
+    "denial": "Destek yoksa otomasyon yok",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-10",
+    "feature": "Manuel video/RTT/VoIP",
+    "required_or_conditional": "Telecom UI; ek yetki ihtiyacı açık",
+    "denial": "Otomatik kapsam dışı; manuel UI engellenmez",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-11",
+    "feature": "Smart Ring",
+    "required_or_conditional": "Koşullu MODIFY_AUDIO_SETTINGS; DND erişimi baseline dışı",
+    "denial": "Sessiz tercih korunur",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FEAT-PERM-12",
+    "feature": "Gizlilik",
+    "required_or_conditional": "Yerel veri; INTERNET/RECORD_AUDIO kapsam dışı",
+    "denial": "Aktarım/kayıt yok",
+    "status": "DOCUMENTARY_BASELINE",
+    "physical": "NOT_RUN"
+  }
+]

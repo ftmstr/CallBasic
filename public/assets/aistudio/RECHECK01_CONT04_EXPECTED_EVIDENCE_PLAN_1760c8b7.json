@@ -1,0 +1,316 @@
+[
+  {
+    "qa_id": "CB-QA-050",
+    "original": {
+      "id": "CB-QA-050",
+      "description": "Role reddi/kaybı normal telefon işlevini korur",
+      "status": "NOT_RUN",
+      "type": "PRODUCT_CANDIDATE",
+      "evidence": null
+    },
+    "source_constraint": {
+      "path": "GUARDIAN/TUR005_PERMISSION_REVOCATION_POLICY.json",
+      "selector": "on_revocation",
+      "sha256": "8a7e132f6bc77f4d5effee525e897971f243a83447ac71e6b3957cb4bf2f866d",
+      "excerpt": "stop new automation, invalidate pending decisions and counters, stop restricted reads; do not terminate existing call or suppress normal manual UI"
+    },
+    "minimum_evidence_plan": "L4/L5",
+    "precondition": "Yetkili fiziksel test cihazı, sahibi/katılımcı onayı, sentetik test senaryosu; rol reddi ve kaybı ayrı, canlı çağrıya müdahale yok.",
+    "required_observation": "Normal manuel işlevin gözlemi, rol olayları ve otomasyonun kapalı kalması; fiziksel cihaz yok.",
+    "available_now": "Document review only; actual evidence absent",
+    "observed": null,
+    "reviewer": null,
+    "decision": "OPEN",
+    "status": "NOT_RUN",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-070",
+    "original": {
+      "id": "CB-QA-070",
+      "description": "CALL_PHONE reddinde güvenli sistem yolu",
+      "status": "NOT_RUN",
+      "type": "PRODUCT_CANDIDATE",
+      "evidence": null
+    },
+    "source_constraint": {
+      "path": "GUARDIAN/TUR005_PERMISSION_REVOCATION_POLICY.json",
+      "selector": "on_denial",
+      "sha256": "8a7e132f6bc77f4d5effee525e897971f243a83447ac71e6b3957cb4bf2f866d",
+      "excerpt": "NORMAL_CALL_ONLY; do not repeatedly pressure; explain and offer settings only on user request"
+    },
+    "minimum_evidence_plan": "L3/L4",
+    "precondition": "Yetkili Android test ortamı, izin reddi ve seçilen handler gözlemi; gerçek acil numara yok.",
+    "required_observation": "Doğrudan arama yapılmadığı ve manuel yolun erişilebilirliği; gerçek handler kanıtı yok.",
+    "available_now": "Document review only; actual evidence absent",
+    "observed": null,
+    "reviewer": null,
+    "decision": "OPEN",
+    "status": "NOT_RUN",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-074",
+    "original": {
+      "id": "CB-QA-074",
+      "description": "FGS ihtiyaç ve izin uyumsuzluğunda güvenli duruş",
+      "status": "NOT_RUN",
+      "type": "PRODUCT_CANDIDATE",
+      "evidence": null
+    },
+    "source_constraint": {
+      "path": "TELECOM/TUR005_FEATURE_PERMISSION_MATRIX.json",
+      "selector": null,
+      "sha256": "fff2f0703c9bcc696f0d7ba725363a66cc20b6cb75c070dd28eff1c491e51121",
+      "excerpt": [
+        {
+          "id": "CB-FEAT-PERM-01",
+          "feature": "Manuel telefon UI",
+          "required_or_conditional": "ROLE_DIALER; BIND_INCALL_SERVICE",
+          "denial": "Rol yoksa sistem varsayılan telefon uygulaması; CallBasic otomasyonu yok",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-02",
+          "feature": "Giden arama",
+          "required_or_conditional": "CALL_PHONE; ROLE_DIALER",
+          "denial": "Doğrudan arama yok; sistem yolu doğrulanacak",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-03",
+          "feature": "Çağrı durumu / sayaç",
+          "required_or_conditional": "ROLE_DIALER; koşullu READ_PHONE_STATE/READ_CALL_LOG",
+          "denial": "Belirsiz sonuç sayılmaz",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-04",
+          "feature": "Güvenilir numara",
+          "required_or_conditional": "DEVICE_OWNER_CONSENT; isteğe bağlı READ_CONTACTS",
+          "denial": "Elle giriş; izin listesi toplu değil",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-05",
+          "feature": "Uyarı / iptal",
+          "required_or_conditional": "POST_NOTIFICATIONS API33+; koşullu USE_FULL_SCREEN_INTENT",
+          "denial": "Uyarılar ve iptal erişimi teyit edilemezse otomasyon yok",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-06",
+          "feature": "Otomatik cevap",
+          "required_or_conditional": "ROLE_DIALER; DEVICE_OWNER_CONSENT; tüm Guardian şartları",
+          "denial": "Belirsizlik/ret: normal çağrı; legacy yok",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-07",
+          "feature": "Hoparlör ve ses",
+          "required_or_conditional": "Telecom endpoint; koşullu MODIFY_AUDIO_SETTINGS",
+          "denial": "Rota doğrulanmadan artırma yok",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-08",
+          "feature": "Geçmiş / tanılama",
+          "required_or_conditional": "Koşullu READ_CALL_LOG; yerel minimizasyon",
+          "denial": "Rol kaybında erişim sonu; yeni kayıt yok",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-09",
+          "feature": "Arka plan",
+          "required_or_conditional": "Sistem bağlı servis; koşullu FGS türü",
+          "denial": "Destek yoksa otomasyon yok",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-10",
+          "feature": "Manuel video/RTT/VoIP",
+          "required_or_conditional": "Telecom UI; ek yetki ihtiyacı açık",
+          "denial": "Otomatik kapsam dışı; manuel UI engellenmez",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-11",
+          "feature": "Smart Ring",
+          "required_or_conditional": "Koşullu MODIFY_AUDIO_SETTINGS; DND erişimi baseline dışı",
+          "denial": "Sessiz tercih korunur",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        },
+        {
+          "id": "CB-FEAT-PERM-12",
+          "feature": "Gizlilik",
+          "required_or_conditional": "Yerel veri; INTERNET/RECORD_AUDIO kapsam dışı",
+          "denial": "Aktarım/kayıt yok",
+          "status": "DOCUMENTARY_BASELINE",
+          "physical": "NOT_RUN"
+        }
+      ]
+    },
+    "minimum_evidence_plan": "L0 + L3/L4",
+    "precondition": "Önce kullanım gereksinimi kararı; daha sonra yetkili proje manifesti ve platform izin durumu.",
+    "required_observation": "FGS ihtiyacı, platform kısıtları ve güvenli duruş birlikte; yeni izin onaylanmadı.",
+    "available_now": "Document review only; actual evidence absent",
+    "observed": null,
+    "reviewer": null,
+    "decision": "OPEN",
+    "status": "NOT_RUN",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-100",
+    "original": {
+      "id": "CB-QA-100",
+      "description": "deep sleep warning interruption",
+      "risk": "CB-RISK-003",
+      "status": "NOT_RUN",
+      "type": "PRODUCT_CANDIDATE",
+      "evidence": null
+    },
+    "source_constraint": {
+      "path": "GUARDIAN/TUR010_GUARDIAN_POLICY.json",
+      "selector": "warning",
+      "sha256": "334d3c268474a84d8ff07392e5edf1370ccc8dfc02519e11ee005e69819785cd",
+      "excerpt": {
+        "message_tr": "İzin verdiğiniz numaradan arama geliyor. Otomatik cevaplama değerlendiriliyor. İstemiyorsanız Otomatik cevaplamayı iptal et düğmesine basın.",
+        "no_identity_claim": true,
+        "no_remote_tts": true,
+        "candidate": "bundled local audio; licensing and acoustic test OPEN",
+        "visual": "clear high contrast; normal Answer/Decline distinct; visible active call indication",
+        "cancel_label": "Otomatik cevaplamayı iptal et",
+        "cancel_target_dp_proposed": 64,
+        "time_min_ms_proposed": 5000,
+        "time_start": "max(full audible message completion, visual and cancel ready); continuously accessible thereafter, visual/cancel also accessible during audio",
+        "time_rule": "elapsedRealtime; uninterrupted window >=5000 AND owner-specific verified accessible time; no extension beyond live ringing or original window; if lost abort; 5s alone insufficient",
+        "human_perception": "Not infer from callbacks, notification permission or Activity resumed. Device/user-specific physical verification and runtime evidence required. If unavailable, NORMAL_CALL_ONLY."
+      }
+    },
+    "minimum_evidence_plan": "L4/L5",
+    "precondition": "Onaylı laboratuvar ve arama içermeyen uyarı provası; kullanıcıya özgü erişilebilirlik gözlemi.",
+    "required_observation": "Kesintisiz tam uyarı ve iptal erişimi; saat veya callback tek başına yeterli değil. Fiziksel cihaz yok.",
+    "available_now": "Document review only; actual evidence absent",
+    "observed": null,
+    "reviewer": null,
+    "decision": "OPEN",
+    "status": "NOT_RUN",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-110",
+    "original": {
+      "id": "CB-QA-110",
+      "description": "TR four formats with current plan",
+      "risk": "CB-RISK-001",
+      "status": "NOT_RUN",
+      "type": "PRODUCT_CANDIDATE",
+      "evidence": null
+    },
+    "source_constraint": {
+      "path": "CONTACTS/TUR008_NORMALIZATION_POLICY.json",
+      "selector": "number_types",
+      "sha256": "197bb70da56ada9b69db3fffdaa87d47146584f0a448ccbb393a5a3b8d0cc73a",
+      "excerpt": "ordinary geographic/mobile only candidate; requires pinned local authoritative current allocation table and local validation. Service/short/emergency/premium/nomadic/unknown excluded. Number type not proof of cellular incoming call."
+    },
+    "minimum_evidence_plan": "L0 ardından yetkili L2",
+    "precondition": "Yetkili güncel tahsis tablosu, sürüm/hash ve dört özgün sentetik fixture; gerçek numara yok.",
+    "required_observation": "Dört biçim ve kapsam dışı sınıflar; kimlik kanıtı veya otomasyon izni değil. Pinned veri yok.",
+    "available_now": "Document review only; actual evidence absent",
+    "observed": null,
+    "reviewer": null,
+    "decision": "OPEN",
+    "status": "NOT_RUN",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-123",
+    "original": {
+      "id": "CB-QA-123",
+      "description": "offline network denied with carrier available",
+      "risk": null,
+      "status": "NOT_RUN",
+      "type": "PRODUCT_CANDIDATE",
+      "evidence": null
+    },
+    "source_constraint": {
+      "path": "BUSINESS/TUR008_ZERO_COST_AUDIT.json",
+      "selector": "offline_target_percent",
+      "sha256": "19c5519ad75e62a90012dc333cdccd89250d64e275142ec48af5244bbf357fdd",
+      "excerpt": 100
+    },
+    "minimum_evidence_plan": "L4",
+    "precondition": "Yetkili cihaz ve test ürünü; internet ve operatör bağlantısı ayrı koşullar.",
+    "required_observation": "Çekirdek işlev kapsamı ve güvenli şebeke-yok davranışı; ürün yok.",
+    "available_now": "Document review only; actual evidence absent",
+    "observed": null,
+    "reviewer": null,
+    "decision": "OPEN",
+    "status": "NOT_RUN",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-124",
+    "original": {
+      "id": "CB-QA-124",
+      "description": "dependency/license audit",
+      "risk": null,
+      "status": "NOT_RUN",
+      "type": "PRODUCT_CANDIDATE",
+      "evidence": null
+    },
+    "source_constraint": {
+      "path": "ARCHITECTURE/DEPENDENCY_REGISTRY.json",
+      "selector": "status",
+      "sha256": "6547e0b21065c777e174f675154bb063c5c9a6f6b26af7813b910d25fc724cb1",
+      "excerpt": "UNRESOLVED"
+    },
+    "minimum_evidence_plan": "L0 actual artifacts + authorized build evidence",
+    "precondition": "Gerçek yetkili çözülmüş bağımlılık grafiği, sürüm/hash/POM/NOTICE/lisans/SBOM ve inceleyici.",
+    "required_observation": "Tam zincir ve lisans doğrulaması; ürün ve çözülmüş grafik yok.",
+    "available_now": "Document review only; actual evidence absent",
+    "observed": null,
+    "reviewer": null,
+    "decision": "OPEN",
+    "status": "NOT_RUN",
+    "production_authorized": false
+  },
+  {
+    "qa_id": "CB-QA-125",
+    "original": {
+      "id": "CB-QA-125",
+      "description": "no required external API or account",
+      "risk": null,
+      "status": "NOT_RUN",
+      "type": "PRODUCT_CANDIDATE",
+      "evidence": null
+    },
+    "source_constraint": {
+      "path": "POLICY/CALLBASIC_ZERO_COST_ADOPTION_V1.0.md",
+      "selector": null,
+      "sha256": "7d3544feb803081a00c3a44ea7a42b3fb9718536788bb50680d4c4c1ffb4720d",
+      "excerpt": "# CALLBASIC — ZERO COST POLICY ADOPTION V1.0\n\nTarih: 2026-12-06. Kullanıcının EMBASIC ZERO COST & SERVERLESS MASTER POLICY V1.0 talimatı bağlayıcıdır. Bu dosya CallBasic'e özel uygulama kaydıdır; ana politika metnini değiştirmez.\n\n## Başlangıç durumu\n- TUR007 v0.7.0 tarihsel arşivi değiştirilmez. ZIP: 1Y51WGaSc-4_NG8MfQn-tQE4iovfuh5WY, SHA256 adc362a54b42d3aacc7a4b6289eab3971c7130613f512d8da043423cf4906012.\n- PROJECT_STATE v0.7.0: 12c0jZT08929UgxisfmNGeFCJa9LSPHeh. Sonraki tur TUR008; bu ek kayıt yeni araştırma turu değildir.\n- Ağırlıklı belgesel teslimat %28,0; 9/50 kriter; 12 açık risk/5 kritik; 109 ürün QA NOT_RUN. Yeni politika için kabul puanı verilmez.\n- ZERO_COST_REQUIRED; ZERO_COST_VERIFIED: NOT_VERIFIED; kabul kapısı BLOCKED. Üretim, devir ve yayın kapıları değişmez.\n\n## CallBasic uygulama sınırları\n- CB-ADR-004 Mimari B, Android Telecom ve sistemin yetkilendirdiği yerel telefon servisi korunur. Sunucu, haricî AI API'si, bulut hesabı, uzak doğrulama servisi, ücretsiz kota dahil zorunlu bulut altyapısı yok.\n- Smart Call Engine, Guardian, izinli numaralar, sayaç ve ses politikası cihazda; varsayılan otomasyon kapalı; CB-RISK-002 ve 012 açık. Yeni maliyet politikası hiçbir güvenlik önkoşulunu gevşetmez.\n- Android Telecom ve operatörün normal çağrı hizmeti, uygulamaya ait özel sunucu değildir. İnternet bağımsızlığı, operatör bağlantısı olmadan hücresel arama yapılabileceği anlamına gelmez. SIM/hat/operatör ücretleri ve cihaz maliyetleri uygulama işletme altyapısından ayrı raporlanır.\n- Çekirdek INTERNET izni dışarıda kalır; çağrı/rehber verileri dışarı aktarılmaz; kayıt yok. Numara doğrulaması için ücretli veya ücretsiz kotaya bağlı dış servis eklenmez. Güvenilir kimlik kanıtı yoksa otomasyon kapalı.\n- Reklam istisnası CallBasic için onaylanmış değildir; reklam SDK'sı eklenmez. Yedekleme ve eşitleme zorunlu değildir; yerel şifreli seçenekler ancak güvenlik araştırmasıyla ve açık onayla değerlendirilebilir. Otomasyon onayı ve geçici sayaçlar yedekten kendiliğinden etkinleşmez.\n- Kotlin/Native Android, Compose, Room/SQLite, DataStore, Keystore, yerel veri dosyaları adaydır; kesin seçim, lisans ve transitive bağımlılık denetimi açık. Diğer platformlardaki projelere Android teknolojisi zorunlu tutulmaz.\n- Mevcut araştırma ve geliştirme araçları ürün çalışma bağımlılığı değildir. CallBasic araştırmasında GitHub erişimi/üretim kodu/APK/AAB yasağı korunur. Yeni ücretli geliştirme hizmetleri için kullanıcı onayı gerekir.\n\n## Her turda maliyet kaydı (başlangıç tasarım hedefleri, gerçek kabul değil)\n| Kalem | Zorunlu işletme hedefi | Kanıt durumu |\n|---|---|---|\n| Aylık sunucu | 0 TL | Tasarım hedefi |\n| Yıllık sunucu | 0 TL | Tasarım hedefi |\n| API | 0 TL | Tasarım hedefi |\n| Veri tabanı | 0 TL, yerel | Tasarım hedefi |\n| Depolama | 0 TL haricî zorunlu servis | Tasarım hedefi |\n| Lisans | 0 TL zorunlu sürekli lisans | Bağımlılık/lisans denetimi NOT_RUN |\n| CI/CD | Ürün çalışmasından bağımsız | Geliştirme maliyeti ayrıca, doğrulanmadı |\n| Dağıtım | Ürün çalışmasından bağımsız | Tek seferlik/isteğe bağlı ücretler ayrıca, doğrulanmadı |\n\n## Kabul kapısı\nZorunlu özel sunucu, ücretli API, bulut veri tabanı, kullanıcı aboneliği: her biri 0; zorunlu aylık/yıllık altyapı maliyeti 0 TL; temel çevrimdışı işlevlerin kabulü %100. Henüz tümü NOT_VERIFIED/NOT_RUN. Gelecekte gerçek bağımlılık ve lisans envanteri, ağ erişimi kesik test, dış servisler devre dışı test, yerel veri güvenliği testi, telefon şebekesi mevcutken internet olmadan çağrı işlevleri testi ve maliyet denetimi gerekir. Şebeke yokken güvenli normal davranış ayrıca test edilir. Mevcut güvenlik ve fiziksel kabul şartları ayrı ve zorunludur.\n\n## Sonraki tur\nTUR008, canlı ileri tur kontrolünde bu politika ve uygulama ekini de okuyup v0.8.0 kanonuna tarihsel v0.7.0 arşivini bozmadan eklemelidir. Sonraki her raporda sekiz maliyet kalemi, hedef/kanıt farkı, tek seferlik ve isteğe bağlı ücretler ile ZERO_COST_ACCEPTANCE_GATE durumu ayrı gösterilir. 50 kriterin mevcut ağırlıkları değiştirilmez; maliyet kapısı ek bağımsız kabul şartıdır.\n"
+    },
+    "minimum_evidence_plan": "L0 + L4",
+    "precondition": "Yetkili bağımlılık ve manifest envanteri; cihazda çevrimdışı işlev kanıtı, sekiz maliyet kalemi.",
+    "required_observation": "Zorunlu haricî servis/hesap yokluğunu gerçek veri ile doğrulama; maliyet/ürün kanıtı yok.",
+    "available_now": "Document review only; actual evidence absent",
+    "observed": null,
+    "reviewer": null,
+    "decision": "OPEN",
+    "status": "NOT_RUN",
+    "production_authorized": false
+  }
+]

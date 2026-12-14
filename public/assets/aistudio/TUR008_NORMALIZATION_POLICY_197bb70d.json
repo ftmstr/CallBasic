@@ -1,0 +1,30 @@
+{
+  "status": "DOCUMENTARY_ONLY_LOCKED",
+  "default_enabled": false,
+  "runtime_counter_enabled": false,
+  "runtime_answer_enabled": false,
+  "region": "TR candidate only; foreign E.164 structure documented but support not accepted",
+  "input": "ASCII digits; one leading +; explicit country context for 0/00/bare national forms; manual review for Unicode, no silent folding. UI separators space/hyphen, balanced parentheses around prefix only; live tel handle strict unparameterized, global or proven TR context; no percent escape, ext, phone-context, fragment, SIP, postdial, letters, wildcards.",
+  "number_types": "ordinary geographic/mobile only candidate; requires pinned local authoritative current allocation table and local validation. Service/short/emergency/premium/nomadic/unknown excluded. Number type not proof of cellular incoming call.",
+  "comparison": "full canonical E.164 exact equality, unique grant, no suffix/substring/compare/areSamePhoneNumber authorization; NULL or conflict denies",
+  "presentation": "only ALLOWED (1) can be candidate; others or unknown deny",
+  "identity": "number match != identity; CB-RISK-001 and 002,012 remain OPEN; no positive production path",
+  "account": "full opaque PhoneAccountHandle component+ID+user; no raw account identifiers archived; different account/revision/epoch no merging",
+  "consent": "owner confirms each exact number separately; no whole contact or address book consent; duplicate canonical number ambiguous -> disabled pending owner resolution; add/change/remove/revoke disables affected grant and resets counters; contact name never key; imported/restored grants disabled; manual entry available; contacts permission loss suspends contact-linked grant if current binding cannot be verified, manual entries not expanded; no auto-reenable",
+  "storage": "local encrypted number and explicit grant revision; local opaque token; minimal name optional; ephemeral event counters only, delete on revoke/expiry; no unsalted phone hashes as anonymization; no cloud/no logs with real number; backup excluded for consent and counters; detailed retention/Keystore tests TUR020",
+  "references": [
+    "CB-FIND-008-01",
+    "CB-FIND-008-02",
+    "CB-FIND-008-03",
+    "CB-FIND-008-04",
+    "CB-FIND-008-05",
+    "CB-FIND-008-06",
+    "CB-FIND-008-07",
+    "CB-FIND-008-08",
+    "CB-FIND-008-09",
+    "CB-FIND-008-10",
+    "CB-FIND-008-11",
+    "CB-FIND-008-12",
+    "CB-FIND-008-13"
+  ]
+}

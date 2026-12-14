@@ -1,0 +1,507 @@
+{
+  "method": "PROPOSED: her alan 5 eşit alt kriter; PASS yalnız kanıtlı belge teslimi; kısmi kredi yok; nihai kabul ve ürün testleri ayrı",
+  "weight_total": 100,
+  "weighted_percent": 73.4,
+  "criteria": [
+    {
+      "id": "CB-MET-API-01",
+      "area": "API",
+      "area_weight": 18,
+      "weight_points": 3.6,
+      "criterion": "Çekirdek 10 Telecom/ses sınıfının resmî kaynak ve API düzeyi envanteri",
+      "status": "PASS",
+      "evidence_or_target": "TELECOM/API_REGISTRY.json; TUR002_FINDINGS.json; CB-SRC-001–010,013",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-API-02",
+      "area": "API",
+      "area_weight": 18,
+      "weight_points": 3.6,
+      "criterion": "Üç eski yöntem ve güncel karşılıklarının sürüm ayrımı: acceptRingingCall (modern mimari aday), Call.getState, setAudioRoute",
+      "status": "PASS",
+      "evidence_or_target": "CB-API-003/007/008/015/016; TUR002_FINDINGS.json",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-API-03",
+      "area": "API",
+      "area_weight": 18,
+      "weight_points": 3.6,
+      "criterion": "İzin/rol matrisi her özellik için gerekçe ve red durumlarıyla tamam",
+      "status": "PASS",
+      "evidence_or_target": "TELECOM/PERMISSION_MATRIX.json; TUR005_FEATURE_PERMISSION_MATRIX.json; GUARDIAN/TUR005_PERMISSION_REVOCATION_POLICY.json; belgesel kapsam, nihai manifest ayrı",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-API-04",
+      "area": "API",
+      "area_weight": 18,
+      "weight_points": 3.6,
+      "criterion": "A/B karar matrisi ve kesin mimari seçimi",
+      "status": "PASS",
+      "evidence_or_target": "CB-ADR-004; TELECOM/TUR004_ARCHITECTURE_MATRIX.json; belgesel araştırma mimarisi B seçildi; ürün kapıları ayrı",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-API-05",
+      "area": "API",
+      "area_weight": 18,
+      "weight_points": 3.6,
+      "criterion": "Desteklenen cevaplama yaklaşımı ve sürüm kapsamı kanıtlı, belirsizlikler kaydedilmiş",
+      "status": "OPEN",
+      "evidence_or_target": "API34 min candidate, target36 floor candidate, compile37 candidate; actual supported scopes unknown",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-CALL-01",
+      "area": "CALL",
+      "area_weight": 14,
+      "weight_points": 2.8,
+      "criterion": "Monoton saat kaynağının resmî belgesi ve reboot sınırı tanımlı",
+      "status": "PASS",
+      "evidence_or_target": "CB-SRC-016; CB-API-031; CB-FIND-002-11",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-CALL-02",
+      "area": "CALL",
+      "area_weight": 14,
+      "weight_points": 2.8,
+      "criterion": "Tüm sonlandırma kodları ve erken kapatma belirsizliği tablosu",
+      "status": "PASS",
+      "evidence_or_target": "TUR006_OUTCOME_MATRIX.json: 13 public codes + 4 strings + 10 bits/0 + 7 types; scenario and limitations; CB-RISK-002 OPEN, product NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-CALL-03",
+      "area": "CALL",
+      "area_weight": 14,
+      "weight_points": 2.8,
+      "criterion": "Deterministik FSM ve bütün geçişlerin referans senaryosu",
+      "status": "PASS",
+      "evidence_or_target": "TUR007_LOCKED_FSM.json 108 total cells + explicit traces; current locked documentary model, future product transitions pending",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-CALL-04",
+      "area": "CALL",
+      "area_weight": 14,
+      "weight_points": 2.8,
+      "criterion": "Sayaç zaman/numara/olay bağımsızlığı ve reset karar tablosu",
+      "status": "OPEN",
+      "evidence_or_target": "TUR017 line-isolation plan; ground truth and actual identity/account mapping still OPEN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-CALL-05",
+      "area": "CALL",
+      "area_weight": 14,
+      "weight_points": 2.8,
+      "criterion": "Belge tabanlı karar modeli regresyonu ve 0 yanlış izin",
+      "status": "PASS",
+      "evidence_or_target": "TUR007_MODEL_REGRESSION.json 108 structural cells, 20 explicit traces, 12 boundary fixtures, 6561 abstract gate combinations; zero production permits; no Android tests",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-SEC-01",
+      "area": "SEC",
+      "area_weight": 16,
+      "weight_points": 3.2,
+      "criterion": "Numara normalizasyonu ve ayrı onay politikası doğrulanmış",
+      "status": "OPEN",
+      "evidence_or_target": "TUR008 strict proposed policy and synthetic 38+10 tests; complete current BTK plan, foreign metadata, Android and consent implementation not verified; OPEN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-SEC-02",
+      "area": "SEC",
+      "area_weight": 16,
+      "weight_points": 3.2,
+      "criterion": "STIR ve spoofing tehdit matrisi, Türkiye kanıtı veya engel",
+      "status": "PASS",
+      "evidence_or_target": "TUR009_THREAT_MATRIX.json + TUR009_CARRIER_EVIDENCE_MATRIX.json + CB-SRC-045–058; CLI mitigation documented; Android STIR coverage and person identity explicitly blocked; documentary only",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-SEC-03",
+      "area": "SEC",
+      "area_weight": 16,
+      "weight_points": 3.2,
+      "criterion": "Onay, uyarı, iptal ve yarış güvenliği şartnamesi",
+      "status": "PASS",
+      "evidence_or_target": "TUR010_GUARDIAN_POLICY.json + TUR010_WARNING_CANCEL_MATRIX.json + TUR010_GUARDIAN_RESEARCH.md; documentary specification only, actual warning and Telecom atomicity OPEN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-SEC-04",
+      "area": "SEC",
+      "area_weight": 16,
+      "weight_points": 3.2,
+      "criterion": "KVKK/GDPR, yerel veri, saklama ve yedekleme politikası",
+      "status": "OPEN",
+      "evidence_or_target": "TUR020 retention, backup and legal matrix delivered; original GDPR full text blocked, legal role/applicability open; retain OPEN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-SEC-05",
+      "area": "SEC",
+      "area_weight": 16,
+      "weight_points": 3.2,
+      "criterion": "Tüm kritik güvenlik sorunları için kapı ve kanıt incelemesi",
+      "status": "OPEN",
+      "evidence_or_target": "TUR023 internal re-audit delivered; independent reviewer/environment NOT_VERIFIED; OPEN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-AUDIO-01",
+      "area": "AUDIO",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "API34 endpoint türü, liste, istek ve rota teyidi belgeleri",
+      "status": "PASS",
+      "evidence_or_target": "CB-SRC-001/008; CB-FIND-002-08",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-AUDIO-02",
+      "area": "AUDIO",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "Eski rota ve yeni rota hata/cihaz matrisi",
+      "status": "PASS",
+      "evidence_or_target": "AUDIO/TUR011_ROUTE_ENUM_MATRIX.json; TUR011_DEVICE_VERSION_MATRIX.json; TUR011_ROUTE_SCENARIOS.json; source rechecks; documentary only, all physical NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-AUDIO-03",
+      "area": "AUDIO",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "Güvenli ses sınırı ve sabit ses politikası ayrıntılı şartname",
+      "status": "PASS",
+      "evidence_or_target": "AUDIO/TUR012_VOLUME_POLICY.json; AUDIO/TUR012_RESTORE_POLICY.json; AUDIO/TUR012_VOLUME_RESTORE_SCENARIOS.json; QUALITY/TUR012_MODEL_REGRESSION.json; scope documentary only, actual cap and ownership/atomicity NOT_VERIFIED",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-AUDIO-04",
+      "area": "AUDIO",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "Ses geri yükleme ve manuel değişiklik kararı",
+      "status": "PASS",
+      "evidence_or_target": "AUDIO/TUR012_VOLUME_POLICY.json; AUDIO/TUR012_RESTORE_POLICY.json; AUDIO/TUR012_VOLUME_RESTORE_SCENARIOS.json; QUALITY/TUR012_MODEL_REGRESSION.json; scope documentary only, actual cap and ownership/atomicity NOT_VERIFIED",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-AUDIO-05",
+      "area": "AUDIO",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "Smart Ring/DND/duyuru araştırması ve sınırlar",
+      "status": "PASS",
+      "evidence_or_target": "AUDIO/TUR013_SMART_RING_POLICY.json; TUR013_MODE_DND_MATRIX.json; TUR013_RING_SCENARIOS.json; TUR013_PHYSICAL_PLAN.json; QUALITY/TUR013_MODEL_REGRESSION.json; scoped official evidence; physical and takeover NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-OEM-01",
+      "area": "OEM",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "Android sürüm özellik matrisi ve minSdk adayı",
+      "status": "PASS",
+      "evidence_or_target": "COMPATIBILITY/TUR014_ANDROID_VERSION_MATRIX.json; API23–37 landmark matrix; API34 minSdk candidate only, final support and targetSdk OPEN; physical NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-OEM-02",
+      "area": "OEM",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "Samsung/Xiaomi/Redmi/POCO kaynak matrisi",
+      "status": "PASS",
+      "evidence_or_target": "COMPATIBILITY/TUR015_MODEL_EVIDENCE.json; TUR015_MODEL_TEST_MATRIX.json; CB-SRC-086–105; four-family documentary source matrix, not physical support",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-OEM-03",
+      "area": "OEM",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "Kalan üreticiler için model bazlı kanıt matrisi",
+      "status": "PASS",
+      "evidence_or_target": "COMPATIBILITY/TUR016_MODEL_EVIDENCE.json; TUR016_PLATFORM_BOUNDARY.json; TUR016_MODEL_TEST_MATRIX.json; CB-SRC-106–127; eight-family documentary matrix; all physical NOT_RUN; partial OEM settings retained",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-OEM-04",
+      "area": "OEM",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "Türkiye SIM/VoLTE/VoWiFi ve hat ayrımı planı",
+      "status": "PASS",
+      "evidence_or_target": "TUR017 three-carrier source review, 48 scenario cells, 48 model/carrier profiles, 9 line pair cases; research PLAN only, physical NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-OEM-05",
+      "area": "OEM",
+      "area_weight": 12,
+      "weight_points": 2.4,
+      "criterion": "Birincil cihaz kimliği ve fiziksel kabul planı",
+      "status": "OPEN",
+      "evidence_or_target": "Protocol delivered, primary device identity UNKNOWN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-UX-01",
+      "area": "UX",
+      "area_weight": 8,
+      "weight_points": 1.6,
+      "criterion": "Senior Mode bilgi mimarisi ve ekran listesi",
+      "status": "PASS",
+      "evidence_or_target": "DESIGN/SCREEN_REGISTRY.json; 20 original + 3 manual screens; DOCUMENTARY_ONLY",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-UX-02",
+      "area": "UX",
+      "area_weight": 8,
+      "weight_points": 1.6,
+      "criterion": "Tüm kritik ekranların erişilebilirlik kriterleri",
+      "status": "PASS",
+      "evidence_or_target": "DESIGN/SCREEN_REGISTRY.json; all critical screens explicit criteria; native NOT_RUN; DOCUMENTARY_ONLY",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-UX-03",
+      "area": "UX",
+      "area_weight": 8,
+      "weight_points": 1.6,
+      "criterion": "Tasarım tokenları ve kontrast ölçütü",
+      "status": "PASS",
+      "evidence_or_target": "DESIGN/DESIGN_TOKENS.json; TUR019_CONTRAST_AUDIT.json; static palette only; DOCUMENTARY_ONLY",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-UX-04",
+      "area": "UX",
+      "area_weight": 8,
+      "weight_points": 1.6,
+      "criterion": "Uyarı/iptal etkileşimleri ve hata durumları",
+      "status": "PASS",
+      "evidence_or_target": "DESIGN/TUR019_WARNING_ERROR_MATRIX.json; prior Guardian unchanged; DOCUMENTARY_ONLY",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-UX-05",
+      "area": "UX",
+      "area_weight": 8,
+      "weight_points": 1.6,
+      "criterion": "TalkBack/yazı boyutu/az hareket test planı",
+      "status": "PASS",
+      "evidence_or_target": "DESIGN/TUR019_PHYSICAL_PLAN.json; QUALITY/TUR019_QA_CANDIDATES.json; all NOT_RUN; DOCUMENTARY_ONLY",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-ARCH-01",
+      "area": "ARCH",
+      "area_weight": 6,
+      "weight_points": 1.2,
+      "criterion": "Teknik bileşen ve veri akışı şartnamesi",
+      "status": "PASS",
+      "evidence_or_target": "TUR021_MODULES.json; TUR021_DATA_FLOWS.json; 13 components and 15 flows, documentary only",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-ARCH-02",
+      "area": "ARCH",
+      "area_weight": 6,
+      "weight_points": 1.2,
+      "criterion": "Kesin sürüm/bağımlılık ve lisans matrisi",
+      "status": "OPEN",
+      "evidence_or_target": "TUR021 candidate matrix; exact artifact graph, compatibility and licenses unresolved",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-ARCH-03",
+      "area": "ARCH",
+      "area_weight": 6,
+      "weight_points": 1.2,
+      "criterion": "Yerel veri modeli ve kurtarma politikası",
+      "status": "PASS",
+      "evidence_or_target": "ARCHITECTURE/DATA_MODEL.json; SECURITY/TUR020_RECOVERY_MATRIX.json; local model + recovery policy only; Android NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-ARCH-04",
+      "area": "ARCH",
+      "area_weight": 6,
+      "weight_points": 1.2,
+      "criterion": "Ölçülebilir performans bütçeleri",
+      "status": "PASS",
+      "evidence_or_target": "ARCHITECTURE/TUR020_PERFORMANCE_BUDGET.json; 12 proposed measurable budgets; actual NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-ARCH-05",
+      "area": "ARCH",
+      "area_weight": 6,
+      "weight_points": 1.2,
+      "criterion": "Mimari bağımsız incelemesi",
+      "status": "OPEN",
+      "evidence_or_target": "TUR023 internal re-audit delivered; independent reviewer/environment NOT_VERIFIED; OPEN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-MARKET-01",
+      "area": "MARKET",
+      "area_weight": 4,
+      "weight_points": 0.8,
+      "criterion": "İlgili ürün taraması ve dahil etme kuralları",
+      "status": "PASS",
+      "evidence_or_target": "25 unique relevant candidates; nine direct listings, 16 index leads; scope/inclusion documented",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-MARKET-02",
+      "area": "MARKET",
+      "area_weight": 4,
+      "weight_points": 0.8,
+      "criterion": "Rakip alanlarının kanıtlı kayıtları",
+      "status": "OPEN",
+      "evidence_or_target": "25 candidate records; only 9 direct listings, incomplete fields and privacy-policy full texts; recheck required",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-MARKET-03",
+      "area": "MARKET",
+      "area_weight": 4,
+      "weight_points": 0.8,
+      "criterion": "Rakip işlev iddiası/kanıt ayrımı ve değerlendirme",
+      "status": "PASS",
+      "evidence_or_target": "Feature-claim vs physical separation in 275 cells, explicit UNKNOWN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-MARKET-04",
+      "area": "MARKET",
+      "area_weight": 4,
+      "weight_points": 0.8,
+      "criterion": "Resmî marka sicili araştırması veya açık engel",
+      "status": "PASS",
+      "evidence_or_target": "TR/EU/WIPO/USPTO result blockers recorded; criterion explicitly allows blocker",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-MARKET-05",
+      "area": "MARKET",
+      "area_weight": 4,
+      "weight_points": 0.8,
+      "criterion": "Ticari farklılaşma ve marka kapısı",
+      "status": "PASS",
+      "evidence_or_target": "Differentiation proposal and MARK_CLEARANCE_NOT_VERIFIED gate; not trademark clearance",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-QA-01",
+      "area": "QA",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "QA senaryoları ve izlenebilir kabul matrisi tamam",
+      "status": "OPEN",
+      "evidence_or_target": "TUR023 exact documentary expected links 47; proposed risk links 71; full oracle and traceability OPEN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-QA-02",
+      "area": "QA",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "Emülatör/fiziksel/kanıt türü kuralları",
+      "status": "PASS",
+      "evidence_or_target": "QUALITY/TUR022_EVIDENCE_CONTRACT.json; evidence levels and status contract, documentary only",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-QA-03",
+      "area": "QA",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "Birincil cihaz test protokolü ve güvenli test verisi",
+      "status": "PASS",
+      "evidence_or_target": "COMPATIBILITY/TUR022_PRIMARY_DEVICE_PROTOCOL.json; protocol and safe data, actual identity UNKNOWN and physical NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-QA-04",
+      "area": "QA",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "Regresyon ve kritik hata yayın kapıları",
+      "status": "PASS",
+      "evidence_or_target": "QUALITY/TUR022_REGRESSION_GATES.json; trigger, stop, release gates, documentary only",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-QA-05",
+      "area": "QA",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "Bütüncül kanon bağımsız denetimi",
+      "status": "OPEN",
+      "evidence_or_target": "TUR023 internal re-audit delivered; independent reviewer/environment NOT_VERIFIED; OPEN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-HANDOFF-01",
+      "area": "HANDOFF",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "Google AI Studio native build ve erişim yetenekleri doğrulanmış",
+      "status": "OPEN",
+      "evidence_or_target": "Official native feature docs; account, custom Telecom build, test and export NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-HANDOFF-02",
+      "area": "HANDOFF",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "Dağıtım/Play politikası ve hedef API araştırması",
+      "status": "OPEN",
+      "evidence_or_target": "HANDOFF/TUR022_DISTRIBUTION_MATRIX.json; current target and permission/track direct access gaps; actual account unknown",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-HANDOFF-03",
+      "area": "HANDOFF",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "APK/AAB imzalama ve CI şartları",
+      "status": "PASS",
+      "evidence_or_target": "HANDOFF/TUR024_CI_SIGNING_CONTRACT.json; official CB-SRC-223/233/234/214/215; documentary requirements only, actual CI/signing NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-HANDOFF-04",
+      "area": "HANDOFF",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "Modüler devir paketi ve AGENTS.md tamam",
+      "status": "PASS",
+      "evidence_or_target": "HANDOFF/AGENTS.md; MASTER_DEVELOPMENT_PROMPT.md; TUR024_PACKET_INDEX.json; 8 actual modular documentary ZIPs; real AI Studio ingestion NOT_RUN",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    },
+    {
+      "id": "CB-MET-HANDOFF-05",
+      "area": "HANDOFF",
+      "area_weight": 5,
+      "weight_points": 1.0,
+      "criterion": "Yetkili arşiv ve devir kabul kontrolü",
+      "status": "OPEN",
+      "evidence_or_target": "HANDOFF/HANDOFF_CHECKLIST.md; release gates; authorized handoff and independent acceptance NOT_VERIFIED",
+      "scope": "RESEARCH_DELIVERABLE_ONLY"
+    }
+  ]
+}

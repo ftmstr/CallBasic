@@ -1,0 +1,130 @@
+[
+  {
+    "id": "CB-QA-110",
+    "description": "TR four formats with current plan",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-111",
+    "description": "foreign country ambiguous",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-112",
+    "description": "Unicode/hidden chars",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-113",
+    "description": "prefix/suffix collision",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-114",
+    "description": "SIP/ext/postdial",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-115",
+    "description": "presentation enum denied",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-116",
+    "description": "duplicate person grant",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-117",
+    "description": "multiple numbers per person",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-118",
+    "description": "contact edit/delete/revoke",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-119",
+    "description": "contacts permission deny/manual entry",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-120",
+    "description": "SIM/account/user isolation",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-121",
+    "description": "backup restore disabled",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-122",
+    "description": "local plan update no broadening",
+    "risk": "CB-RISK-001",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-123",
+    "description": "offline network denied with carrier available",
+    "risk": null,
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-124",
+    "description": "dependency/license audit",
+    "risk": null,
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-125",
+    "description": "no required external API or account",
+    "risk": null,
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  }
+]

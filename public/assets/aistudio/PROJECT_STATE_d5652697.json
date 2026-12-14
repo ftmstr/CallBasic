@@ -1,0 +1,410 @@
+{
+  "project": "CallBasic",
+  "version": "0.24.4",
+  "turn": "RECHECK-01-CONT-04",
+  "date": "2026-12-12",
+  "status": "CANON_IN_PROGRESS",
+  "archive_status": "LOCAL_PRE_UPLOAD",
+  "folders": {
+    "project": "1TEXCqDgmtwpBymyH9ed89Lrvf37G3Q06",
+    "canon": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+    "report": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+    "app": "1RX9Kwy0k0Tt38P6QnAKX-PUu2WQ7xPo7"
+  },
+  "folder_check": "4/4 PASS; all 3 subfolders empty at initial read",
+  "production": "NOT_STARTED",
+  "physical": "NOT_RUN",
+  "release": "BLOCKED",
+  "handoff": "HANDOFF_BLOCKED",
+  "github_accessed": false,
+  "next": "RECHECK-01-CONT-05",
+  "progress": {
+    "research_final_acceptance_percent": 0,
+    "canon_final_acceptance_percent": 0,
+    "planned_turns": 24,
+    "local_initial_draft_turns": 24,
+    "weighted_research_deliverables_percent": 73.4,
+    "criteria_pass": 36,
+    "criteria_total": 50
+  },
+  "source_count": 234,
+  "qa_count": 42,
+  "open_issues": 12,
+  "primary_device": null,
+  "api_count": 217,
+  "qa_candidates": 860,
+  "turn_status": "RECHECK01_RISK_SCOPE_DRAFT_PENDING_REVIEW",
+  "previous": {
+    "CALLBASIC_MASTER_CANON_v0.24.3.zip": {
+      "id": "1JGduV79BtU1eg4GPwQUeHDWh0xMpFuCQ",
+      "sha256": "d1e5cbc61721ed6ec9ff32022c8c9c0cacf9f44553256f36565ae662fcc0d7ef"
+    },
+    "CALLBASIC_RECHECK01_CONT03_RAPOR.md": {
+      "id": "1wdjW0Pm_JtZrKKZha8a2SQG_jVJbPYUy",
+      "sha256": "4d8fb25c547c220ee08da667ddbe6fd10525fce95dd522429f96423d6f35b44c"
+    },
+    "PROJECT_STATE_v0.24.3.json": {
+      "id": "1UrQYT8ftVXKY4qQKCbgfkB_ap0NhEb-E",
+      "sha256": "183718763a1dd1f25d752ccfdb45e719df1a4f1b06757b03ce2521af2bcf9efb"
+    },
+    "CALLBASIC_v0.24.3_MANIFEST.sha256.bin": {
+      "id": "1Gw_NIqjDna8hdw_7m_3g0m7-wB3HvxTf",
+      "sha256": "381de5682c22d57127ad1cd6ee465dc6f0b2ea2a2341c8bda81b49596ad44cd1"
+    },
+    "CALLBASIC_RECHECK01_CONT03_DRIVE_READBACK.json": {
+      "id": "1kkK80orqMFLvRGCdQLzTEOdkg50WPB9j",
+      "sha256": "6402c786f19c5b3f536fadc2764c395f337f9b6a9448edbdd8322c75799741c4"
+    },
+    "EMBASIC_ZERO_COST_MASTER_POLICY_V1.0.md": {
+      "id": "1FKEj1jTwJj0J-vSMUG6zHxYBuQXsJCw0",
+      "sha256": "2f836755138b479d3b9b26d9c01d79eb1e67dc55594775b3edde860a2893048e"
+    },
+    "CALLBASIC_ZERO_COST_ADOPTION_V1.0.md": {
+      "id": "1ZUqgN5FE6DBKqzmvExLvvQQYUp1MB3iB",
+      "sha256": "7d3544feb803081a00c3a44ea7a42b3fb9718536788bb50680d4c4c1ffb4720d"
+    }
+  },
+  "critical_risks": 5,
+  "architecture_decision": "CB-ADR-004: B_DOCUMENTARY_RESEARCH_BASELINE",
+  "permission_count": 27,
+  "static_checks": 54,
+  "manifest_count": 728,
+  "zip_file_count": 729,
+  "state_note": "139 risk scope decisions drafted; 6 unapproved categories, 8 expected plans; no N/A or risk approval. RECHECK-02 not opened; historical modules frozen; no atomic lock.",
+  "outcome_risk": "CB-RISK-002 OPEN; runtime counter disabled",
+  "fsm_scope": "LOCKED_DOCUMENTARY_ONLY",
+  "model_counts": {
+    "transition_cells": 108,
+    "traces": 20,
+    "boundaries": 12,
+    "gate_combinations": 6561,
+    "production_authorized": 0
+  },
+  "zero_cost": "NOT_VERIFIED",
+  "zero_cost_gate": "BLOCKED",
+  "zero_cost_policy_refs": [
+    {
+      "name": "EMBASIC_ZERO_COST_MASTER_POLICY_V1.0.md",
+      "id": "1FKEj1jTwJj0J-vSMUG6zHxYBuQXsJCw0",
+      "sha256": "2f836755138b479d3b9b26d9c01d79eb1e67dc55594775b3edde860a2893048e"
+    },
+    {
+      "name": "CALLBASIC_ZERO_COST_ADOPTION_V1.0.md",
+      "id": "1ZUqgN5FE6DBKqzmvExLvvQQYUp1MB3iB",
+      "sha256": "7d3544feb803081a00c3a44ea7a42b3fb9718536788bb50680d4c4c1ffb4720d"
+    }
+  ],
+  "normalization_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "normalization_model_counts": {
+    "format_cases": 38,
+    "grant_cases": 10,
+    "production_authorized": 0
+  },
+  "identity_risk": "CB-RISK-001 CRITICAL OPEN; Turkish CLI filtering documented; STIR coverage unknown",
+  "identity_model_counts": {
+    "threats": 24,
+    "carrier_mode_cells": 24,
+    "combinations": 135,
+    "production_authorized": 0
+  },
+  "guardian_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "guardian_model_counts": {
+    "scenarios": 32,
+    "combinations": 19683,
+    "candidate_count": 1,
+    "timing_fixtures": 12,
+    "production_authorized": 0
+  },
+  "audio_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "audio_model_counts": {
+    "scenarios": 38,
+    "device_version_cells": 36,
+    "event_traces": 19,
+    "namespace_fixtures": 12,
+    "combinations": 6561,
+    "production_authorized": 0
+  },
+  "volume_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "volume_model_counts": {
+    "scenarios": 46,
+    "target_fixtures": 20,
+    "ownership_traces": 29,
+    "aba_histories": 2,
+    "combinations": 6561,
+    "physical_profiles": 10,
+    "production_gain": 0,
+    "production_restore": 0
+  },
+  "smart_ring_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "smart_ring_model_counts": {
+    "scenarios": 46,
+    "mode_cells": 60,
+    "policy_fixtures": 14,
+    "lifecycle_traces": 24,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "physical_profiles": 10,
+    "production_authorized": 0
+  },
+  "lifecycle_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "lifecycle_model_counts": {
+    "scenarios": 46,
+    "context_cells": 108,
+    "context_candidates": 2,
+    "timing_fixtures": 14,
+    "lifecycle_traces": 24,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "physical_profiles": 14,
+    "production_authorized": 0
+  },
+  "min_sdk_candidate": 34,
+  "final_min_sdk": null,
+  "final_target_sdk": null,
+  "oem_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "oem_model_counts": {
+    "models": 6,
+    "cells": 84,
+    "eligibility_fixtures": 22,
+    "scope_fixtures": 21,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "production_authorized": 0
+  },
+  "extended_oem_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "extended_oem_model_counts": {
+    "manufacturers": 8,
+    "model_region_scopes": 10,
+    "cells": 160,
+    "eligibility_fixtures": 26,
+    "scope_fixtures": 21,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "production_authorized": 0
+  },
+  "source_status_counts": {
+    "VERIFIED": 170,
+    "PARTIALLY_VERIFIED": 64
+  },
+  "carrier_research": {
+    "findings": 28,
+    "scenario_cells": 48,
+    "model_carrier_cells": 48,
+    "line_pairs": 9,
+    "physical": "NOT_RUN",
+    "production_authorized": 0
+  },
+  "market_research": {
+    "candidates": 25,
+    "direct_listings": 9,
+    "index_only": 16,
+    "full_field_audit": 0,
+    "feature_cells": 275,
+    "findings": 12,
+    "brand_gate": "MARK_CLEARANCE_NOT_VERIFIED",
+    "market02": "OPEN",
+    "product_qa_added": 0
+  },
+  "source_unique_urls": 233,
+  "source_duplicate_note": "CB-SRC-012/085 confirmed document alias; historical IDs retained",
+  "ux_research": {
+    "screens": 23,
+    "original": 20,
+    "critical": 17,
+    "contrast_pairs": 36,
+    "svg_count": 24,
+    "svg_fit_pass": 24,
+    "warning_scenarios": 22,
+    "qa_added": 184,
+    "physical": "NOT_RUN",
+    "production_authorized": 0
+  },
+  "static_checks_total": 54,
+  "security_research": {
+    "data_categories": 10,
+    "recovery_scenarios": 12,
+    "performance_budgets": 12,
+    "masvs_groups": 8,
+    "qa_added": 34,
+    "sec04": "OPEN",
+    "physical": "NOT_RUN",
+    "production_authorized": 0
+  },
+  "architecture_research": {
+    "modules": 13,
+    "flows": 15,
+    "technology_candidates": 19,
+    "capabilities": 14,
+    "qa_added": 35,
+    "physical": "NOT_RUN",
+    "production_authorized": 0,
+    "arch02": "OPEN",
+    "api05": "OPEN",
+    "handoff01": "OPEN"
+  },
+  "qa_research": {
+    "candidates": 860,
+    "historical": 42,
+    "unique_combined_ids": 902,
+    "missing_explicit_expected": 107,
+    "missing_explicit_risk": 359,
+    "invalid_risk_refs": [],
+    "exact_duplicate_payload_groups": 0,
+    "related_alias_groups": 3,
+    "related_alias_members": 7,
+    "scope": "Exact normalized descriptions and exact payload excluding ID; semantic equivalence not proved. All originals preserved; no new product candidates counted.",
+    "candidate_counts_by_origin": {
+      "QUALITY/TUR002_QA_CANDIDATES.json": 6,
+      "QUALITY/TUR003_QA_CANDIDATES.json": 8,
+      "QUALITY/TUR004_QA_CANDIDATES.json": 8,
+      "QUALITY/TUR005_QA_CANDIDATES.json": 10,
+      "QUALITY/TUR006_QA_CANDIDATES.json": 23,
+      "QUALITY/TUR007_QA_CANDIDATES.json": 12,
+      "QUALITY/TUR008_QA_CANDIDATES.json": 16,
+      "QUALITY/TUR009_QA_CANDIDATES.json": 24,
+      "QUALITY/TUR010_QA_CANDIDATES.json": 32,
+      "QUALITY/TUR011_QA_CANDIDATES.json": 38,
+      "QUALITY/TUR012_QA_CANDIDATES.json": 46,
+      "QUALITY/TUR013_QA_CANDIDATES.json": 46,
+      "QUALITY/TUR014_QA_CANDIDATES.json": 46,
+      "QUALITY/TUR015_QA_CANDIDATES.json": 84,
+      "QUALITY/TUR016_QA_CANDIDATES.json": 160,
+      "QUALITY/TUR017_QA_CANDIDATES.json": 48,
+      "QUALITY/TUR019_QA_CANDIDATES.json": 184,
+      "QUALITY/TUR020_QA_CANDIDATES.json": 34,
+      "QUALITY/TUR021_QA_CANDIDATES.json": 35
+    },
+    "status": "PARTIAL_TRACEABILITY",
+    "production_authorized": 0,
+    "planning_profiles": 720
+  },
+  "audit_research": {
+    "criteria_reviewed": 50,
+    "documentary_expected_links": 47,
+    "proposed_risk_links": 71,
+    "remaining_expected": 60,
+    "remaining_risk": 288,
+    "independent_review": "NOT_VERIFIED",
+    "conflicts": 7,
+    "source_rechecks": 5
+  },
+  "handoff_research": {
+    "packets": 8,
+    "ci_stages": 11,
+    "recheck_tracks": 10,
+    "actual_ingestion": "NOT_RUN",
+    "actual_ci": "NOT_RUN",
+    "actual_signing": "NOT_RUN",
+    "independent_acceptance": "NOT_VERIFIED",
+    "production_authorized": 0,
+    "handoff03": "DOCUMENTARY_PASS",
+    "handoff04": "DOCUMENTARY_PASS",
+    "handoff05": "OPEN"
+  },
+  "recheck01_cont01": {
+    "old_expected_verified_source_join": 47,
+    "old_risk_proposal_source_join": 71,
+    "old_overlay_rows": 95,
+    "new_expected_documentary_links": 50,
+    "new_expected_partial": 10,
+    "new_risk_proposals": 149,
+    "remaining_without_risk_proposal": 139,
+    "original_missing_expected": 107,
+    "original_missing_risk": 359,
+    "independent_acceptance": "NOT_VERIFIED",
+    "qa01": "OPEN",
+    "product_status": "NOT_RUN",
+    "production_authorized": 0,
+    "reviewed_fields": 466,
+    "unique_reviewed_ids": 408
+  },
+  "recheck01_cont02": {
+    "prior_expected_link_rechecked": 50,
+    "prior_risk_proposal_rechecked": 149,
+    "remaining_expected_reviewed": 10,
+    "remaining_risk_reviewed": 139,
+    "fields_reviewed": 348,
+    "source_ref_checks": 620,
+    "expected_rows_source_match": 60,
+    "risk_rows_source_match": 288,
+    "source_mismatches": 0,
+    "new_expected_documentary_links": 2,
+    "cumulative_expected_links": 99,
+    "remaining_expected": 8,
+    "cumulative_risk_proposals": 220,
+    "remaining_risk": 139,
+    "new_risk_proposals": 0,
+    "risk_gap_groups": {
+      "TELECOM_PERMISSION": 3,
+      "ZERO_COST": 3,
+      "DEPENDENCY_TOOLCHAIN": 18,
+      "PERFORMANCE": 5,
+      "DATA_PRIVACY_RECOVERY": 18,
+      "UX_ACCESSIBILITY": 92
+    },
+    "independent_acceptance": "NOT_VERIFIED",
+    "qa01": "OPEN",
+    "production_authorized": 0,
+    "product_status": "NOT_RUN"
+  },
+  "recheck01_cont03": {
+    "reviewed_risk_gaps": 139,
+    "criterion_scope_associations_rows": 139,
+    "criterion_edges": 323,
+    "distinct_criterion_ids": 13,
+    "approved_requirement_context_rows": 19,
+    "direct_requirement_id_accepted": 0,
+    "historical_qa_context_rows": 14,
+    "independent_zero_cost_gate_rows": 4,
+    "source_refs_rechecked": 240,
+    "risk_gap_groups": {
+      "TELECOM_PERMISSION": 3,
+      "ZERO_COST": 3,
+      "DEPENDENCY_TOOLCHAIN": 18,
+      "PERFORMANCE": 5,
+      "DATA_PRIVACY_RECOVERY": 18,
+      "UX_ACCESSIBILITY": 92
+    },
+    "expected_links": 99,
+    "expected_open": 8,
+    "risk_proposals": 220,
+    "risk_open": 139,
+    "new_risk": 0,
+    "new_NA": 0,
+    "new_expected": 0,
+    "qa01": "OPEN",
+    "independent_acceptance": "NOT_VERIFIED",
+    "production_authorized": 0,
+    "physical": "NOT_RUN",
+    "next": "RECHECK-01-CONT-04"
+  },
+  "recheck01_cont04": {
+    "rows_reviewed": 139,
+    "draft_categories": 6,
+    "draft_routing": {
+      "EXISTING_SCOPE_REVIEW": 3,
+      "ZERO_COST": 4,
+      "DEPENDENCY": 17,
+      "PERFORMANCE": 5,
+      "PRIVACY": 8,
+      "RECOVERY": 10,
+      "UX_GENERAL": 92
+    },
+    "ux_critical_screen_rows": 50,
+    "ux_noncritical_screen_rows": 42,
+    "canonical_risk_added": 0,
+    "accepted_risk_mappings": 0,
+    "na_approved": 0,
+    "expected_new": 0,
+    "expected_links": 99,
+    "expected_open": 8,
+    "risk_proposals": 220,
+    "risk_open": 139,
+    "qa01": "OPEN",
+    "independent_acceptance": "NOT_VERIFIED",
+    "production_authorized": 0,
+    "physical": "NOT_RUN",
+    "next": "RECHECK-01-CONT-05",
+    "scope": "Documentary proposals; no new web scan; no independent reviewer"
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "CB-QA-065",
+    "description": "Rol ve ürün onayı ayrımı",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-066",
+    "description": "Rol reddi normal telefon yolunu korur",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-067",
+    "description": "İzin geri alma bekleyen otomasyon kararını iptal eder",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-068",
+    "description": "Rol kaybında çağrı geçmişi erişimi durur",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-069",
+    "description": "READ_CONTACTS reddinde elle giriş",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-070",
+    "description": "CALL_PHONE reddinde güvenli sistem yolu",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-071",
+    "description": "POST_NOTIFICATIONS ve kanal engeli",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-072",
+    "description": "FSI erişimi reddi ve kilit ekranı",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-073",
+    "description": "Self-managed istisnası kullanılmaz",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-074",
+    "description": "FGS ihtiyaç ve izin uyumsuzluğunda güvenli duruş",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "metrics": [
+    {
+      "id": "CB-PERF-020-01",
+      "metric": "event_detection",
+      "unit": "ms",
+      "target": "p95 <= 150; p99 <= 300",
+      "protocol": "Kontrollü Telecom callback gözleminden karar kuyruğuna; ağ gecikmesi ayrı",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-02",
+      "metric": "manual_ui",
+      "unit": "ms",
+      "target": "p95 <= 500; p99 <= 1000",
+      "protocol": "Callback gözleminden kullanılabilir manuel UI; sistem FSI engeli ayrı kayıt, başarısız örnek dışlanmaz",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-03",
+      "metric": "guardian_eval",
+      "unit": "ms",
+      "target": "p95 <= 50; p99 <= 100",
+      "protocol": "Karar girişinden sonuca; tüm koşullar ve I/O dahil",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-04",
+      "metric": "warning_start",
+      "unit": "ms",
+      "target": "p95 <= 250; p99 <= 500",
+      "protocol": "Uygun adaydan gerçek uyarı başlangıcına; süre azaltılmaz",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-05",
+      "metric": "cancel",
+      "unit": "ms",
+      "target": "p95 <= 100; p99 <= 200",
+      "protocol": "Kullanıcı eyleminden otomasyon iptal kaydına; gecikme halinde otomasyon kapalı",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-06",
+      "metric": "ram",
+      "unit": "MiB PSS",
+      "target": "idle p95 <= 80; active p95 <= 150",
+      "protocol": "Aynı cihaz ve OS; native/managed dahil PSS; sistem servisleri ayrı",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-07",
+      "metric": "cpu",
+      "unit": "% single core equivalent",
+      "target": "idle mean <= 0.5; active mean <= 5",
+      "protocol": "CPU time / wall time *100; 30min idle ve 5min sentetik aktif; cihaz sıcaklığı sabit",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-08",
+      "metric": "battery",
+      "unit": "percentage points/24h",
+      "target": "paired median delta <= 1.0",
+      "protocol": "3 eşlenik 24h A/B koşusu; aynı cihaz, şebeke, ekran ve çağrı düzeni; belirsizlik raporla",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-09",
+      "metric": "io",
+      "unit": "KiB/24h",
+      "target": "idle writes <= 256",
+      "protocol": "Uygulama mantıksal yazma; OS fiziksel flash ayrı; no polling",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-10",
+      "metric": "startup",
+      "unit": "ms",
+      "target": "cold p95 <= 1000; warm p95 <= 500",
+      "protocol": "Macrobenchmark; 30 tekrar her profil, TTID ve TTFD ayrı",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-11",
+      "metric": "reliability",
+      "unit": "count",
+      "target": "0 unauthorized answers; 0 crash/ANR; 0 duplicate action",
+      "protocol": "Her test örneği ve süresi raporlanır; sıfır gözlem gerçek sıfır oranı kanıtı değil",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    },
+    {
+      "id": "CB-PERF-020-12",
+      "metric": "call_correctness",
+      "unit": "count",
+      "target": "0 mismatch in test cohort",
+      "protocol": "Çağrı sonucu/sayaç/rota/ses teyidi; üretim otomasyonu kapalı, gelecekte kontrollü yetkili test",
+      "status": "NOT_RUN",
+      "threshold_kind": "PROJECT_PROPOSAL",
+      "actual": null
+    }
+  ],
+  "protocol": "3 profilde (cold/warm/pressure) latency her profil en az 100 olay; ham gözlem, p50/p95/p99 ve max, hatalı/engelli deneme ayrı sayılır; 24h paired battery 3 tekrar; cihaz UNKNOWN; sentetik numaralar; gerçek acil arama yok; ölçüm aracı yerel; PowerMetric sistem geneli, cihaz sınırlı; baseline normal dialer",
+  "physical": "NOT_RUN"
+}

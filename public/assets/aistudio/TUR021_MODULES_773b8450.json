@@ -1,0 +1,128 @@
+[
+  {
+    "id": "UI",
+    "name": "Senior UI",
+    "responsibility": "Manual incoming/ongoing/outgoing, dial pad and settings; no autonomous command",
+    "depends_on": [
+      "ACCESSIBILITY",
+      "SETTINGS",
+      "TELECOM"
+    ],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "ACCESSIBILITY",
+    "name": "Accessibility Layer",
+    "responsibility": "Semantics, focus, large targets, accessible cancel; no AccessibilityService automation",
+    "depends_on": [],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "TELECOM",
+    "name": "Telecom adapter",
+    "responsibility": "Native managed call snapshots, role validity and manual actions only; platform owns call truth",
+    "depends_on": [],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "ENGINE",
+    "name": "Call Engine",
+    "responsibility": "Observe normalized lifecycle; serial per-call context; no positive runtime authorization",
+    "depends_on": [
+      "TELECOM",
+      "FSM"
+    ],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "FSM",
+    "name": "Call State Machine",
+    "responsibility": "Locked documentary transitions; stale/ambiguous events fail closed; RAM counters only",
+    "depends_on": [],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "CONTACTS",
+    "name": "Trusted Contacts Registry",
+    "responsibility": "Local number/line scope, no imported authorization",
+    "depends_on": [
+      "DATA"
+    ],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "CONSENT",
+    "name": "Consent Manager",
+    "responsibility": "Owner consent revision and revoke; restore never enables",
+    "depends_on": [
+      "DATA"
+    ],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "GUARDIAN",
+    "name": "Guardian Security Engine",
+    "responsibility": "Check policy and warning/cancel readiness; output documentary candidate or deny only",
+    "depends_on": [
+      "FSM",
+      "CONTACTS",
+      "CONSENT",
+      "COMPAT"
+    ],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "AUDIO",
+    "name": "Audio Engine",
+    "responsibility": "Observe route and manual control; no automatic gain/route/restore/ring writes",
+    "depends_on": [
+      "TELECOM"
+    ],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "COMPAT",
+    "name": "Device Compatibility Engine",
+    "responsibility": "Exact SKU/build/API/role/line evidence; unknown means no automation",
+    "depends_on": [
+      "TELECOM"
+    ],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "SETTINGS",
+    "name": "Local Settings Repository",
+    "responsibility": "Presentation preferences only; not permission authority",
+    "depends_on": [
+      "DATA"
+    ],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "DIAG",
+    "name": "Diagnostic Engine",
+    "responsibility": "Bounded local enum events, no personal identifiers or upload",
+    "depends_on": [],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  },
+  {
+    "id": "DATA",
+    "name": "Local Data and Key Boundary",
+    "responsibility": "CE storage, Room and Keystore candidates, transaction scope local, fail closed",
+    "depends_on": [],
+    "scope": "DOCUMENTARY_ONLY",
+    "production_authorized": false
+  }
+]

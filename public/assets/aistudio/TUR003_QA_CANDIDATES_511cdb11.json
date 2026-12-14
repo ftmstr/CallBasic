@@ -1,0 +1,58 @@
+[
+  {
+    "id": "CB-QA-049",
+    "description": "Legacy no-arg video çağrı kapsam dışı",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-050",
+    "description": "Role reddi/kaybı normal telefon işlevini korur",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-051",
+    "description": "Cevap talebi ile ACTIVE ayrımı",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-052",
+    "description": "Manuel cevap yarışında otomatik başarı etiketi yok",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-053",
+    "description": "Çağrı kaldırılması/iptal yarışında normal arama korunur",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-054",
+    "description": "SIMULATED_RINGING normal zil değildir",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-055",
+    "description": "Telephony calling özellik varlığı fiziksel kabul değildir",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-056",
+    "description": "CallControl uygulama çağrısı ve normal hücresel çağrı kapsamı ayrımı",
+    "status": "NOT_RUN",
+    "type": "PRODUCT_CANDIDATE",
+    "evidence": null
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "CB-FIND-002-01",
+    "source_id": "CB-SRC-001",
+    "claim": "InCallService, varsayılan dialer ve sistem bağlı servis; üçüncü taraf fiziksel wearable companion yolu ayrı belgelenmiş, CallBasic için yetki dolanma yolu değildir.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR004/005",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-02",
+    "source_id": "CB-SRC-002",
+    "claim": "Call.answer yalnız STATE_RINGING çağrı için bir istek; ACTIVE olayından önce cevap kesinleşmiş sayılmaz.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR003/007",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-03",
+    "source_id": "CB-SRC-003",
+    "claim": "acceptRingingCall API26, API29 deprecated; ANSWER_PHONE_CALLS veya MODIFY_PHONE_STATE şartı; mimari A sürdürülebilirliği açık.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR003/004",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-04",
+    "source_id": "CB-SRC-004",
+    "claim": "Screening yanıtı 5 saniye; rehberdeki aramalar READ_CONTACTS yoksa genellikle kapsam dışı; filtre API cevaplama API değildir.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR005",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-05",
+    "source_id": "CB-SRC-005",
+    "claim": "Call.Details.getState API31, direction API29, doğrulama API30, getId API35 ve reboot boyunca kalıcı değil.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR006/007/009",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-06",
+    "source_id": "CB-SRC-006",
+    "claim": "MISSED kodu cevapsız gelen çağrı anlamındadır; OEM/operatör erken kapatma ayrımı kanıtlanmadı.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR006",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-07",
+    "source_id": "CB-SRC-015",
+    "claim": "MISSED_REASON API31 sistem kaynaklı ve kullanıcı kaynaklı kaçırmaları ayıran etkenler sunar; kısa zil göstergesi dahi kesin arayan niyeti değildir.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR006",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-08",
+    "source_id": "CB-SRC-001",
+    "claim": "API34 endpoint değişikliği yalnız geçerli listeden istenir; istek sonucu ve güncel rota farklı kanıtlardır.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR011",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-09",
+    "source_id": "CB-SRC-007",
+    "claim": "Sabit ses politikası setStreamVolume etkisini kaldırabilir; fiziksel güvenli seviye çıkarılamaz.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR012",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-10",
+    "source_id": "CB-SRC-009",
+    "claim": "Varsayılan dialer ACTION_DIAL ve tam gelen/aktif UI sağlar; acil aramada sistemin ön yüklü dialer yolu korunur.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR004",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-11",
+    "source_id": "CB-SRC-016",
+    "claim": "Monoton zaman aralığı için elapsedRealtime belgesel aday; yeniden başlatma sonrası geçersiz.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR007",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-002-12",
+    "source_id": "CB-SRC-017",
+    "claim": "MODIFY_AUDIO_SETTINGS normal izin; bu izin OEM/rota kontrolü veya ses güvenliği garantisi değildir.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR005/012",
+    "emulator": "NOT_RUN",
+    "physical": "NOT_RUN"
+  }
+]

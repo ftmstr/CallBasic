@@ -1,0 +1,179 @@
+[
+  {
+    "id": "CB-FIND-005-01",
+    "title": "Rol ve onay",
+    "finding": "ROLE_DIALER, rol mevcudiyeti/sahipliği ve ürün onayı ayrıdır",
+    "source_ids": [
+      "CB-SRC-001",
+      "CB-SRC-010"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-02",
+    "title": "Screening",
+    "finding": "ROLE_CALL_SCREENING çekirdek cevaplama için gerekli değil",
+    "source_ids": [
+      "CB-SRC-004",
+      "CB-SRC-010"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-03",
+    "title": "Binding",
+    "finding": "BIND_INCALL_SERVICE ve BIND_SCREENING_SERVICE sistem bağlanma korumasıdır",
+    "source_ids": [
+      "CB-SRC-017"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-04",
+    "title": "Legacy",
+    "finding": "ANSWER_PHONE_CALLS legacy için; otomatik fallback yok",
+    "source_ids": [
+      "CB-SRC-002",
+      "CB-SRC-003",
+      "CB-SRC-017"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-05",
+    "title": "Phone state",
+    "finding": "READ_PHONE_STATE korunan sorgulara bağlı; toplu talep yok",
+    "source_ids": [
+      "CB-SRC-003",
+      "CB-SRC-017"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-06",
+    "title": "Call log",
+    "finding": "READ_CALL_LOG dangerous ve hard restricted; rol ve installer allowlist ayrı",
+    "source_ids": [
+      "CB-SRC-017",
+      "CB-SRC-023",
+      "CB-SRC-031"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-07",
+    "title": "Giden arama",
+    "finding": "Managed placeCall CALL_PHONE ister; kullanıcı başlatır",
+    "source_ids": [
+      "CB-SRC-003",
+      "CB-SRC-017"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-08",
+    "title": "Rehber",
+    "finding": "READ_CONTACTS isteğe bağlı; elle giriş korunur",
+    "source_ids": [
+      "CB-SRC-017"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-09",
+    "title": "Ses",
+    "finding": "MODIFY_AUDIO_SETTINGS normal; güvenli akustik seviyeyi kanıtlamaz",
+    "source_ids": [
+      "CB-SRC-007",
+      "CB-SRC-017"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-10",
+    "title": "Bildirim",
+    "finding": "POST_NOTIFICATIONS API33; self-managed istisnası varsayılmaz",
+    "source_ids": [
+      "CB-SRC-024"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-11",
+    "title": "FSI",
+    "finding": "API29 normal izin; API34 özel erişim ayrıca; ret halinde heads-up tek başına kabul değil",
+    "source_ids": [
+      "CB-SRC-012",
+      "CB-SRC-017",
+      "CB-SRC-026"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-12",
+    "title": "CallStyle",
+    "finding": "API31 çağrı bildirimi; uyarının görüldüğü/duyulduğu kanıtı değil",
+    "source_ids": [
+      "CB-SRC-028"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-13",
+    "title": "FGS",
+    "finding": "API34 hedefi tür ve izin gerektirir; phoneCall ayrıntısı kısmi; ihtiyaç açık",
+    "source_ids": [
+      "CB-SRC-029"
+    ],
+    "status": "PARTIALLY_VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-14",
+    "title": "Play",
+    "finding": "Aktif varsayılan rol, gerekçe ve inceleme ayrı; orijinal 10208820 sayfa doğrudan erişilemedi",
+    "source_ids": [
+      "CB-SRC-011",
+      "CB-SRC-023",
+      "CB-SRC-031",
+      "CB-SRC-032",
+      "CB-SRC-033"
+    ],
+    "status": "PARTIALLY_VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-15",
+    "title": "İzin reddi",
+    "finding": "Gerekli izin işlem öncesi yeniden kontrol; ret halinde bağımlı işlem yok",
+    "source_ids": [
+      "CB-SRC-025",
+      "CB-SRC-030"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-005-16",
+    "title": "Kapsam",
+    "finding": "RECORD_AUDIO, overlay, accessibility otomasyon yolu yok; manuel UI korunur",
+    "source_ids": [
+      "CB-SRC-001",
+      "CB-SRC-017"
+    ],
+    "status": "VERIFIED",
+    "physical": "NOT_RUN"
+  }
+]

@@ -1,0 +1,209 @@
+{
+  "version": "0.21.0",
+  "status": "UNRESOLVED",
+  "records": [
+    {
+      "component": "minSdk",
+      "version_candidate": "34",
+      "compatibility": "Candidate; API34 endpoint and font/FSI behavior; device coverage unknown",
+      "license": "Platform SDK terms",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "targetSdk",
+      "version_candidate": "36",
+      "compatibility": "Candidate floor per current Play index; release recheck and API37 behavior test",
+      "license": "Platform SDK terms",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "compileSdk",
+      "version_candidate": "37",
+      "compatibility": "Candidate; Compose1.12+ requirement; AGP9.4 supports API37",
+      "license": "Platform SDK terms",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "AGP",
+      "version_candidate": "9.4.0",
+      "compatibility": "Direct documented matrix; not latest or compiled",
+      "license": "Artifact LICENSE/NOTICE pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "Gradle",
+      "version_candidate": "9.6.0",
+      "compatibility": "AGP9.4 documented minimum/default",
+      "license": "Distribution license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "JDK",
+      "version_candidate": "17",
+      "compatibility": "AGP documented baseline; exact vendor/patch pending",
+      "license": "Vendor distribution terms pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "Build Tools",
+      "version_candidate": "36.0.0",
+      "compatibility": "AGP documented default",
+      "license": "SDK terms pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "Kotlin/KGP",
+      "version_candidate": "2.4.21 index; 2.4.10 older direct",
+      "compatibility": "Built-in Kotlin pairing unresolved",
+      "license": "Apache-2.0 project; artifact pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "Compose BOM",
+      "version_candidate": "2026.12.00 index; 2026.06.01 direct",
+      "compatibility": "Snapshot conflict; no resolution",
+      "license": "Artifact license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "Compose compiler",
+      "version_candidate": "KGP-aligned, exact TBD",
+      "compatibility": "Match chosen Kotlin; no independent version guess",
+      "license": "Artifact license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "Material3",
+      "version_candidate": "1.5.0 index",
+      "compatibility": "Direct release page blocked; BOM mapping pending",
+      "license": "Artifact license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "Room runtime/compiler",
+      "version_candidate": "2.8.5",
+      "compatibility": "Direct release evidence; KSP and transitive pending",
+      "license": "Artifact license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "DataStore preferences",
+      "version_candidate": "1.2.1 direct / 1.3.0 index",
+      "compatibility": "Candidate alternatives; only non-authorizing prefs",
+      "license": "Artifact license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "Coroutines core/android",
+      "version_candidate": "1.11.0 core example",
+      "compatibility": "Android artifact exact pairing and license pending",
+      "license": "Artifact license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "SQLite platform",
+      "version_candidate": "OS-dependent",
+      "compatibility": "No separate bundled engine selected",
+      "license": "Upstream public domain; device build pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "Keystore",
+      "version_candidate": "Platform API",
+      "compatibility": "No external SDK; exact hardware unknown",
+      "license": "Platform terms",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "AndroidX core/activity/lifecycle/navigation",
+      "version_candidate": "TBD",
+      "compatibility": "Resolve compatible stable artifacts before pin",
+      "license": "Artifact license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "KSP",
+      "version_candidate": "TBD",
+      "compatibility": "Match AGP/KGP and Room compiler",
+      "license": "Artifact license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    },
+    {
+      "component": "JUnit / AndroidX Test / Compose UI Test",
+      "version_candidate": "TBD",
+      "compatibility": "Test-only, no production package proof",
+      "license": "Artifact license pending",
+      "exact_resolved": false,
+      "transitive_resolved": false,
+      "status": "CANDIDATE_ONLY",
+      "runtime_cost": "NOT_VERIFIED"
+    }
+  ],
+  "resolved_graph": null,
+  "artifact_hashes": null,
+  "license_notice_inventory": null,
+  "required": [
+    "exact version catalog",
+    "direct and transitive graph by build variant",
+    "POM/module metadata and actual LICENSE/NOTICE",
+    "artifact SHA256 and trusted verification metadata",
+    "SBOM, merged manifest and no runtime network audit",
+    "no dynamic versions, no unreviewed SDKs",
+    "no cloud build scan upload"
+  ],
+  "actual": "NOT_RUN"
+}

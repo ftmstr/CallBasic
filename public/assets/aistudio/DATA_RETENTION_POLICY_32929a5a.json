@@ -1,0 +1,108 @@
+{
+  "version": "0.20.0",
+  "status": "DOCUMENTARY_PROPOSED",
+  "records": [
+    {
+      "id": "CB-DATA-01",
+      "category": "trusted_number",
+      "purpose": "İzinli normalize numara ve hat bağlamı",
+      "storage": "CE; şifreli alan; Room adayı",
+      "deletion": "İzin kaldırma/silme",
+      "retention": "Aktif kayıt süresi",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    },
+    {
+      "id": "CB-DATA-02",
+      "category": "display_name",
+      "purpose": "İsteğe bağlı kullanıcı etiketi; rehber kopyası yok",
+      "storage": "CE; şifreli alan",
+      "deletion": "Kişi kaldırma",
+      "retention": "Aktif kayıt süresi",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    },
+    {
+      "id": "CB-DATA-03",
+      "category": "consent",
+      "purpose": "Onay revizyonu, yerel kurulum bağlamı, kapsam",
+      "storage": "CE; aynı transaction alanı",
+      "deletion": "İptal anında geçersiz; kanuni gerekçe ayrıca",
+      "retention": "Aktif onay süresi; kanuni kayıt gereği ayrı",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    },
+    {
+      "id": "CB-DATA-04",
+      "category": "preferences",
+      "purpose": "Tema/yazı; önerilen süreler; yetki olmayan tercihler",
+      "storage": "CE; DataStore adayı",
+      "deletion": "Kullanıcı sıfırlama",
+      "retention": "Kurulum süresi",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    },
+    {
+      "id": "CB-DATA-05",
+      "category": "call_counter",
+      "purpose": "Geçici olay/hat bağlamı; kişisel geçmiş yok",
+      "storage": "RAM; disk yok",
+      "deletion": "Pencere bitişi/rol/onay/hat/boot/process değişimi",
+      "retention": "En çok 300s öneri; daha erken iptal",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    },
+    {
+      "id": "CB-DATA-06",
+      "category": "diagnostics",
+      "purpose": "Enum olay türü; kaba süre bucket; ham numara veya hash yok",
+      "storage": "CE; isteğe bağlı yerel sınırlı ring buffer",
+      "deletion": "Kullanıcı silme/limit",
+      "retention": "7 gün veya 200 olay; hangisi önce (öneri)",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    },
+    {
+      "id": "CB-DATA-07",
+      "category": "permission_state",
+      "purpose": "Anlık rol/izin/uyumluluk; persist edilmiş yetki değil",
+      "storage": "RAM; gerekirse kişisel olmayan sürüm bilgisi CE",
+      "deletion": "Her bağlam değişimi",
+      "retention": "Oturum",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    },
+    {
+      "id": "CB-DATA-08",
+      "category": "compatibility",
+      "purpose": "Model/API/ROM sınıfı; IMEI/seri yok",
+      "storage": "CE; kişisel olmayan kapsam",
+      "deletion": "Sürüm/hat değişimi",
+      "retention": "Geçerli test profili süresi",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    },
+    {
+      "id": "CB-DATA-09",
+      "category": "history",
+      "purpose": "Varsayılan kapalı; yalnız sonuç enum, kaba zaman; kişisel kayıt gerekçesi yoksa yok",
+      "storage": "CE; opsiyonel tasarım, açık onay gerekli",
+      "deletion": "Silme/limit",
+      "retention": "7 gün/100 olay öneri, kabul edilmedi",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    },
+    {
+      "id": "CB-DATA-10",
+      "category": "call_audio",
+      "purpose": "Ses/görüşme içeriği/mikrofon kaydı",
+      "storage": "YASAK",
+      "deletion": "Toplanmaz",
+      "retention": "0",
+      "backup": "NO",
+      "status": "PROPOSED_NOT_VERIFIED"
+    }
+  ],
+  "legal_retention_override": "Applicable controller legal duty separately assessed; no deletion of system call log; if applicable regulation art 7(3) deletion operation records at least 3 years, distinct from diagnostic history",
+  "production_authorized": 0
+}

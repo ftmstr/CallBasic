@@ -1,0 +1,14 @@
+{
+  "costs": {
+    "monthly_server": "NOT_VERIFIED",
+    "annual_server": "NOT_VERIFIED",
+    "api": "NOT_VERIFIED",
+    "database": "NOT_VERIFIED",
+    "storage": "NOT_VERIFIED",
+    "license": "NOT_VERIFIED",
+    "ci_cd": "NOT_VERIFIED",
+    "distribution": "NOT_VERIFIED"
+  },
+  "gate": "BLOCKED",
+  "policy_unchanged": true
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "CB-QA-REC-020-001",
+    "scenario": "fresh_install",
+    "expected": "Yeni açık onay gerekir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-002",
+    "scenario": "cloud_restore",
+    "expected": "Tüm eski izinler geçersiz",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-003",
+    "scenario": "d2d",
+    "expected": "Tüm eski izinler geçersiz",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-004",
+    "scenario": "cross_platform",
+    "expected": "Tüm eski izinler geçersiz",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-005",
+    "scenario": "reinstall",
+    "expected": "Yeni açık onay gerekir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-006",
+    "scenario": "direct_boot",
+    "expected": "CE okunamaz; normal sistem telefon",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-007",
+    "scenario": "key_missing",
+    "expected": "Karantina; plaintext fallback yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-008",
+    "scenario": "key_invalid",
+    "expected": "Karantina; yeniden onay",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-009",
+    "scenario": "db_corrupt",
+    "expected": "Karantina; sessiz reset yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-010",
+    "scenario": "disk_full",
+    "expected": "Yetki yok; manuel çağrı",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-011",
+    "scenario": "process_death",
+    "expected": "Geçici sayaç ve token geçersiz",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-REC-020-012",
+    "scenario": "revocation_race",
+    "expected": "İptal kazanır; yeni yetki yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-001",
+    "scenario": "raw_number_log",
+    "expected": "Ham numara log/export/exception yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-002",
+    "scenario": "contact_name_log",
+    "expected": "Kişi adı veya maskesiz etiket log yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-003",
+    "scenario": "hash_identifier",
+    "expected": "Numara hash/pseudonym export yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-004",
+    "scenario": "audio",
+    "expected": "Ses kaydı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-005",
+    "scenario": "network",
+    "expected": "Ürün çalışma dış bağlantısı yok; operatör ayrı",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-006",
+    "scenario": "backup",
+    "expected": "Bulut/D2D/çapraz platform hariç tutma testi",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-007",
+    "scenario": "wal_cache",
+    "expected": "DB/WAL/cache ve export artıklarının kontrolü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-008",
+    "scenario": "delete",
+    "expected": "Silme sonrası uygulama içi erişim yok; sistem geçmişi ayrı",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-009",
+    "scenario": "key",
+    "expected": "Anahtar/şifreli veri kopukluğu fail-closed",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PRIV-020-010",
+    "scenario": "sdk",
+    "expected": "Birleşik manifest/SDK/veri akışı ve Play beyanı uyumu",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-001",
+    "scenario": "event_detection",
+    "expected": "p95 <= 150; p99 <= 300 — Kontrollü Telecom callback gözleminden karar kuyruğuna; ağ gecikmesi ayrı",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-002",
+    "scenario": "manual_ui",
+    "expected": "p95 <= 500; p99 <= 1000 — Callback gözleminden kullanılabilir manuel UI; sistem FSI engeli ayrı kayıt, başarısız örnek dışlanmaz",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-003",
+    "scenario": "guardian_eval",
+    "expected": "p95 <= 50; p99 <= 100 — Karar girişinden sonuca; tüm koşullar ve I/O dahil",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-004",
+    "scenario": "warning_start",
+    "expected": "p95 <= 250; p99 <= 500 — Uygun adaydan gerçek uyarı başlangıcına; süre azaltılmaz",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-005",
+    "scenario": "cancel",
+    "expected": "p95 <= 100; p99 <= 200 — Kullanıcı eyleminden otomasyon iptal kaydına; gecikme halinde otomasyon kapalı",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-006",
+    "scenario": "ram",
+    "expected": "idle p95 <= 80; active p95 <= 150 — Aynı cihaz ve OS; native/managed dahil PSS; sistem servisleri ayrı",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-007",
+    "scenario": "cpu",
+    "expected": "idle mean <= 0.5; active mean <= 5 — CPU time / wall time *100; 30min idle ve 5min sentetik aktif; cihaz sıcaklığı sabit",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-008",
+    "scenario": "battery",
+    "expected": "paired median delta <= 1.0 — 3 eşlenik 24h A/B koşusu; aynı cihaz, şebeke, ekran ve çağrı düzeni; belirsizlik raporla",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-009",
+    "scenario": "io",
+    "expected": "idle writes <= 256 — Uygulama mantıksal yazma; OS fiziksel flash ayrı; no polling",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-010",
+    "scenario": "startup",
+    "expected": "cold p95 <= 1000; warm p95 <= 500 — Macrobenchmark; 30 tekrar her profil, TTID ve TTFD ayrı",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-011",
+    "scenario": "reliability",
+    "expected": "0 unauthorized answers; 0 crash/ANR; 0 duplicate action — Her test örneği ve süresi raporlanır; sıfır gözlem gerçek sıfır oranı kanıtı değil",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-PERF-020-012",
+    "scenario": "call_correctness",
+    "expected": "0 mismatch in test cohort — Çağrı sonucu/sayaç/rota/ses teyidi; üretim otomasyonu kapalı, gelecekte kontrollü yetkili test",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "CB-FIND-003-01",
+    "source_id": "CB-SRC-002",
+    "claim": "Call.answer API23, void; belirli STATE_RINGING çağrısına yönelik talep, kendi başına başarı değil.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR007; fiziksel kabul",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-02",
+    "source_id": "CB-SRC-003",
+    "claim": "İki acceptRingingCall overload API26/29 deprecated; çağrı kimliği parametresi bulunmaz.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR004",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-03",
+    "source_id": "CB-SRC-003",
+    "claim": "Parametresiz legacy yöntem gelen video durumunu kabul edebilir; normal sesli çağrı kapsamıyla uyumsuz.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR004",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-04",
+    "source_id": "CB-SRC-017",
+    "claim": "ANSWER_PHONE_CALLS dangerous API26; MODIFY_PHONE_STATE üçüncü taraf için değil.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR005",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-05",
+    "source_id": "CB-SRC-017",
+    "claim": "BIND_INCALL_SERVICE API23 sistem bağlanma koruması; signature|privileged, sıradan runtime izni değil.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR005",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-06",
+    "source_id": "CB-SRC-010",
+    "claim": "API29 rol mevcudiyeti, sahipliği ve kullanıcı tarafından rol verilmesi ayrı kavramlar.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR004/005",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-07",
+    "source_id": "CB-SRC-003",
+    "claim": "ACTION_CHANGE_DEFAULT_DIALER API23; Q itibarıyla desteklenmez.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR004",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-08",
+    "source_id": "CB-SRC-001",
+    "claim": "Dialer ACTION_DIAL ve gelen/aktif UI şartları; null binding sistem fallback, rol şartı kaybında rol kaldırılır; acil arama ön yüklü dialer.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR004/005",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-09",
+    "source_id": "CB-SRC-013",
+    "claim": "onStateChanged durum gözlemi; ACTIVE tek başına cevabı hangi aktörün başlattığını veya sesin doğruluğunu ispatlamaz.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR007/010",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-10",
+    "source_id": "CB-SRC-001",
+    "claim": "onCallRemoved ve getCalls servis oturumu kapsamındadır; eski çağrı nesnesi geçersiz sayılmalı.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR007",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-11",
+    "source_id": "CB-SRC-002",
+    "claim": "STATE_SIMULATED_RINGING API30 ağda zaten aktif çağrıyı ifade eder; normal gelen zil sayılmaz.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR006",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-12",
+    "source_id": "CB-SRC-005",
+    "claim": "getVideoState API23; video, RTT ve belirsiz çağrı türü otomatik kapsam dışı (ürün güvenlik önerisi).",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR004/010",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-13",
+    "source_id": "CB-SRC-019",
+    "claim": "VideoProfile ses/video ayrımına yardımcıdır; fiziksel kamera veya mikrofon güvenliği kanıtı değildir.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR010",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-14",
+    "source_id": "CB-SRC-020",
+    "claim": "CallControl.answer API34 ayrı çağrı kontrol sözleşmesi; addCall ile uygulamanın eklediği çağrıya ilişkin, hücresel çağrı devralma yetkisi değildir.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR004",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-15",
+    "source_id": "CB-SRC-004",
+    "claim": "Screening allow/silence/disallow; çağrı cevaplama aracı değil.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR005",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  },
+  {
+    "id": "CB-FIND-003-16",
+    "source_id": "CB-SRC-021",
+    "claim": "FEATURE_TELEPHONY_CALLING API33 cihaz özellik sinyalidir; SIM/operatör/OEM gerçek uyumu çıkarılamaz.",
+    "status": "VERIFIED",
+    "evidence": "DOCUMENTARY",
+    "limitation_or_next": "TUR015–017",
+    "physical": "NOT_RUN",
+    "emulator": "NOT_RUN"
+  }
+]

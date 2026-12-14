@@ -1,0 +1,254 @@
+[
+  {
+    "id": "CB-QA-001",
+    "scenario": "İzinli numaranın ilk araması otomatik cevaplanmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-002",
+    "scenario": "İzinli numaranın ikinci araması otomatik cevaplanmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-003",
+    "scenario": "İlk iki gerçek cevapsız aramadan sonra üçüncü arama doğru değerlendirilir.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-004",
+    "scenario": "Yetkisiz numaranın tekrarlanan aramaları otomatik cevaplanmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-005",
+    "scenario": "Gizli numara otomatik cevaplanmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-006",
+    "scenario": "Bilinmeyen veya şüpheli numara otomatik cevaplanmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-007",
+    "scenario": "Farklı kişilerin arama sayaçları birbirine karışmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-008",
+    "scenario": "Manuel cevaplama sayacı sıfırlar.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-009",
+    "scenario": "Manuel reddetme otomatik cevaplamayı engeller.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-010",
+    "scenario": "Tekrar arama süresi dolduğunda eski sayaç kullanılamaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-011",
+    "scenario": "İptal düğmesi otomatik cevaplamayı durdurur.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-012",
+    "scenario": "İzinli numaranın kaldırılması anında etkili olur.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-013",
+    "scenario": "Gerekli Android izni kaldırıldığında otomatik cevaplama yapılmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-014",
+    "scenario": "Varsayılan telefon rolü kaybedildiğinde güvenli davranış korunur.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-015",
+    "scenario": "Sesli ve görsel uyarılar sunulmadan otomatik cevaplama yapılmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-016",
+    "scenario": "Hoparlör yönlendirme doğrulanır.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-017",
+    "scenario": "Güvenli görüşme ses seviyesi uygulanır.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-018",
+    "scenario": "Ses yönlendirme başarısızlığında kontrolsüz ses artışı yapılmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-019",
+    "scenario": "Görüşme sonunda geçici ses ayarları güvenli biçimde geri yüklenir.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-020",
+    "scenario": "Mevcut görüşme kesintiye uğratılmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-021",
+    "scenario": "Bluetooth kulaklık bağlıyken güvenli davranış korunur.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-022",
+    "scenario": "Kablolu kulaklık bağlıyken güvenli davranış korunur.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-023",
+    "scenario": "Ekran kapalıyken davranış fiziksel cihazda doğrulanır.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-024",
+    "scenario": "Kilit ekranında davranış fiziksel cihazda doğrulanır.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-025",
+    "scenario": "Pil tasarrufu altında davranış doğrulanır.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-026",
+    "scenario": "Uygulama çökmesi yanlış otomatik cevaplamaya yol açmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-027",
+    "scenario": "Telefon yeniden başlatıldığında eski sayaçlar yanlış çağrı oluşturmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-028",
+    "scenario": "Çift SIM senaryosu doğrulanır.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-029",
+    "scenario": "VoLTE senaryosu doğrulanır.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-030",
+    "scenario": "Wi-Fi Calling senaryosu doğrulanır.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-031",
+    "scenario": "Arayan numara taklidi ve belirsiz kimlik senaryolarında güvenlik korunur.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-032",
+    "scenario": "Uygulama görüşme sesi kaydetmez veya dışarı aktarmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-033",
+    "scenario": "TalkBack ile temel işlemler gerçekleştirilebilir.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-034",
+    "scenario": "Büyük yazı boyutlarında kritik düğmeler erişilebilir kalır.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-035",
+    "scenario": "Acil arama işlevleri bozulmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-036",
+    "scenario": "Özellik kapatıldığında hiçbir otomatik cevaplama gerçekleşmez.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-037",
+    "scenario": "Cihaz sahibinin onayı geri çekildiğinde sistem derhal durur.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-038",
+    "scenario": "Aynı çağrı olayı sayacı birden fazla artırmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-039",
+    "scenario": "Belirsiz çağrı sonlandırma nedeni yanlış cevapsız arama sayılmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-040",
+    "scenario": "Gerçek telefon numaraları rapor ve arşivlere sızmaz.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-041",
+    "scenario": "Uygulama kaldırılıp yeniden kurulduğunda izinsiz etkinleşmez.",
+    "status": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CB-QA-042",
+    "scenario": "Saat veya saat dilimi değişikliği tekrar arama süresini yanlış etkilemez.",
+    "status": "NOT_RUN",
+    "evidence": null
+  }
+]

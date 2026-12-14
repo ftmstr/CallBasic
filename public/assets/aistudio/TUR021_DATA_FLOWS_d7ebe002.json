@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F01",
+    "source": "TELECOM",
+    "target": "ENGINE",
+    "contract": "Observed call lifecycle; no manufactured outcome"
+  },
+  {
+    "id": "F02",
+    "source": "ENGINE",
+    "target": "FSM",
+    "contract": "Per-call and line context; monotonic observation; no retry"
+  },
+  {
+    "id": "F03",
+    "source": "DATA",
+    "target": "CONTACTS",
+    "contract": "Read local eligible scope; unknown denies"
+  },
+  {
+    "id": "F04",
+    "source": "DATA",
+    "target": "CONSENT",
+    "contract": "Consent revision; revoked or restored record denies"
+  },
+  {
+    "id": "F05",
+    "source": "FSM",
+    "target": "GUARDIAN",
+    "contract": "Documentary state candidate only"
+  },
+  {
+    "id": "F06",
+    "source": "CONTACTS",
+    "target": "GUARDIAN",
+    "contract": "Scope evidence; not proof of identity"
+  },
+  {
+    "id": "F07",
+    "source": "CONSENT",
+    "target": "GUARDIAN",
+    "contract": "Current owner consent; not sufficient alone"
+  },
+  {
+    "id": "F08",
+    "source": "COMPAT",
+    "target": "GUARDIAN",
+    "contract": "Exact device profile evidence; unknown denies"
+  },
+  {
+    "id": "F09",
+    "source": "GUARDIAN",
+    "target": "UI",
+    "contract": "Warning/deny state display; no runtime action"
+  },
+  {
+    "id": "F10",
+    "source": "UI",
+    "target": "TELECOM",
+    "contract": "Explicit manual answer/reject/place/end only through system-authorized path"
+  },
+  {
+    "id": "F11",
+    "source": "TELECOM",
+    "target": "AUDIO",
+    "contract": "Observed route state; not success from request alone"
+  },
+  {
+    "id": "F12",
+    "source": "UI",
+    "target": "CONSENT",
+    "contract": "Revoke / disable; no extra confirmation for disable"
+  },
+  {
+    "id": "F13",
+    "source": "SETTINGS",
+    "target": "UI",
+    "contract": "Non-authorizing presentation preferences"
+  },
+  {
+    "id": "F14",
+    "source": "ACCESSIBILITY",
+    "target": "UI",
+    "contract": "Semantic labels and cancel availability"
+  },
+  {
+    "id": "F15",
+    "source": "ENGINE",
+    "target": "DIAG",
+    "contract": "Redacted event enum; no raw number or content"
+  }
+]

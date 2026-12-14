@@ -1,0 +1,27 @@
+{
+  "status": "DOCUMENTARY_ONLY_LOCKED",
+  "primary_device": null,
+  "rules": [
+    "No local ringing event => no count",
+    "No unique terminal outcome => no count",
+    "No verified account scope => no count",
+    "Unknown/changed SIM, carrier, firmware, role or consent => invalidate chain; manual only",
+    "Never parse account handle as slot or ICCID",
+    "No SMS/voicemail as missed evidence",
+    "No automatic network configuration, call forwarding, roaming or hold changes",
+    "No retry/no blind restore/no global ring write/no parallel playback",
+    "No production counter/answer/route/gain/ring/restore authorization",
+    "STIR UNKNOWN, caller identity not proven",
+    "Guardian and proposals 3/300/5 unchanged",
+    "Native HarmonyOS excluded; no GMS/HMS mandatory dependency"
+  ],
+  "scope_key": [
+    "opaque_account_handle",
+    "verified_subscription_context",
+    "consent_revision",
+    "boot_session_epoch",
+    "normalized_allowed_number"
+  ],
+  "physical": "NOT_RUN",
+  "production_authorized": false
+}

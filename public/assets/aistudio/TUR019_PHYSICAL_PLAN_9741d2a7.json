@@ -1,0 +1,41 @@
+{
+  "profiles": [
+    [
+      "TalkBack",
+      "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru"
+    ],
+    [
+      "Switch Access",
+      "Her kontrol taranabilir ve tek işlemle seçilebilir"
+    ],
+    [
+      "200% yazı",
+      "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın"
+    ],
+    [
+      "130/150% yazı",
+      "Tüm eylemler, metin ve hata alanları görünür/erişilir"
+    ],
+    [
+      "Az hareket",
+      "Sistem azaltılmış animasyon, süre bağımsız"
+    ],
+    [
+      "Yüksek kontrast / renk görme",
+      "Renk dışı metin/simge; gerçek ekran ölçümü"
+    ],
+    [
+      "Klavye / odak",
+      "Mantıksal sıra, odak kaybı yok"
+    ],
+    [
+      "Büyük ekran / yatay",
+      "Kritik kontrol erişilebilir; yön değişiminde token iptali"
+    ]
+  ],
+  "screen_count": 23,
+  "case_count": 184,
+  "user_testing": "Consent-based representative older adults including low vision/hearing/motor needs; synthetic test calls; measure full warning and individual reachable cancel latency; no real phone numbers/recording; no claim of representativeness before recruitment.",
+  "physical": "NOT_RUN",
+  "production_authorized": false
+}

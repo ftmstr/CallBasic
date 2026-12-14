@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "CB-QA-UX-019-001",
+    "screen": "CB-UX-01",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-002",
+    "screen": "CB-UX-01",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-003",
+    "screen": "CB-UX-01",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-004",
+    "screen": "CB-UX-01",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-005",
+    "screen": "CB-UX-01",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-006",
+    "screen": "CB-UX-01",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-007",
+    "screen": "CB-UX-01",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-008",
+    "screen": "CB-UX-01",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-009",
+    "screen": "CB-UX-02",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-010",
+    "screen": "CB-UX-02",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-011",
+    "screen": "CB-UX-02",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-012",
+    "screen": "CB-UX-02",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-013",
+    "screen": "CB-UX-02",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-014",
+    "screen": "CB-UX-02",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-015",
+    "screen": "CB-UX-02",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-016",
+    "screen": "CB-UX-02",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-017",
+    "screen": "CB-UX-03",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-018",
+    "screen": "CB-UX-03",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-019",
+    "screen": "CB-UX-03",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-020",
+    "screen": "CB-UX-03",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-021",
+    "screen": "CB-UX-03",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-022",
+    "screen": "CB-UX-03",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-023",
+    "screen": "CB-UX-03",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-024",
+    "screen": "CB-UX-03",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-025",
+    "screen": "CB-UX-04",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-026",
+    "screen": "CB-UX-04",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-027",
+    "screen": "CB-UX-04",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-028",
+    "screen": "CB-UX-04",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-029",
+    "screen": "CB-UX-04",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-030",
+    "screen": "CB-UX-04",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-031",
+    "screen": "CB-UX-04",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-032",
+    "screen": "CB-UX-04",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-033",
+    "screen": "CB-UX-05",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-034",
+    "screen": "CB-UX-05",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-035",
+    "screen": "CB-UX-05",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-036",
+    "screen": "CB-UX-05",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-037",
+    "screen": "CB-UX-05",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-038",
+    "screen": "CB-UX-05",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-039",
+    "screen": "CB-UX-05",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-040",
+    "screen": "CB-UX-05",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-041",
+    "screen": "CB-UX-06",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-042",
+    "screen": "CB-UX-06",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-043",
+    "screen": "CB-UX-06",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-044",
+    "screen": "CB-UX-06",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-045",
+    "screen": "CB-UX-06",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-046",
+    "screen": "CB-UX-06",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-047",
+    "screen": "CB-UX-06",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-048",
+    "screen": "CB-UX-06",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-049",
+    "screen": "CB-UX-07",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-050",
+    "screen": "CB-UX-07",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-051",
+    "screen": "CB-UX-07",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-052",
+    "screen": "CB-UX-07",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-053",
+    "screen": "CB-UX-07",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-054",
+    "screen": "CB-UX-07",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-055",
+    "screen": "CB-UX-07",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-056",
+    "screen": "CB-UX-07",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-057",
+    "screen": "CB-UX-08",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-058",
+    "screen": "CB-UX-08",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-059",
+    "screen": "CB-UX-08",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-060",
+    "screen": "CB-UX-08",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-061",
+    "screen": "CB-UX-08",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-062",
+    "screen": "CB-UX-08",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-063",
+    "screen": "CB-UX-08",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-064",
+    "screen": "CB-UX-08",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-065",
+    "screen": "CB-UX-09",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-066",
+    "screen": "CB-UX-09",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-067",
+    "screen": "CB-UX-09",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-068",
+    "screen": "CB-UX-09",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-069",
+    "screen": "CB-UX-09",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-070",
+    "screen": "CB-UX-09",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-071",
+    "screen": "CB-UX-09",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-072",
+    "screen": "CB-UX-09",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-073",
+    "screen": "CB-UX-10",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-074",
+    "screen": "CB-UX-10",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-075",
+    "screen": "CB-UX-10",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-076",
+    "screen": "CB-UX-10",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-077",
+    "screen": "CB-UX-10",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-078",
+    "screen": "CB-UX-10",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-079",
+    "screen": "CB-UX-10",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-080",
+    "screen": "CB-UX-10",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-081",
+    "screen": "CB-UX-11",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-082",
+    "screen": "CB-UX-11",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-083",
+    "screen": "CB-UX-11",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-084",
+    "screen": "CB-UX-11",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-085",
+    "screen": "CB-UX-11",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-086",
+    "screen": "CB-UX-11",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-087",
+    "screen": "CB-UX-11",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-088",
+    "screen": "CB-UX-11",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-089",
+    "screen": "CB-UX-12",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-090",
+    "screen": "CB-UX-12",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-091",
+    "screen": "CB-UX-12",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-092",
+    "screen": "CB-UX-12",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-093",
+    "screen": "CB-UX-12",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-094",
+    "screen": "CB-UX-12",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-095",
+    "screen": "CB-UX-12",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-096",
+    "screen": "CB-UX-12",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-097",
+    "screen": "CB-UX-13",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-098",
+    "screen": "CB-UX-13",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-099",
+    "screen": "CB-UX-13",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-100",
+    "screen": "CB-UX-13",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-101",
+    "screen": "CB-UX-13",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-102",
+    "screen": "CB-UX-13",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-103",
+    "screen": "CB-UX-13",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-104",
+    "screen": "CB-UX-13",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-105",
+    "screen": "CB-UX-14",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-106",
+    "screen": "CB-UX-14",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-107",
+    "screen": "CB-UX-14",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-108",
+    "screen": "CB-UX-14",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-109",
+    "screen": "CB-UX-14",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-110",
+    "screen": "CB-UX-14",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-111",
+    "screen": "CB-UX-14",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-112",
+    "screen": "CB-UX-14",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-113",
+    "screen": "CB-UX-15",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-114",
+    "screen": "CB-UX-15",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-115",
+    "screen": "CB-UX-15",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-116",
+    "screen": "CB-UX-15",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-117",
+    "screen": "CB-UX-15",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-118",
+    "screen": "CB-UX-15",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-119",
+    "screen": "CB-UX-15",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-120",
+    "screen": "CB-UX-15",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-121",
+    "screen": "CB-UX-16",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-122",
+    "screen": "CB-UX-16",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-123",
+    "screen": "CB-UX-16",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-124",
+    "screen": "CB-UX-16",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-125",
+    "screen": "CB-UX-16",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-126",
+    "screen": "CB-UX-16",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-127",
+    "screen": "CB-UX-16",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-128",
+    "screen": "CB-UX-16",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-129",
+    "screen": "CB-UX-17",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-130",
+    "screen": "CB-UX-17",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-131",
+    "screen": "CB-UX-17",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-132",
+    "screen": "CB-UX-17",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-133",
+    "screen": "CB-UX-17",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-134",
+    "screen": "CB-UX-17",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-135",
+    "screen": "CB-UX-17",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-136",
+    "screen": "CB-UX-17",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-137",
+    "screen": "CB-UX-18",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-138",
+    "screen": "CB-UX-18",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-139",
+    "screen": "CB-UX-18",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-140",
+    "screen": "CB-UX-18",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-141",
+    "screen": "CB-UX-18",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-142",
+    "screen": "CB-UX-18",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-143",
+    "screen": "CB-UX-18",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-144",
+    "screen": "CB-UX-18",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-145",
+    "screen": "CB-UX-19",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-146",
+    "screen": "CB-UX-19",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-147",
+    "screen": "CB-UX-19",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-148",
+    "screen": "CB-UX-19",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-149",
+    "screen": "CB-UX-19",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-150",
+    "screen": "CB-UX-19",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-151",
+    "screen": "CB-UX-19",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-152",
+    "screen": "CB-UX-19",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-153",
+    "screen": "CB-UX-20",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-154",
+    "screen": "CB-UX-20",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-155",
+    "screen": "CB-UX-20",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-156",
+    "screen": "CB-UX-20",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-157",
+    "screen": "CB-UX-20",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-158",
+    "screen": "CB-UX-20",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-159",
+    "screen": "CB-UX-20",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-160",
+    "screen": "CB-UX-20",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-161",
+    "screen": "CB-UX-21",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-162",
+    "screen": "CB-UX-21",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-163",
+    "screen": "CB-UX-21",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-164",
+    "screen": "CB-UX-21",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-165",
+    "screen": "CB-UX-21",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-166",
+    "screen": "CB-UX-21",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-167",
+    "screen": "CB-UX-21",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-168",
+    "screen": "CB-UX-21",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-169",
+    "screen": "CB-UX-22",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-170",
+    "screen": "CB-UX-22",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-171",
+    "screen": "CB-UX-22",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-172",
+    "screen": "CB-UX-22",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-173",
+    "screen": "CB-UX-22",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-174",
+    "screen": "CB-UX-22",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-175",
+    "screen": "CB-UX-22",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-176",
+    "screen": "CB-UX-22",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-177",
+    "screen": "CB-UX-23",
+    "profile": "TalkBack",
+    "expected": "Başlık, odak, etiket, rol, durum, iptal ve normal çağrı; tek duyuru",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-178",
+    "screen": "CB-UX-23",
+    "profile": "Switch Access",
+    "expected": "Her kontrol taranabilir ve tek işlemle seçilebilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-179",
+    "screen": "CB-UX-23",
+    "profile": "200% yazı",
+    "expected": "320/360/480dp; dikey akış, hiçbir işlem kırpılmasın",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-180",
+    "screen": "CB-UX-23",
+    "profile": "130/150% yazı",
+    "expected": "Tüm eylemler, metin ve hata alanları görünür/erişilir",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-181",
+    "screen": "CB-UX-23",
+    "profile": "Az hareket",
+    "expected": "Sistem azaltılmış animasyon, süre bağımsız",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-182",
+    "screen": "CB-UX-23",
+    "profile": "Yüksek kontrast / renk görme",
+    "expected": "Renk dışı metin/simge; gerçek ekran ölçümü",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-183",
+    "screen": "CB-UX-23",
+    "profile": "Klavye / odak",
+    "expected": "Mantıksal sıra, odak kaybı yok",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  },
+  {
+    "id": "CB-QA-UX-019-184",
+    "screen": "CB-UX-23",
+    "profile": "Büyük ekran / yatay",
+    "expected": "Kritik kontrol erişilebilir; yön değişiminde token iptali",
+    "status": "NOT_RUN",
+    "evidence": null,
+    "production_authorized": false
+  }
+]

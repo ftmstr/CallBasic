@@ -1,0 +1,98 @@
+[
+  {
+    "id": "CB-RISK-001",
+    "issue": "Numara taklidi ve Türkiye STIR kapsaması",
+    "severity": "CRITICAL",
+    "mitigation": "Yetersiz/başarısız doğrulamada normal arama; otomatik cevap yok",
+    "status": "OPEN",
+    "owner_turn": 9
+  },
+  {
+    "id": "CB-RISK-002",
+    "issue": "Cevapsız/erken kapatma ayrımı",
+    "severity": "CRITICAL",
+    "mitigation": "Belirsiz sonuç sıfırlanır; operatör kanıtı gerekli",
+    "status": "OPEN",
+    "owner_turn": 6
+  },
+  {
+    "id": "CB-RISK-003",
+    "issue": "Uyarı/iptal kilit ekranında başarısız",
+    "severity": "CRITICAL",
+    "mitigation": "İki uyarı ve iptal erişimi kanıtlanmadan cevap yok",
+    "status": "OPEN",
+    "owner_turn": 10
+  },
+  {
+    "id": "CB-RISK-004",
+    "issue": "Rol kaybı ve acil arama",
+    "severity": "CRITICAL",
+    "mitigation": "Rol/izin kaybında durdur; sistem acil davranışı korunur",
+    "status": "OPEN",
+    "owner_turn": 5
+  },
+  {
+    "id": "CB-RISK-005",
+    "issue": "Hoparlör ve ses seviyesi OEM farkı",
+    "severity": "HIGH",
+    "mitigation": "Rota doğrulanmadan ses artışı yok; fiziksel ölçüm",
+    "status": "OPEN",
+    "owner_turn": 11
+  },
+  {
+    "id": "CB-RISK-006",
+    "issue": "Birincil cihaz modeli bilinmiyor",
+    "severity": "HIGH",
+    "mitigation": "Model bilinmiyor; destek kararı yok",
+    "status": "OPEN",
+    "owner_turn": 15
+  },
+  {
+    "id": "CB-RISK-007",
+    "issue": "Çift SIM/VoLTE/WiFi",
+    "severity": "HIGH",
+    "mitigation": "Hat ve olay belirsizliğinde sıfırla",
+    "status": "OPEN",
+    "owner_turn": 17
+  },
+  {
+    "id": "CB-RISK-008",
+    "issue": "Play hassas izin ve dağıtım",
+    "severity": "HIGH",
+    "mitigation": "Ayrı yayın kapısı",
+    "status": "OPEN",
+    "owner_turn": 22
+  },
+  {
+    "id": "CB-RISK-009",
+    "issue": "Marka sicili sorgulanmadı",
+    "severity": "MEDIUM",
+    "mitigation": "Ticari uygunluk verilmez",
+    "status": "OPEN",
+    "owner_turn": 18
+  },
+  {
+    "id": "CB-RISK-010",
+    "issue": "AI Studio native build/ci yeteneği",
+    "severity": "HIGH",
+    "mitigation": "Devir öncesi canlı doğrulama",
+    "status": "OPEN",
+    "owner_turn": 21
+  },
+  {
+    "id": "CB-RISK-011",
+    "issue": "Görüşmede manuel ses değişikliği",
+    "severity": "HIGH",
+    "mitigation": "Değişiklik sahipliği doğrulanmadan restore yok",
+    "status": "OPEN",
+    "owner_turn": 12
+  },
+  {
+    "id": "CB-RISK-012",
+    "issue": "Eşzamanlı arama/iptal yarışı",
+    "severity": "CRITICAL",
+    "mitigation": "Son anda güvenlik kontrolü; durum belirsizse dur",
+    "status": "OPEN",
+    "owner_turn": 7
+  }
+]
