@@ -1,0 +1,80 @@
+{
+  "project": "CallBasic",
+  "version": "0.6.0",
+  "turn": "TUR006",
+  "date": "2026-12-06",
+  "status": "CANON_IN_PROGRESS",
+  "archive_status": "ZIP_AND_REPORT_VERIFIED",
+  "folders": {
+    "project": "1TEXCqDgmtwpBymyH9ed89Lrvf37G3Q06",
+    "canon": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+    "report": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+    "app": "1RX9Kwy0k0Tt38P6QnAKX-PUu2WQ7xPo7"
+  },
+  "folder_check": "4/4 PASS; all 3 subfolders empty at initial read",
+  "production": "NOT_STARTED",
+  "physical": "NOT_RUN",
+  "release": "BLOCKED",
+  "handoff": "HANDOFF_BLOCKED",
+  "github_accessed": false,
+  "next": "TUR007",
+  "progress": {
+    "research_final_acceptance_percent": 0,
+    "canon_final_acceptance_percent": 0,
+    "planned_turns": 24,
+    "local_initial_draft_turns": 6,
+    "weighted_research_deliverables_percent": 22.4,
+    "criteria_pass": 7,
+    "criteria_total": 50
+  },
+  "source_count": 35,
+  "qa_count": 42,
+  "open_issues": 12,
+  "primary_device": null,
+  "api_count": 113,
+  "qa_candidates": 55,
+  "turn_status": "TUR006_DOCUMENTARY_RESEARCH_ARCHIVED",
+  "previous": {
+    "zip": {
+      "name": "CALLBASIC_MASTER_CANON_v0.5.0.zip",
+      "id": "1fRunNN_6HZPjn24-exqbqZzUTc2IQVSA",
+      "sha256": "838b7ab16eda3ea112d616cff8c3e4e3c33fca8267b1e47401540149dbf157cd"
+    },
+    "report": {
+      "name": "CALLBASIC_TUR005_RAPOR.md",
+      "id": "1vLC3X5Db2BkAfngkxiCN4XrJPYaQrOLd",
+      "sha256": "ff59216cc51617e382666244eca6a397ce6fc198cba749b36280c991df042046"
+    },
+    "state": {
+      "name": "PROJECT_STATE_v0.5.0.json",
+      "id": "1ZT5-4OSRyrYi_O4pecNAi1WXH08V9ZiD",
+      "sha256": "ebdbc14eade7e903260cf93d508201bdc558f05dd3ab3089ce9f91f951b6e9af"
+    }
+  },
+  "critical_risks": 5,
+  "architecture_decision": "CB-ADR-004: B_DOCUMENTARY_RESEARCH_BASELINE",
+  "permission_count": 27,
+  "static_checks": 29,
+  "manifest_count": 188,
+  "zip_file_count": 189,
+  "state_note": "External versioned receipt; internal ZIP state is packaging snapshot. Drive metadata checksums and returned raw-file sizes matched; workspace SHA-256 matched. No product acceptance.",
+  "outcome_risk": "CB-RISK-002 OPEN; runtime counter disabled",
+  "artifacts": {
+    "canon": {
+      "name": "CALLBASIC_MASTER_CANON_v0.6.0.zip",
+      "id": "1TD5rJUAl5UqztbMQY0ynY8dDE-Sp9FB0",
+      "parent": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+      "size": 272888,
+      "sha256": "4f817aa09ec40f8537ecd5d5e0e8f4207c2b860d122a1b9a8183df3bee9c9a3b",
+      "verification": "METADATA_SHA256_AND_RAW_FETCH_SIZE_AND_WORKSPACE_HASH_MATCH"
+    },
+    "report": {
+      "name": "CALLBASIC_TUR006_RAPOR.md",
+      "id": "17nlXFXCjY_kXALI7DiA8K0l95xh-dmkz",
+      "parent": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+      "size": 8737,
+      "sha256": "b26a16c88e802941361ce80ed3c232c7670decc368dd60cae5e563aeed03f653",
+      "verification": "METADATA_SHA256_AND_RAW_FETCH_SIZE_AND_WORKSPACE_HASH_MATCH"
+    }
+  }
+}

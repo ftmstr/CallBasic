@@ -1,0 +1,53 @@
+{
+  "turn": "RECHECK-01-CONT-02",
+  "date": "2026-12-12",
+  "scope": "same environment raw readback, independent NOT_VERIFIED",
+  "artifacts": [
+    {
+      "id": "1tETG0fZ41dqDMXeU-4FizZ9SC0P9Vvpr",
+      "raw_name": "CALLBASIC_MASTER_CANON_v0.24.2.zip",
+      "sha256": "1264dce1d831c5a91ea8a4d860c6469ace2915930a37c0a54b9580d4afcb3df5",
+      "bytes": 3206549,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "1U4JOCec34sgwVWLgXTW2mswvHXnUkPZ5",
+      "raw_name": "CALLBASIC_RECHECK01_CONT02_RAPOR.md",
+      "sha256": "c682137b4ead14881a376272bcd1ae6186d9c324a2d3ca98965cfa8666d716bc",
+      "bytes": 4430,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "1IhvXibcGEOelIe_HRTtA8eKCPhajzAxL",
+      "raw_name": "PROJECT_STATE_v0.24.2.json",
+      "sha256": "791812584393ecaf5fa3766e20b0126fdd08c5a6d3b6d3a4fab78831f2e3196f",
+      "bytes": 11388,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "1wnhMkAAmJ1a-zcJjpHRv08XI6qEINAYG",
+      "raw_name": "CALLBASIC_v0.24.2_MANIFEST.sha256.bin",
+      "sha256": "1bcf26fa187cf47793491b79215ad5ad0e355d0736cd522a843bb82e6afc1771",
+      "bytes": 72654,
+      "metadata_raw_pre_upload_match": true
+    }
+  ],
+  "zip_crc": "PASS",
+  "manifest": "698/698 PASS",
+  "external_manifest": "PASS",
+  "historical": {
+    "same_path": 680,
+    "history": 3,
+    "total": 683
+  },
+  "static_qa": "37/37 DOCUMENTARY_ONLY",
+  "source_ref_checks": 620,
+  "source_mismatches": 0,
+  "qa01": "OPEN",
+  "physical": "NOT_RUN",
+  "production_authorized": 0,
+  "atomic_lock": "NOT_VERIFIED",
+  "zero_cost": "NOT_VERIFIED",
+  "release": "BLOCKED",
+  "next": "RECHECK-01-CONT-03"
+}

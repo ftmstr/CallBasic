@@ -1,0 +1,192 @@
+{
+  "project": "CallBasic",
+  "version": "0.16.0",
+  "turn": "TUR016",
+  "date": "2026-12-10",
+  "status": "CANON_IN_PROGRESS",
+  "archive_status": "ZIP_AND_REPORT_VERIFIED_WITH_SCOPE_LIMIT",
+  "folders": {
+    "project": "1TEXCqDgmtwpBymyH9ed89Lrvf37G3Q06",
+    "canon": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+    "report": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+    "app": "1RX9Kwy0k0Tt38P6QnAKX-PUu2WQ7xPo7"
+  },
+  "folder_check": "4/4 PASS; all 3 subfolders empty at initial read",
+  "production": "NOT_STARTED",
+  "physical": "NOT_RUN",
+  "release": "BLOCKED",
+  "handoff": "HANDOFF_BLOCKED",
+  "github_accessed": false,
+  "next": "TUR017",
+  "progress": {
+    "research_final_acceptance_percent": 0,
+    "canon_final_acceptance_percent": 0,
+    "planned_turns": 24,
+    "local_initial_draft_turns": 16,
+    "weighted_research_deliverables_percent": 51.2,
+    "criteria_pass": 18,
+    "criteria_total": 50
+  },
+  "source_count": 127,
+  "qa_count": 42,
+  "open_issues": 12,
+  "primary_device": null,
+  "api_count": 217,
+  "qa_candidates": 559,
+  "turn_status": "TUR016_DOCUMENTARY_RESEARCH_ARCHIVED",
+  "previous": {
+    "zip": {
+      "name": "CALLBASIC_MASTER_CANON_v0.15.0.zip",
+      "id": "1BkWtTlZQDx8hoQG9WgWKAtS9_MsknwTG",
+      "sha256": "4623e47b1eaa50e87c0b5870d98bfa58f22be36452a08cec51c801603fff7e6f"
+    },
+    "report": {
+      "name": "CALLBASIC_TUR015_RAPOR.md",
+      "id": "1KJdOpR-Wr6GpI4FALNO8Z8NueZp8dZQ-",
+      "sha256": "6398b3d7eee901bfc6dc2bebc541ef192b43794bded570a55f41f47f4b22a03c"
+    },
+    "state": {
+      "name": "PROJECT_STATE_v0.15.0.json",
+      "id": "1n9IvOy9nT8wL3d-4D8bRd-yxtOkkUywN",
+      "sha256": "e3d52a3ffc5e29fcb9cff3d090c299f2cf678d6b09930970c4da23d358bf8575"
+    }
+  },
+  "critical_risks": 5,
+  "architecture_decision": "CB-ADR-004: B_DOCUMENTARY_RESEARCH_BASELINE",
+  "permission_count": 27,
+  "static_checks": 29,
+  "manifest_count": 448,
+  "zip_file_count": 449,
+  "state_note": "Drive metadata and raw reference size verified for ZIP/report; workspace SHA computed. Isolated remote byte rehash NOT_RUN. Physical NOT_RUN. Internal ZIP state pre-upload.",
+  "outcome_risk": "CB-RISK-002 OPEN; runtime counter disabled",
+  "fsm_scope": "LOCKED_DOCUMENTARY_ONLY",
+  "model_counts": {
+    "transition_cells": 108,
+    "traces": 20,
+    "boundaries": 12,
+    "gate_combinations": 6561,
+    "production_authorized": 0
+  },
+  "zero_cost": "NOT_VERIFIED",
+  "zero_cost_gate": "BLOCKED",
+  "zero_cost_policy_refs": [
+    {
+      "name": "EMBASIC_ZERO_COST_MASTER_POLICY_V1.0.md",
+      "id": "1FKEj1jTwJj0J-vSMUG6zHxYBuQXsJCw0",
+      "sha256": "2f836755138b479d3b9b26d9c01d79eb1e67dc55594775b3edde860a2893048e"
+    },
+    {
+      "name": "CALLBASIC_ZERO_COST_ADOPTION_V1.0.md",
+      "id": "1ZUqgN5FE6DBKqzmvExLvvQQYUp1MB3iB",
+      "sha256": "7d3544feb803081a00c3a44ea7a42b3fb9718536788bb50680d4c4c1ffb4720d"
+    }
+  ],
+  "normalization_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "normalization_model_counts": {
+    "format_cases": 38,
+    "grant_cases": 10,
+    "production_authorized": 0
+  },
+  "identity_risk": "CB-RISK-001 CRITICAL OPEN; Turkish CLI filtering documented; STIR coverage unknown",
+  "identity_model_counts": {
+    "threats": 24,
+    "carrier_mode_cells": 24,
+    "combinations": 135,
+    "production_authorized": 0
+  },
+  "guardian_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "guardian_model_counts": {
+    "scenarios": 32,
+    "combinations": 19683,
+    "candidate_count": 1,
+    "timing_fixtures": 12,
+    "production_authorized": 0
+  },
+  "audio_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "audio_model_counts": {
+    "scenarios": 38,
+    "device_version_cells": 36,
+    "event_traces": 19,
+    "namespace_fixtures": 12,
+    "combinations": 6561,
+    "production_authorized": 0
+  },
+  "volume_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "volume_model_counts": {
+    "scenarios": 46,
+    "target_fixtures": 20,
+    "ownership_traces": 29,
+    "aba_histories": 2,
+    "combinations": 6561,
+    "physical_profiles": 10,
+    "production_gain": 0,
+    "production_restore": 0
+  },
+  "smart_ring_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "smart_ring_model_counts": {
+    "scenarios": 46,
+    "mode_cells": 60,
+    "policy_fixtures": 14,
+    "lifecycle_traces": 24,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "physical_profiles": 10,
+    "production_authorized": 0
+  },
+  "lifecycle_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "lifecycle_model_counts": {
+    "scenarios": 46,
+    "context_cells": 108,
+    "context_candidates": 2,
+    "timing_fixtures": 14,
+    "lifecycle_traces": 24,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "physical_profiles": 14,
+    "production_authorized": 0
+  },
+  "min_sdk_candidate": 34,
+  "final_min_sdk": null,
+  "final_target_sdk": null,
+  "oem_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "oem_model_counts": {
+    "models": 6,
+    "cells": 84,
+    "eligibility_fixtures": 22,
+    "scope_fixtures": 21,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "production_authorized": 0
+  },
+  "extended_oem_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "extended_oem_model_counts": {
+    "manufacturers": 8,
+    "model_region_scopes": 10,
+    "cells": 160,
+    "eligibility_fixtures": 26,
+    "scope_fixtures": 21,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "production_authorized": 0
+  },
+  "artifacts": {
+    "canon": {
+      "name": "CALLBASIC_MASTER_CANON_v0.16.0.zip",
+      "id": "1gLPg4INRxcQO28IFsopRD5Ck_2NJ3dgi",
+      "parent": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+      "size": 1235047,
+      "sha256": "f1f0710116621f56bc58d8d49d622382ce0e0290bb16c39c1ace4c451c911b35",
+      "verification": "METADATA_SHA256_AND_RAW_FETCH_SIZE_AND_WORKSPACE_HASH_MATCH",
+      "isolated_remote_byte_rehash": "NOT_RUN"
+    },
+    "report": {
+      "name": "CALLBASIC_TUR016_RAPOR.md",
+      "id": "165Aa61-2X5d9xMy0sHTTjIvC3fCW0jM1",
+      "parent": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+      "size": 13808,
+      "sha256": "68586ad379efdca6ce1cb5b9cdaa9eeebe1efaaf4c1165c475f456f9f9a5b44a",
+      "verification": "METADATA_SHA256_AND_RAW_FETCH_SIZE_AND_WORKSPACE_HASH_MATCH",
+      "isolated_remote_byte_rehash": "NOT_RUN"
+    }
+  }
+}

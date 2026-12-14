@@ -1,0 +1,222 @@
+{
+  "project": "CallBasic",
+  "version": "0.19.0",
+  "turn": "TUR019",
+  "date": "2026-12-11",
+  "status": "CANON_IN_PROGRESS",
+  "archive_status": "LOCAL_PRE_UPLOAD",
+  "folders": {
+    "project": "1TEXCqDgmtwpBymyH9ed89Lrvf37G3Q06",
+    "canon": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+    "report": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+    "app": "1RX9Kwy0k0Tt38P6QnAKX-PUu2WQ7xPo7"
+  },
+  "folder_check": "4/4 PASS; all 3 subfolders empty at initial read",
+  "production": "NOT_STARTED",
+  "physical": "NOT_RUN",
+  "release": "BLOCKED",
+  "handoff": "HANDOFF_BLOCKED",
+  "github_accessed": false,
+  "next": "TUR020",
+  "progress": {
+    "research_final_acceptance_percent": 0,
+    "canon_final_acceptance_percent": 0,
+    "planned_turns": 24,
+    "local_initial_draft_turns": 19,
+    "weighted_research_deliverables_percent": 64.8,
+    "criteria_pass": 28,
+    "criteria_total": 50
+  },
+  "source_count": 184,
+  "qa_count": 42,
+  "open_issues": 12,
+  "primary_device": null,
+  "api_count": 217,
+  "qa_candidates": 791,
+  "turn_status": "TUR019_DOCUMENTARY_RESEARCH_LOCAL",
+  "previous": {
+    "zip": {
+      "id": "1Y5WahtdBvj8yUGY7aqVpe1UOEqRAtSHi",
+      "sha256": "09f9e685ca9c82fbef1c9989e6ec1f57ad6562bfee372da12a7f63fe6a3d48d4"
+    },
+    "report": {
+      "id": "1Ukb-jXdbhp7yUH9akk9lPQ7nm3zpQH5z",
+      "sha256": "86d74b13a93b07e04c753e2f1c27178a0a2136cac98a60779b9eb2f1144cd1ec"
+    },
+    "state": {
+      "id": "1zl32uZ7FQMeH9SeknX6ImUKXTb-DNDxT",
+      "sha256": "23173c48d10776393b8148a83da38d1f42d9b97a1dda01c47ca00c1c1a41880c"
+    },
+    "readback": {
+      "id": "1sQb9hfgflaa0zTN4yHA6bher1HwWu4rd",
+      "sha256": "ca61121d5f41dabe7f1f7364d3500570d38ef26eda0ddcd872d5760b9359deee"
+    }
+  },
+  "critical_risks": 5,
+  "architecture_decision": "CB-ADR-004: B_DOCUMENTARY_RESEARCH_BASELINE",
+  "permission_count": 27,
+  "static_checks": 35,
+  "manifest_count": 539,
+  "zip_file_count": 540,
+  "state_note": "Local pre-upload; Drive readback separate; physical NOT_RUN; no atomic lock",
+  "outcome_risk": "CB-RISK-002 OPEN; runtime counter disabled",
+  "fsm_scope": "LOCKED_DOCUMENTARY_ONLY",
+  "model_counts": {
+    "transition_cells": 108,
+    "traces": 20,
+    "boundaries": 12,
+    "gate_combinations": 6561,
+    "production_authorized": 0
+  },
+  "zero_cost": "NOT_VERIFIED",
+  "zero_cost_gate": "BLOCKED",
+  "zero_cost_policy_refs": [
+    {
+      "name": "EMBASIC_ZERO_COST_MASTER_POLICY_V1.0.md",
+      "id": "1FKEj1jTwJj0J-vSMUG6zHxYBuQXsJCw0",
+      "sha256": "2f836755138b479d3b9b26d9c01d79eb1e67dc55594775b3edde860a2893048e"
+    },
+    {
+      "name": "CALLBASIC_ZERO_COST_ADOPTION_V1.0.md",
+      "id": "1ZUqgN5FE6DBKqzmvExLvvQQYUp1MB3iB",
+      "sha256": "7d3544feb803081a00c3a44ea7a42b3fb9718536788bb50680d4c4c1ffb4720d"
+    }
+  ],
+  "normalization_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "normalization_model_counts": {
+    "format_cases": 38,
+    "grant_cases": 10,
+    "production_authorized": 0
+  },
+  "identity_risk": "CB-RISK-001 CRITICAL OPEN; Turkish CLI filtering documented; STIR coverage unknown",
+  "identity_model_counts": {
+    "threats": 24,
+    "carrier_mode_cells": 24,
+    "combinations": 135,
+    "production_authorized": 0
+  },
+  "guardian_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "guardian_model_counts": {
+    "scenarios": 32,
+    "combinations": 19683,
+    "candidate_count": 1,
+    "timing_fixtures": 12,
+    "production_authorized": 0
+  },
+  "audio_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "audio_model_counts": {
+    "scenarios": 38,
+    "device_version_cells": 36,
+    "event_traces": 19,
+    "namespace_fixtures": 12,
+    "combinations": 6561,
+    "production_authorized": 0
+  },
+  "volume_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "volume_model_counts": {
+    "scenarios": 46,
+    "target_fixtures": 20,
+    "ownership_traces": 29,
+    "aba_histories": 2,
+    "combinations": 6561,
+    "physical_profiles": 10,
+    "production_gain": 0,
+    "production_restore": 0
+  },
+  "smart_ring_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "smart_ring_model_counts": {
+    "scenarios": 46,
+    "mode_cells": 60,
+    "policy_fixtures": 14,
+    "lifecycle_traces": 24,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "physical_profiles": 10,
+    "production_authorized": 0
+  },
+  "lifecycle_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "lifecycle_model_counts": {
+    "scenarios": 46,
+    "context_cells": 108,
+    "context_candidates": 2,
+    "timing_fixtures": 14,
+    "lifecycle_traces": 24,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "physical_profiles": 14,
+    "production_authorized": 0
+  },
+  "min_sdk_candidate": 34,
+  "final_min_sdk": null,
+  "final_target_sdk": null,
+  "oem_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "oem_model_counts": {
+    "models": 6,
+    "cells": 84,
+    "eligibility_fixtures": 22,
+    "scope_fixtures": 21,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "production_authorized": 0
+  },
+  "extended_oem_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "extended_oem_model_counts": {
+    "manufacturers": 8,
+    "model_region_scopes": 10,
+    "cells": 160,
+    "eligibility_fixtures": 26,
+    "scope_fixtures": 21,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "production_authorized": 0
+  },
+  "source_status_counts": {
+    "VERIFIED": 133,
+    "PARTIALLY_VERIFIED": 51
+  },
+  "carrier_research": {
+    "findings": 28,
+    "scenario_cells": 48,
+    "model_carrier_cells": 48,
+    "line_pairs": 9,
+    "physical": "NOT_RUN",
+    "production_authorized": 0
+  },
+  "market_research": {
+    "candidates": 25,
+    "direct_listings": 9,
+    "index_only": 16,
+    "full_field_audit": 0,
+    "feature_cells": 275,
+    "findings": 12,
+    "brand_gate": "MARK_CLEARANCE_NOT_VERIFIED",
+    "market02": "OPEN",
+    "product_qa_added": 0
+  },
+  "source_unique_urls": 183,
+  "source_duplicate_note": "Historical CB-SRC-012/085 same URL; no new duplicate",
+  "ux_research": {
+    "screens": 23,
+    "original": 20,
+    "critical": 17,
+    "contrast_pairs": 36,
+    "svg_count": 24,
+    "svg_fit_pass": 24,
+    "warning_scenarios": 22,
+    "qa_added": 184,
+    "physical": "NOT_RUN",
+    "production_authorized": 0
+  },
+  "static_checks_total": 36,
+  "artifacts": {
+    "canon": {
+      "name": "CALLBASIC_MASTER_CANON_v0.19.0.zip",
+      "sha256": "9969b53088cf72fbf8bf9c362a26eaa098e02c1c385ce3f4791a394186b132bd",
+      "size": 1593987
+    },
+    "report": {
+      "name": "CALLBASIC_TUR019_RAPOR.md",
+      "sha256": "8eed69d1d25b66c20671f1466bb935c10e5a47b42fd8976b2724cf677865310e"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "project": "CallBasic",
+  "version": "0.2.0",
+  "turn": "TUR002",
+  "date": "2026-12-06",
+  "status": "CANON_IN_PROGRESS",
+  "archive_status": "ZIP_AND_REPORT_VERIFIED",
+  "folders": {
+    "project": "1TEXCqDgmtwpBymyH9ed89Lrvf37G3Q06",
+    "canon": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+    "report": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+    "app": "1RX9Kwy0k0Tt38P6QnAKX-PUu2WQ7xPo7"
+  },
+  "folder_check": "4/4 PASS; all 3 subfolders empty at initial read",
+  "production": "NOT_STARTED",
+  "physical": "NOT_RUN",
+  "release": "BLOCKED",
+  "handoff": "HANDOFF_BLOCKED",
+  "github_accessed": false,
+  "next": "TUR003",
+  "progress": {
+    "research_final_acceptance_percent": 0,
+    "canon_final_acceptance_percent": 0,
+    "planned_turns": 24,
+    "local_initial_draft_turns": 2,
+    "weighted_research_deliverables_percent": 12.4,
+    "criteria_pass": 4,
+    "criteria_total": 50
+  },
+  "source_count": 18,
+  "qa_count": 42,
+  "open_issues": 12,
+  "primary_device": null,
+  "api_count": 31,
+  "qa_candidates": 6,
+  "turn_status": "TUR002_DOCUMENTARY_RESEARCH_ARCHIVED",
+  "previous": {
+    "zip_id": "1A1kW8KFLL9iQ9naXltH6tG2vXDPiAk_-",
+    "zip_sha256": "645b9f18e332f09e2b1f01cc73fbffcc1a07a01d3fd832b7e8b43b3f0036c14d",
+    "report_id": "11mDaJMtWCHhdplnzjYS4s0gyoC3R_yLz",
+    "state_id": "1eVgRChjycxHNgl1sudCt27g32JsGkYKf"
+  },
+  "state_note": "External versioned receipt; ZIP internal PROJECT_STATE historical packaging snapshot. TUR001 external state preserved. Highest verified version is authoritative; no product/handoff approval.",
+  "artifacts": {
+    "canon": {
+      "id": "1lqcOHSBKEunHE3DMWgK4rVwr4Sch5h2y",
+      "parent": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+      "name": "CALLBASIC_MASTER_CANON_v0.2.0.zip",
+      "size": 112632,
+      "sha256": "9e8a5f20ef6d2a2c8088e0f9c36600d75f7e9bac4ce5dff019db610ab760c59a",
+      "verification": "METADATA_AND_RAW_READBACK_MATCH"
+    },
+    "report": {
+      "id": "1WgqtnVtd5LdWskz5s3FDWM1CO4HfC4kZ",
+      "parent": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+      "name": "CALLBASIC_TUR002_RAPOR.md",
+      "size": 5549,
+      "sha256": "50a3439ebf1275f14dc0547b3db8c4e0830986dc7a1cd98cc64c0efe6ddabde0",
+      "verification": "METADATA_AND_RAW_READBACK_MATCH"
+    }
+  },
+  "static_checks": 18,
+  "manifest_count": 105,
+  "zip_file_count": 106,
+  "critical_risks": 5
+}

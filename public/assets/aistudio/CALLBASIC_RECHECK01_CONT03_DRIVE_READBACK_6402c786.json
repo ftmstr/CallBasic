@@ -1,0 +1,51 @@
+{
+  "turn": "RECHECK-01-CONT-03",
+  "date": "2026-12-12",
+  "scope": "Same workspace raw readback; independent environment NOT_VERIFIED",
+  "artifacts": [
+    {
+      "id": "1JGduV79BtU1eg4GPwQUeHDWh0xMpFuCQ",
+      "raw_name": "CALLBASIC_MASTER_CANON_v0.24.3.zip",
+      "sha256": "d1e5cbc61721ed6ec9ff32022c8c9c0cacf9f44553256f36565ae662fcc0d7ef",
+      "bytes": 3338259,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "1wdjW0Pm_JtZrKKZha8a2SQG_jVJbPYUy",
+      "raw_name": "CALLBASIC_RECHECK01_CONT03_RAPOR.md",
+      "sha256": "4d8fb25c547c220ee08da667ddbe6fd10525fce95dd522429f96423d6f35b44c",
+      "bytes": 5186,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "1UrQYT8ftVXKY4qQKCbgfkB_ap0NhEb-E",
+      "raw_name": "PROJECT_STATE_v0.24.3.json",
+      "sha256": "183718763a1dd1f25d752ccfdb45e719df1a4f1b06757b03ce2521af2bcf9efb",
+      "bytes": 12290,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "1Gw_NIqjDna8hdw_7m_3g0m7-wB3HvxTf",
+      "raw_name": "CALLBASIC_v0.24.3_MANIFEST.sha256.bin",
+      "sha256": "381de5682c22d57127ad1cd6ee465dc6f0b2ea2a2341c8bda81b49596ad44cd1",
+      "bytes": 74329,
+      "metadata_raw_pre_upload_match": true
+    }
+  ],
+  "zip_crc": "PASS",
+  "manifest": "713/713 PASS",
+  "external_manifest": "PASS",
+  "historical": {
+    "same_path": 695,
+    "history": 4,
+    "total": 699
+  },
+  "static_qa": "45/45 DOCUMENTARY_ONLY",
+  "qa01": "OPEN",
+  "physical": "NOT_RUN",
+  "production_authorized": 0,
+  "atomic_lock": "NOT_VERIFIED",
+  "zero_cost": "NOT_VERIFIED",
+  "release": "BLOCKED",
+  "next": "RECHECK-01-CONT-04"
+}

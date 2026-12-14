@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CallBasic</string>
+    <string name="app_subtitle">Güvenli &amp; Sade Telefon</string>
+
+    <string name="nav_home">Ana Panel</string>
+    <string name="nav_dialer">Telefon</string>
+    <string name="nav_contacts">Kişiler</string>
+    <string name="nav_rehearsal">Prova</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <string name="cd_app_shield_banner">CallBasic koruma kalkanı görseli</string>
+    <string name="cd_back">Geri dön</string>
+    <string name="cd_clear_digit">Son rakamı sil</string>
+    <string name="cd_call_action">Sistem telefon uygulamasında ara</string>
+    <string name="cd_add_contact">Yeni güvenilir kişi ekle</string>
+    <string name="cd_delete_contact">Güvenilir kişiyi sil</string>
+    <string name="cd_revoke_consent">Bu numaranın iznini kaldır</string>
+    <string name="cd_stop_automation">Otomatik cevaplamayı tek dokunuşla kapat</string>
+</resources>

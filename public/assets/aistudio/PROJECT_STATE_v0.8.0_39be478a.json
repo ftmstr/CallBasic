@@ -1,0 +1,108 @@
+{
+  "project": "CallBasic",
+  "version": "0.8.0",
+  "turn": "TUR008",
+  "date": "2026-12-06",
+  "status": "CANON_IN_PROGRESS",
+  "archive_status": "ZIP_AND_REPORT_VERIFIED_WITH_SCOPE_LIMIT",
+  "folders": {
+    "project": "1TEXCqDgmtwpBymyH9ed89Lrvf37G3Q06",
+    "canon": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+    "report": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+    "app": "1RX9Kwy0k0Tt38P6QnAKX-PUu2WQ7xPo7"
+  },
+  "folder_check": "4/4 PASS; all 3 subfolders empty at initial read",
+  "production": "NOT_STARTED",
+  "physical": "NOT_RUN",
+  "release": "BLOCKED",
+  "handoff": "HANDOFF_BLOCKED",
+  "github_accessed": false,
+  "next": "TUR009",
+  "progress": {
+    "research_final_acceptance_percent": 0,
+    "canon_final_acceptance_percent": 0,
+    "planned_turns": 24,
+    "local_initial_draft_turns": 8,
+    "weighted_research_deliverables_percent": 28.0,
+    "criteria_pass": 9,
+    "criteria_total": 50
+  },
+  "source_count": 44,
+  "qa_count": 42,
+  "open_issues": 12,
+  "primary_device": null,
+  "api_count": 131,
+  "qa_candidates": 83,
+  "turn_status": "TUR008_DOCUMENTARY_RESEARCH_ARCHIVED",
+  "previous": {
+    "zip": {
+      "name": "CALLBASIC_MASTER_CANON_v0.7.0.zip",
+      "id": "1Y51WGaSc-4_NG8MfQn-tQE4iovfuh5WY",
+      "sha256": "adc362a54b42d3aacc7a4b6289eab3971c7130613f512d8da043423cf4906012"
+    },
+    "report": {
+      "name": "CALLBASIC_TUR007_RAPOR.md",
+      "id": "1LKNa93WaKCB3WZYw3ZPGkUFPWLuX-3Nq",
+      "sha256": "3fbd0ff2559af8c46d056449937a09df62055c376aa5d6d1fff7d7ede7eb2583"
+    },
+    "state": {
+      "name": "PROJECT_STATE_v0.7.0.json",
+      "id": "12c0jZT08929UgxisfmNGeFCJa9LSPHeh",
+      "sha256": "cf9697b4e2c76483ec1c37ab772f812b33c958c8683b2b4b6b07c96a7f449f49"
+    }
+  },
+  "critical_risks": 5,
+  "architecture_decision": "CB-ADR-004: B_DOCUMENTARY_RESEARCH_BASELINE",
+  "permission_count": 27,
+  "static_checks": 24,
+  "manifest_count": 240,
+  "zip_file_count": 241,
+  "state_note": "Drive metadata SHA-256 and raw fetch size and workspace SHA-256 matched; separate isolated remote byte comparison not guaranteed. Internal ZIP state packaging snapshot; no product acceptance.",
+  "outcome_risk": "CB-RISK-002 OPEN; runtime counter disabled",
+  "fsm_scope": "LOCKED_DOCUMENTARY_ONLY",
+  "model_counts": {
+    "transition_cells": 108,
+    "traces": 20,
+    "boundaries": 12,
+    "gate_combinations": 6561,
+    "production_authorized": 0
+  },
+  "zero_cost": "NOT_VERIFIED",
+  "zero_cost_gate": "BLOCKED",
+  "zero_cost_policy_refs": [
+    {
+      "name": "EMBASIC_ZERO_COST_MASTER_POLICY_V1.0.md",
+      "id": "1FKEj1jTwJj0J-vSMUG6zHxYBuQXsJCw0",
+      "sha256": "2f836755138b479d3b9b26d9c01d79eb1e67dc55594775b3edde860a2893048e"
+    },
+    {
+      "name": "CALLBASIC_ZERO_COST_ADOPTION_V1.0.md",
+      "id": "1ZUqgN5FE6DBKqzmvExLvvQQYUp1MB3iB",
+      "sha256": "7d3544feb803081a00c3a44ea7a42b3fb9718536788bb50680d4c4c1ffb4720d"
+    }
+  ],
+  "normalization_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "normalization_model_counts": {
+    "format_cases": 38,
+    "grant_cases": 10,
+    "production_authorized": 0
+  },
+  "artifacts": {
+    "canon": {
+      "name": "CALLBASIC_MASTER_CANON_v0.8.0.zip",
+      "id": "17KZuUMh_t-oiMgO3ZG_EQNf6rzUbj1kb",
+      "parent": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+      "size": 417100,
+      "sha256": "ebc94f5706afa87ca9f7b835150b1113da0be90d84cc8ba28a06b3ebf01280ca",
+      "verification": "METADATA_SHA256_AND_RAW_FETCH_SIZE_AND_WORKSPACE_HASH_MATCH"
+    },
+    "report": {
+      "name": "CALLBASIC_TUR008_RAPOR.md",
+      "id": "1UChB3FFSilHbJKXTCxvf6Jdhj5dkVcB4",
+      "parent": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+      "size": 6677,
+      "sha256": "be98575ce29f54794f532a65a523250467cdd762c8aae118a4bb2478ed681513",
+      "verification": "METADATA_SHA256_AND_RAW_FETCH_SIZE_AND_WORKSPACE_HASH_MATCH"
+    }
+  }
+}

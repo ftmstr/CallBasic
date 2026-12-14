@@ -1,0 +1,62 @@
+{
+  "turn": "RECHECK-01-CONT-05",
+  "scope": "Same workspace raw readback; independent environment NOT_VERIFIED",
+  "artifacts": [
+    {
+      "id": "1nHfWSjhWHLI4sBYqXQAGqwdxhouZfM9H",
+      "raw_name": "CALLBASIC_MASTER_CANON_v0.24.5.zip",
+      "sha256": "1f90f68e7cf198f9d67a483f02cf81c97f869b212a9bf51ce6985563e319f7e0",
+      "bytes": 3596829,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "170SedLwzg4c4sqm2rlMha2fGiqN-bjP6",
+      "raw_name": "CALLBASIC_RECHECK01_CONT05_RAPOR.md",
+      "sha256": "355f413e8b75e512d4334f50d9cbbb3334a44f1db5fa305124e5ec475ee13b34",
+      "bytes": 1968,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "1IPhSbe89E2YEUScVZEUKSgE29skVvFfL",
+      "raw_name": "PROJECT_STATE_v0.24.5.json",
+      "sha256": "ecab81280891e2e205557fc770534d959fc2650ed0830e2434d873d4a8c1f309",
+      "bytes": 14014,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "14_yFeRL5gsyxja3aAZXfvXo8T6kl1HCz",
+      "raw_name": "CALLBASIC_v0.24.5_MANIFEST.sha256.bin",
+      "sha256": "67ee8395cd119aba5b454bbb473295642db1fc3b76793600aaa26b3342a95631",
+      "bytes": 77245,
+      "metadata_raw_pre_upload_match": true
+    },
+    {
+      "id": "1qppa2K-hv3heYGMVW5-41vwKB-d0jv-G",
+      "raw_name": "CALLBASIC_RECHECK01_CONT05_REVIEW_PACKET.zip",
+      "sha256": "0ca1c7036c64e745e6a7a0eb7dc8e538a94d68eb48f9b74e107264417accc4c3",
+      "bytes": 140703,
+      "metadata_raw_pre_upload_match": true
+    }
+  ],
+  "zip_crc": "PASS",
+  "manifest": "740/740 PASS",
+  "external_manifest": "PASS",
+  "historical": {
+    "same_path": 723,
+    "history": 6,
+    "total": 729
+  },
+  "review_packet_crc": "PASS",
+  "review_packet_manifest": "56/56 PASS",
+  "review_packet_source_bytes": "52/52 PASS",
+  "review_items": 153,
+  "static_qa": "55/55 DOCUMENTARY_ONLY",
+  "qa01": "OPEN",
+  "physical": "NOT_RUN",
+  "production_authorized": 0,
+  "atomic_lock": "NOT_VERIFIED",
+  "zero_cost": "NOT_VERIFIED",
+  "release": "BLOCKED",
+  "status": "WAITING_FOR_NEW_EVIDENCE",
+  "next": "RECHECK-01-EVIDENCE-INTAKE"
+}

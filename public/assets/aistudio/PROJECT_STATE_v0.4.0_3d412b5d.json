@@ -1,0 +1,78 @@
+{
+  "project": "CallBasic",
+  "version": "0.4.0",
+  "turn": "TUR004",
+  "date": "2026-12-06",
+  "status": "CANON_IN_PROGRESS",
+  "archive_status": "ZIP_AND_REPORT_VERIFIED",
+  "folders": {
+    "project": "1TEXCqDgmtwpBymyH9ed89Lrvf37G3Q06",
+    "canon": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+    "report": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+    "app": "1RX9Kwy0k0Tt38P6QnAKX-PUu2WQ7xPo7"
+  },
+  "folder_check": "4/4 PASS; all 3 subfolders empty at initial read",
+  "production": "NOT_STARTED",
+  "physical": "NOT_RUN",
+  "release": "BLOCKED",
+  "handoff": "HANDOFF_BLOCKED",
+  "github_accessed": false,
+  "next": "TUR005",
+  "progress": {
+    "research_final_acceptance_percent": 0,
+    "canon_final_acceptance_percent": 0,
+    "planned_turns": 24,
+    "local_initial_draft_turns": 4,
+    "weighted_research_deliverables_percent": 16.0,
+    "criteria_pass": 5,
+    "criteria_total": 50
+  },
+  "source_count": 23,
+  "qa_count": 42,
+  "open_issues": 12,
+  "primary_device": null,
+  "api_count": 51,
+  "qa_candidates": 22,
+  "turn_status": "TUR004_DOCUMENTARY_RESEARCH_ARCHIVED",
+  "previous": {
+    "zip": {
+      "name": "CALLBASIC_MASTER_CANON_v0.3.0.zip",
+      "id": "1-uMjI7PYMUOhyo61iIkJhkRf6wpFyAUf",
+      "sha256": "0bb05f3c5a03bb4fbb5c78ca339f9a1b2944a17fcfd004adf4d46d6fefa07a9f"
+    },
+    "report": {
+      "name": "CALLBASIC_TUR003_RAPOR.md",
+      "id": "1KKv3Y7PeIU8ymJJ6bHdVYgoLou7S4jfk",
+      "sha256": "df66847570ebf8d93bfb15e9f4400ffb645d4c1355401526e1c02b5d9182e28a"
+    },
+    "state": {
+      "name": "PROJECT_STATE_v0.3.0.json",
+      "id": "1bRPU2gYuen2j6TLcOPWsM6Y3nJ0lYkGv",
+      "sha256": "cfb0f858b87c8b88975e3a01de5814f19f9be575c2bf278717063a0c1ccdd33b"
+    }
+  },
+  "critical_risks": 5,
+  "architecture_decision": "CB-ADR-004: B_DOCUMENTARY_RESEARCH_BASELINE",
+  "state_note": "Versioned external archive receipt; ZIP internal state is historical packaging snapshot; highest verified version authoritative; no product or handoff approval.",
+  "static_checks": 23,
+  "manifest_count": 146,
+  "zip_file_count": 147,
+  "artifacts": {
+    "canon": {
+      "name": "CALLBASIC_MASTER_CANON_v0.4.0.zip",
+      "id": "1wheuuOAoNRm1qj7kLHXPFNS6Ck8_W84k",
+      "parent": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+      "size": 184209,
+      "sha256": "38385d7ce806ea0a101929ebfae606ed6ad2b47ec27cd011105edbf4e635e965",
+      "verification": "METADATA_AND_RAW_READBACK_MATCH"
+    },
+    "report": {
+      "name": "CALLBASIC_TUR004_RAPOR.md",
+      "id": "1srq14Di2tBNhmATkBx9Czt3ulHmTJoWQ",
+      "parent": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+      "size": 6369,
+      "sha256": "b7af7150c9a82ef2cd93f0c5ae18b13122861822d59b9a3ba173ff105b8837f3",
+      "verification": "METADATA_AND_RAW_READBACK_MATCH"
+    }
+  }
+}

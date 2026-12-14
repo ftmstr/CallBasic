@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Normal install-time permission only for optional accessible warning vibration -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- CallBasic Zero-Cost & Creator Program compliance:
+         NO INTERNET, NO READ_CALL_LOG, NO WRITE_CALL_LOG, NO PROCESS_OUTGOING_CALLS,
+         NO BIND_ACCESSIBILITY_SERVICE, NO READ_SMS/SEND_SMS, NO BIND_NOTIFICATION_LISTENER_SERVICE -->
+
+    <!-- Allow targeting system dialer safely on Android 11+ (package visibility without QUERY_ALL_PACKAGES) -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+            <data android:scheme="tel" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MyApplication"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,54 @@
+{
+  "project": "CallBasic",
+  "turn": "TUR017",
+  "version": "0.17.0",
+  "date": "2026-12-11",
+  "archive_status": "DRIVE_METADATA_RAW_FETCH_WORKSPACE_SHA256_MATCH",
+  "items": [
+    {
+      "name": "CALLBASIC_MASTER_CANON_v0.17.0.zip",
+      "id": "16VSWnvRhLs6_MJoiruCE9N9e2iNFLm-d",
+      "sha256": "84d3164d451a0f90f571ce99dc932d565a45b9ccf515dfb50da47497a9d7fb96",
+      "bytes": 1329358,
+      "metadata": "PASS",
+      "raw_fetch": "PASS",
+      "workspace_sha256": "PASS"
+    },
+    {
+      "name": "CALLBASIC_TUR017_RAPOR.md",
+      "id": "1FKWt5rbboEAyoIm508I1024Hi4rkzUMS",
+      "sha256": "2b4ecb14f594303bf9488bd7daf7ec9981dc1ef51d15acb61013651ef7c2a9cf",
+      "bytes": 11244,
+      "metadata": "PASS",
+      "raw_fetch": "PASS",
+      "workspace_sha256": "PASS"
+    },
+    {
+      "name": "PROJECT_STATE_v0.17.0.json",
+      "id": "1t5FLrByvTfseFJA9aoXqVlaOlYoRAa0W",
+      "sha256": "65fa5d0e7ff7f7c4828ac62042d947209df678c84f2848cf23af8a5288a23057",
+      "bytes": 5935,
+      "metadata": "PASS",
+      "raw_fetch": "PASS",
+      "workspace_sha256": "PASS"
+    },
+    {
+      "name": "CALLBASIC_v0.17.0_MANIFEST.sha256",
+      "id": "1r1DrybWgYU4KpBFygOYcc0GRV82YpAA8",
+      "sha256": "07e6095e1f26a423750a3001d2bb494771f418394f5f1b280daff93a971cabf2",
+      "bytes": 48498,
+      "metadata": "PASS",
+      "raw_fetch": "PASS",
+      "workspace_sha256": "PASS"
+    }
+  ],
+  "zip_crc": "PASS",
+  "manifest": "468/468 PASS",
+  "historical_members_preserved": "449/449 (440 unchanged paths, 9 archived snapshots)",
+  "physical": "NOT_RUN",
+  "production": "NOT_STARTED",
+  "handoff": "BLOCKED",
+  "release": "BLOCKED",
+  "zero_cost": "NOT_VERIFIED",
+  "note": "State and report are immutable pre-upload snapshots. This receipt records post-upload results. Connector raw fetch mounted returned files in workspace at same names except manifest .bin; no separate second isolated runtime used. No guarantee of exclusive concurrent writer."
+}

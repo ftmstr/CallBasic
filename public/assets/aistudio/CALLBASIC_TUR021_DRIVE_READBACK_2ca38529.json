@@ -1,0 +1,46 @@
+{
+  "turn": "TUR021",
+  "scope": "Drive metadata and raw fetch in same workspace; isolated runtime NOT_RUN",
+  "artifacts": [
+    {
+      "id": "1TvDimmNqZ5EXNVTZAaCAD38izm3qjk3t",
+      "raw_name": "CALLBASIC_MASTER_CANON_v0.21.0.zip",
+      "sha256": "bfab1ed633523fb8994af3fb7c67cb664b67869cfa4628b52784ce83598b9a22",
+      "bytes": 1889780,
+      "metadata_raw_workspace_match": true
+    },
+    {
+      "id": "1qJB_zTpKExm11_n6-P2T2CrG3oM9jeWv",
+      "raw_name": "CALLBASIC_TUR021_RAPOR.md",
+      "sha256": "a51c10e6b8fa66324de8352414f8b0da31f635132782d0340233aba75b8c6bc7",
+      "bytes": 13327,
+      "metadata_raw_workspace_match": true
+    },
+    {
+      "id": "1tnIw-kzVKPNpmXebxESZKwtVNGWbXh7r",
+      "raw_name": "PROJECT_STATE_v0.21.0.json",
+      "sha256": "a164366280e511906895bae4e13d35bdd2d941451bb65d912a970f160269fb92",
+      "bytes": 7227,
+      "metadata_raw_workspace_match": true
+    },
+    {
+      "id": "1K679_TWE0pD5U6EtZHlB_Z6pL6On1szn",
+      "raw_name": "CALLBASIC_v0.21.0_MANIFEST.sha256.bin",
+      "sha256": "b9236a34151862d25397d7a6421aa52a5176d7079fadc955ab1961f2ad7a36b4",
+      "bytes": 60936,
+      "metadata_raw_workspace_match": true
+    }
+  ],
+  "crc": "PASS",
+  "manifest": "587/587 PASS",
+  "historical": {
+    "same_path": 557,
+    "history": 10,
+    "total": 567
+  },
+  "static_qa": "25/25 PASS",
+  "physical": "NOT_RUN",
+  "production_authorized": 0,
+  "atomic_lock": "NOT_VERIFIED",
+  "zero_cost": "NOT_VERIFIED"
+}

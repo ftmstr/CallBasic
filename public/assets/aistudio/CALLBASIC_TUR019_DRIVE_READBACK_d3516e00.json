@@ -1,0 +1,53 @@
+{
+  "project": "CallBasic",
+  "turn": "TUR019",
+  "version": "0.19.0",
+  "archive_status": "DRIVE_METADATA_RAW_FETCH_WORKSPACE_SHA256_MATCH",
+  "items": [
+    {
+      "name": "CALLBASIC_MASTER_CANON_v0.19.0.zip",
+      "id": "1Dl8hIUfvhsfTYDMzFLum-5d2z34rFU5Z",
+      "sha256": "9969b53088cf72fbf8bf9c362a26eaa098e02c1c385ce3f4791a394186b132bd",
+      "bytes": 1593987,
+      "metadata": "PASS",
+      "raw_fetch": "PASS",
+      "workspace_sha256": "PASS"
+    },
+    {
+      "name": "CALLBASIC_TUR019_RAPOR.md",
+      "id": "1tYRdCSfReyTBpRT0J0lsaKxYLjr02Jbj",
+      "sha256": "8eed69d1d25b66c20671f1466bb935c10e5a47b42fd8976b2724cf677865310e",
+      "bytes": 10853,
+      "metadata": "PASS",
+      "raw_fetch": "PASS",
+      "workspace_sha256": "PASS"
+    },
+    {
+      "name": "PROJECT_STATE_v0.19.0.json",
+      "id": "1Wo3KL9_TnN_6Ws1yfZW4N3NAGs_hAo2j",
+      "sha256": "c715fef2eb10763c3453f0a1b98bbdb4186eeaebfb398e1c27adc890f62fb91f",
+      "bytes": 6490,
+      "metadata": "PASS",
+      "raw_fetch": "PASS",
+      "workspace_sha256": "PASS"
+    },
+    {
+      "name": "CALLBASIC_v0.19.0_MANIFEST.sha256",
+      "id": "14bW5y-a4e-ipGQfT2N7dcyTSwL8VlMRl",
+      "sha256": "fb54c673bf6c9ed2b7db5d21130d4a46ae6f4d1d3cb79643a775fca148a10e3a",
+      "bytes": 55771,
+      "metadata": "PASS",
+      "raw_fetch": "PASS",
+      "workspace_sha256": "PASS"
+    }
+  ],
+  "zip_crc": "PASS",
+  "manifest": "539/539 PASS",
+  "historical_members": "489/489 PASS",
+  "static_QA": "35/36; historical duplicate URL CB-SRC-012/085",
+  "physical": "NOT_RUN",
+  "production": "NOT_STARTED",
+  "release": "BLOCKED",
+  "zero_cost": "NOT_VERIFIED",
+  "note": "Same workspace, no second isolated runtime; no atomic writer lock; immutable pre-upload state and separate readback."
+}

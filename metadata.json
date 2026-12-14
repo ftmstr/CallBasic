@@ -1,0 +1,6 @@
+{
+  "name": "CallBasic",
+  "description": "Yaşlı dostu, çevrimdışı, sıfır maliyetli güvenli telefon yardımcısı ve 3/300/5 uyarı provası uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

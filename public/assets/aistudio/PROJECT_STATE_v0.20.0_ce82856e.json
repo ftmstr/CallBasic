@@ -1,0 +1,236 @@
+{
+  "project": "CallBasic",
+  "version": "0.20.0",
+  "turn": "TUR020",
+  "date": "2026-12-11",
+  "status": "CANON_IN_PROGRESS",
+  "archive_status": "LOCAL_PRE_UPLOAD",
+  "folders": {
+    "project": "1TEXCqDgmtwpBymyH9ed89Lrvf37G3Q06",
+    "canon": "1oiXI_c73Y5u6BYXFrYrl_LIJlFmGe6ij",
+    "report": "1Pj2_jLVIcZWZaaJwn9URH9AML8X0IXi5",
+    "app": "1RX9Kwy0k0Tt38P6QnAKX-PUu2WQ7xPo7"
+  },
+  "folder_check": "4/4 PASS; all 3 subfolders empty at initial read",
+  "production": "NOT_STARTED",
+  "physical": "NOT_RUN",
+  "release": "BLOCKED",
+  "handoff": "HANDOFF_BLOCKED",
+  "github_accessed": false,
+  "next": "TUR021",
+  "progress": {
+    "research_final_acceptance_percent": 0,
+    "canon_final_acceptance_percent": 0,
+    "planned_turns": 24,
+    "local_initial_draft_turns": 20,
+    "weighted_research_deliverables_percent": 67.2,
+    "criteria_pass": 30,
+    "criteria_total": 50
+  },
+  "source_count": 201,
+  "qa_count": 42,
+  "open_issues": 12,
+  "primary_device": null,
+  "api_count": 217,
+  "qa_candidates": 825,
+  "turn_status": "TUR020_DOCUMENTARY_RESEARCH_PARTIAL",
+  "previous": {
+    "CALLBASIC_MASTER_CANON_v0.19.0.zip": {
+      "id": "1Dl8hIUfvhsfTYDMzFLum-5d2z34rFU5Z",
+      "sha256": "9969b53088cf72fbf8bf9c362a26eaa098e02c1c385ce3f4791a394186b132bd"
+    },
+    "CALLBASIC_TUR019_RAPOR.md": {
+      "id": "1tYRdCSfReyTBpRT0J0lsaKxYLjr02Jbj",
+      "sha256": "8eed69d1d25b66c20671f1466bb935c10e5a47b42fd8976b2724cf677865310e"
+    },
+    "PROJECT_STATE_v0.19.0.json": {
+      "id": "1Wo3KL9_TnN_6Ws1yfZW4N3NAGs_hAo2j",
+      "sha256": "c715fef2eb10763c3453f0a1b98bbdb4186eeaebfb398e1c27adc890f62fb91f"
+    },
+    "CALLBASIC_v0.19.0_MANIFEST.sha256.bin": {
+      "id": "14bW5y-a4e-ipGQfT2N7dcyTSwL8VlMRl",
+      "sha256": "fb54c673bf6c9ed2b7db5d21130d4a46ae6f4d1d3cb79643a775fca148a10e3a"
+    },
+    "CALLBASIC_TUR019_DRIVE_READBACK.json": {
+      "id": "1Khh6_QxY1Xz2A_xvbHJo0y14N1Dl6eBH",
+      "sha256": "d3516e0092f1a87f8617ff73ed4c3e9ae226181a62129a106b6d6a70ff306acf"
+    }
+  },
+  "critical_risks": 5,
+  "architecture_decision": "CB-ADR-004: B_DOCUMENTARY_RESEARCH_BASELINE",
+  "permission_count": 27,
+  "static_checks": 28,
+  "manifest_count": 566,
+  "zip_file_count": 567,
+  "state_note": "TUR019 7 hashes/CRC/manifest PASS. GDPR full text blocked; raw URL alias mapped; no atomic lock. Readback separate.",
+  "outcome_risk": "CB-RISK-002 OPEN; runtime counter disabled",
+  "fsm_scope": "LOCKED_DOCUMENTARY_ONLY",
+  "model_counts": {
+    "transition_cells": 108,
+    "traces": 20,
+    "boundaries": 12,
+    "gate_combinations": 6561,
+    "production_authorized": 0
+  },
+  "zero_cost": "NOT_VERIFIED",
+  "zero_cost_gate": "BLOCKED",
+  "zero_cost_policy_refs": [
+    {
+      "name": "EMBASIC_ZERO_COST_MASTER_POLICY_V1.0.md",
+      "id": "1FKEj1jTwJj0J-vSMUG6zHxYBuQXsJCw0",
+      "sha256": "2f836755138b479d3b9b26d9c01d79eb1e67dc55594775b3edde860a2893048e"
+    },
+    {
+      "name": "CALLBASIC_ZERO_COST_ADOPTION_V1.0.md",
+      "id": "1ZUqgN5FE6DBKqzmvExLvvQQYUp1MB3iB",
+      "sha256": "7d3544feb803081a00c3a44ea7a42b3fb9718536788bb50680d4c4c1ffb4720d"
+    }
+  ],
+  "normalization_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "normalization_model_counts": {
+    "format_cases": 38,
+    "grant_cases": 10,
+    "production_authorized": 0
+  },
+  "identity_risk": "CB-RISK-001 CRITICAL OPEN; Turkish CLI filtering documented; STIR coverage unknown",
+  "identity_model_counts": {
+    "threats": 24,
+    "carrier_mode_cells": 24,
+    "combinations": 135,
+    "production_authorized": 0
+  },
+  "guardian_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "guardian_model_counts": {
+    "scenarios": 32,
+    "combinations": 19683,
+    "candidate_count": 1,
+    "timing_fixtures": 12,
+    "production_authorized": 0
+  },
+  "audio_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "audio_model_counts": {
+    "scenarios": 38,
+    "device_version_cells": 36,
+    "event_traces": 19,
+    "namespace_fixtures": 12,
+    "combinations": 6561,
+    "production_authorized": 0
+  },
+  "volume_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "volume_model_counts": {
+    "scenarios": 46,
+    "target_fixtures": 20,
+    "ownership_traces": 29,
+    "aba_histories": 2,
+    "combinations": 6561,
+    "physical_profiles": 10,
+    "production_gain": 0,
+    "production_restore": 0
+  },
+  "smart_ring_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "smart_ring_model_counts": {
+    "scenarios": 46,
+    "mode_cells": 60,
+    "policy_fixtures": 14,
+    "lifecycle_traces": 24,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "physical_profiles": 10,
+    "production_authorized": 0
+  },
+  "lifecycle_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "lifecycle_model_counts": {
+    "scenarios": 46,
+    "context_cells": 108,
+    "context_candidates": 2,
+    "timing_fixtures": 14,
+    "lifecycle_traces": 24,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "physical_profiles": 14,
+    "production_authorized": 0
+  },
+  "min_sdk_candidate": 34,
+  "final_min_sdk": null,
+  "final_target_sdk": null,
+  "oem_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "oem_model_counts": {
+    "models": 6,
+    "cells": 84,
+    "eligibility_fixtures": 22,
+    "scope_fixtures": 21,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "production_authorized": 0
+  },
+  "extended_oem_scope": "DOCUMENTARY_ONLY_LOCKED",
+  "extended_oem_model_counts": {
+    "manufacturers": 8,
+    "model_region_scopes": 10,
+    "cells": 160,
+    "eligibility_fixtures": 26,
+    "scope_fixtures": 21,
+    "combinations": 19683,
+    "hypothetical_candidates": 1,
+    "production_authorized": 0
+  },
+  "source_status_counts": {
+    "VERIFIED": 149,
+    "PARTIALLY_VERIFIED": 52
+  },
+  "carrier_research": {
+    "findings": 28,
+    "scenario_cells": 48,
+    "model_carrier_cells": 48,
+    "line_pairs": 9,
+    "physical": "NOT_RUN",
+    "production_authorized": 0
+  },
+  "market_research": {
+    "candidates": 25,
+    "direct_listings": 9,
+    "index_only": 16,
+    "full_field_audit": 0,
+    "feature_cells": 275,
+    "findings": 12,
+    "brand_gate": "MARK_CLEARANCE_NOT_VERIFIED",
+    "market02": "OPEN",
+    "product_qa_added": 0
+  },
+  "source_unique_urls": 200,
+  "source_duplicate_note": "CB-SRC-012/085 confirmed document alias; historical IDs retained",
+  "ux_research": {
+    "screens": 23,
+    "original": 20,
+    "critical": 17,
+    "contrast_pairs": 36,
+    "svg_count": 24,
+    "svg_fit_pass": 24,
+    "warning_scenarios": 22,
+    "qa_added": 184,
+    "physical": "NOT_RUN",
+    "production_authorized": 0
+  },
+  "static_checks_total": 28,
+  "security_research": {
+    "data_categories": 10,
+    "recovery_scenarios": 12,
+    "performance_budgets": 12,
+    "masvs_groups": 8,
+    "qa_added": 34,
+    "sec04": "OPEN",
+    "physical": "NOT_RUN",
+    "production_authorized": 0
+  },
+  "artifacts": {
+    "canon": {
+      "name": "CALLBASIC_MASTER_CANON_v0.20.0.zip",
+      "sha256": "87a93b3edc8fefffacbf3b5761c11516bf2b940bb5148f903593986c920a7fc4",
+      "size": 1744517
+    },
+    "report": {
+      "name": "CALLBASIC_TUR020_RAPOR.md",
+      "sha256": "6c03e8a5ee284ed3eebd71dd586644c4ecdb270a9b3bc3b00316504e982f4ff7"
+    }
+  }
+}

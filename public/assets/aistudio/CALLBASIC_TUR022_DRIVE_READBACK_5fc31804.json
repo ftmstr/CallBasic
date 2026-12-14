@@ -1,0 +1,49 @@
+{
+  "turn": "TUR022",
+  "date": "2026-12-12",
+  "scope": "Drive metadata and raw fetch same workspace; no isolated second environment",
+  "artifacts": [
+    {
+      "id": "19FNYvabtGbPO9jSBnQgRU3xvKFxppEnc",
+      "raw_name": "CALLBASIC_MASTER_CANON_v0.22.0.zip",
+      "sha256": "69a27ef559a7ffe4b2efbb0276cca2026ac42be3d61f7859dbd486dbd1b55ec9",
+      "size": 2075791,
+      "metadata_and_workspace_match": true
+    },
+    {
+      "id": "1zhrgj2ku-_NH9lS9FULGn4FDJFQQyED9",
+      "raw_name": "CALLBASIC_TUR022_RAPOR.md",
+      "sha256": "d4ed0cfa9c2f710f6ddb2e7a9ab9ed84a0220d1d81d7dfdf7435c3313503991c",
+      "size": 11193,
+      "metadata_and_workspace_match": true
+    },
+    {
+      "id": "1gcn07GDDSz1_FVHX1FRQUu19JKsNrGMq",
+      "raw_name": "PROJECT_STATE_v0.22.0.json",
+      "sha256": "386d8ea5ffd73c1578e58adf38241f79c6afbbe3d2b0f8d705a12aa0df6f03cc",
+      "size": 8837,
+      "metadata_and_workspace_match": true
+    },
+    {
+      "id": "1RAENhfnLUBgJizCea4inYajvhEdzVn-0",
+      "raw_name": "CALLBASIC_v0.22.0_MANIFEST.sha256.bin",
+      "sha256": "52a7585eb7926966eec7d46e3b1a7c745fa4d5041ae973e1ad73ff00b922b5a4",
+      "size": 63742,
+      "metadata_and_workspace_match": true
+    }
+  ],
+  "zip_crc": "PASS",
+  "manifest": "614/614 PASS",
+  "external_manifest": "PASS",
+  "historic_preservation": {
+    "unchanged_paths": 575,
+    "versioned_history": 13,
+    "total": 588
+  },
+  "static_QA": "27/27 document only",
+  "physical": "NOT_RUN",
+  "production_authorized": 0,
+  "atomic_lock": "NOT_VERIFIED",
+  "release": "BLOCKED",
+  "zero_cost": "NOT_VERIFIED"
+}
